@@ -1,0 +1,13 @@
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Check if the URL contains '/job/'
+    if (window.location.pathname.includes('/job/')) {
+        // Select the .related-posts element
+        const relatedPosts = document.querySelector('.related-posts');
+        if (relatedPosts) {
+            // Hide the .related-posts element
+            relatedPosts.style.display = 'none';
+        }
+    }
+});
+

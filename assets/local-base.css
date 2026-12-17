@@ -1,0 +1,10 @@
+/* Small compatibility fixes shared by both offline versions. */
+.elementor-section-stretched{width:100%!important;left:0!important}
+.local-form-result{padding:16px!important;background:#063d27!important;border:1px solid #45c994!important;border-radius:12px;color:#edfff4!important;font:500 14px/1.5 'DM Sans',sans-serif!important}
+.local-booking{max-width:760px;margin:0 auto;padding:48px;border:1px solid #244e38;background:linear-gradient(140deg,#062a19,#090c0a);border-radius:24px;color:#fff;text-align:center;font-family:'DM Sans',sans-serif}
+.local-booking span{font-size:12px;letter-spacing:2px;color:#77d9a6}.local-booking h3{font-size:clamp(28px,4vw,48px);line-height:1.15;color:inherit;margin:18px 0}.local-booking p{color:#b4c6bc}.local-plan{background:#eafff3;color:#092b1b;border:0;border-radius:30px;padding:15px 26px;font:600 16px 'DM Sans',sans-serif;cursor:pointer}
+.local-media{position:absolute;inset:0;background:#07170e;color:#d9f6e5;display:grid;place-content:center;text-align:center;padding:24px;font:500 18px/1.6 'DM Sans',sans-serif}.local-media svg{width:52px;margin:0 auto 16px}.local-media small{font-size:12px;opacity:.65}
+.local-testimonial{height:100%;width:100%;background:#050a07;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#c4d9ce;font:14px/1.6 'DM Sans',sans-serif}.local-testimonial img{max-width:100%;max-height:80%;object-fit:contain}.local-testimonial p{padding:10px 24px;text-align:center;color:inherit}
+.local-demo-notice{border:1px solid #28553b;border-radius:10px;padding:12px 18px;font:12px/1.6 'DM Sans',sans-serif;color:#95d8b0;background:#0a2013;margin:10px 0 25px}
+:focus-visible{outline:2px solid #60d9a0!important;outline-offset:5px!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.premium-reveal{opacity:1!important;transform:none!important}}

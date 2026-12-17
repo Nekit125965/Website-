@@ -1,0 +1,26 @@
+
+(function(){
+  document.querySelectorAll('.ssf-rev-wrap').forEach(function(wrap){
+    var trigger=wrap.querySelector('.ssf-rev-trigger');
+    var label=wrap.querySelector('.ssf-rev-label');
+    var hidden=wrap.querySelector('input[name="revenue"]');
+    trigger.addEventListener('click',function(e){
+      e.stopPropagation();
+      var willOpen=!wrap.classList.contains('open');
+      document.querySelectorAll('.ssf-rev-wrap.open').forEach(function(w){w.classList.remove('open');});
+      if(willOpen) wrap.classList.add('open');
+    });
+    wrap.querySelectorAll('.ssf-rev-option').forEach(function(opt){
+      opt.addEventListener('click',function(e){
+        e.stopPropagation();
+        label.textContent=opt.textContent;
+        label.classList.remove('placeholder');
+        hidden.value=opt.dataset.value;
+        wrap.classList.remove('open');
+      });
+    });
+  });
+  document.addEventListener('click',function(){
+    document.querySelectorAll('.ssf-rev-wrap.open').forEach(function(w){w.classList.remove('open');});
+  });
+})();

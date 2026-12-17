@@ -1,0 +1,36 @@
+{
+  "recovered": [
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/webfonts/fa-brands-400.woff2",
+      "path": "assets/vendor/fa-brands-400.woff2",
+      "bytes": 76736
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/webfonts/fa-regular-400.woff2",
+      "path": "assets/vendor/fa-regular-400.woff2",
+      "bytes": 13224
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/webfonts/fa-solid-900.woff2",
+      "path": "assets/vendor/fa-solid-900.woff2",
+      "bytes": 78268
+    }
+  ],
+  "cssFilesChanged": [
+    "assets/www.sharpify.io/elementor-icons.min.css",
+    "assets/www.sharpify.io/post-237929.css",
+    "assets/www.sharpify.io/fontawesome.min.css",
+    "assets/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+    "assets/www.sharpify.io/elementor-icons(1).min.css",
+    "assets/www.sharpify.io/brands.css",
+    "assets/www.sharpify.io/solid.css",
+    "assets/www.sharpify.io/solid.min.css",
+    "assets/www.sharpify.io/bootstrap.min.css",
+    "assets/www.sharpify.io/brands.min.css",
+    "assets/www.sharpify.io/buvnieki/elementor-icons.min.css",
+    "assets/www.sharpify.io/buvnieki/post-237929.css",
+    "assets/www.sharpify.io/buvnieki/elementor-icons(1).min.css",
+    "assets/www.sharpify.io/buvnieki/brands.css",
+    "assets/www.sharpify.io/buvnieki/solid.css"
+  ]
+}

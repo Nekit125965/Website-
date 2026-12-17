@@ -1,0 +1,154 @@
+
+(function(){
+  const sliders = document.querySelectorAll('.doe-simple-slider');
+  if(!sliders.length) return;
+
+  sliders.forEach((root) => {
+    const viewport = root.querySelector('.doe-simple-slider__viewport');
+    const track = root.querySelector('.doe-simple-slider__track');
+    if(!viewport || !track) return;
+
+    // Elementor can re-render
+    if(track.dataset.doeInit === "1") return;
+    track.dataset.doeInit = "1";
+
+    // prevent native drag ghost
+    root.addEventListener('dragstart', (e) => e.preventDefault());
+
+    // duplicate once for infinite loop
+    const originals = Array.from(track.children);
+    originals.forEach(node => track.appendChild(node.cloneNode(true)));
+
+    let pos = 0;
+    let speed = 0.5;     // auto scroll speed
+    let paused = false;
+
+    // pointer drag state
+    let pointerId = null;
+    let pressed = false;
+    let dragging = false;
+
+    let startX = 0;
+    let startY = 0;
+    let startPos = 0;
+
+    // desktop click fix: only suppress click if user truly dragged
+    let suppressClicksUntil = 0;
+
+    const DRAG_START_PX = 18;      // makes normal clicks stay clicks
+    const SUPPRESS_MS = 320;
+
+    function halfWidth(){ return track.scrollWidth / 2; }
+
+    function wrap(){
+      const half = halfWidth();
+      if(half <= 0) return;
+      while(pos <= -half) pos += half;
+      while(pos > 0) pos -= half;
+    }
+
+    function render(){
+      track.style.transform = `translate3d(${pos}px,0,0)`;
+      const vpW = viewport.offsetWidth;
+      const vpCx = vpW / 2;
+      Array.from(track.children).forEach(card => {
+        const cx = card.offsetLeft + card.offsetWidth / 2 + pos;
+        const dist = Math.abs(cx - vpCx);
+        const t = Math.max(0, 1 - dist / (vpW * 0.45));
+        const s = vpW <= 768
+          ? (1.03 - 0.10 * t).toFixed(3)
+          : (1.06 - 0.22 * t).toFixed(3);
+        card.style.transform = `scale(${s}) translateZ(0)`;
+        card.style.zIndex = t > 0.65 ? '2' : '1';
+      });
+    }
+
+    function tick(){
+      if(!paused && !pressed){
+        pos -= speed;
+        wrap();
+        render();
+      }
+      requestAnimationFrame(tick);
+    }
+
+    requestAnimationFrame(() => { wrap(); render(); tick(); });
+
+    viewport.addEventListener('mouseenter', ()=> paused = true);
+    viewport.addEventListener('mouseleave', ()=> paused = false);
+
+    // only block clicks immediately after a real drag
+    viewport.addEventListener('click', (e) => {
+      if(Date.now() < suppressClicksUntil){
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
+      }
+    }, true);
+
+    viewport.addEventListener('pointerdown', (e) => {
+      if(e.pointerType === 'mouse' && e.button !== 0) return;
+
+      pressed = true;
+      dragging = false;
+      pointerId = e.pointerId;
+
+      startX = e.clientX;
+      startY = e.clientY;
+      startPos = pos;
+
+      paused = true;
+      viewport.style.cursor = 'grabbing';
+
+      viewport.setPointerCapture(pointerId);
+    });
+
+    viewport.addEventListener('pointermove', (e) => {
+      if(!pressed || e.pointerId !== pointerId) return;
+
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+
+      if(!dragging){
+        if(Math.abs(dx) < DRAG_START_PX) return;
+        if(Math.abs(dx) < Math.abs(dy)) return; // let vertical scroll happen
+        dragging = true;
+        viewport.style.touchAction = 'none';
+      }
+
+      pos = startPos + dx;
+      wrap();
+      render();
+
+      e.preventDefault();
+    }, { passive:false });
+
+    function end(e){
+      if(!pressed || e.pointerId !== pointerId) return;
+
+      pressed = false;
+      viewport.style.cursor = 'grab';
+      viewport.style.touchAction = 'pan-y';
+      paused = false;
+
+      if(dragging){
+        suppressClicksUntil = Date.now() + SUPPRESS_MS;
+      }
+
+      dragging = false;
+      pointerId = null;
+
+      try { viewport.releasePointerCapture(e.pointerId); } catch(err) {}
+    }
+
+    viewport.addEventListener('pointerup', end);
+    viewport.addEventListener('pointercancel', end);
+
+    // stabilize on resize
+    let t;
+    window.addEventListener('resize', () => {
+      clearTimeout(t);
+      t = setTimeout(() => { wrap(); render(); }, 80);
+    });
+  });
+})();

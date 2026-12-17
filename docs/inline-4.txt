@@ -1,0 +1,20 @@
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Check if the URL contains '/job/'
+    if (window.location.pathname.includes('/job/')) {
+        // Create a <style> element
+        const style = document.createElement('style');
+        style.innerHTML = `
+            /* Media query for mobile devices */
+            @media only screen and (max-width: 768px) {
+                .page-headline .holder h1 {
+                    font-size: 30px;
+                }
+            }
+        `;
+        // Append the <style> element to the <head>
+        document.head.appendChild(style);
+    }
+});
+
+  

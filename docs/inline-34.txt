@@ -1,0 +1,10 @@
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const box = document.querySelector('.clickable-box');
+    if (box) {
+      box.style.cursor = 'pointer';
+      box.addEventListener('click', function () {
+        openSharpifyPopup();
+      });
+    }
+  });

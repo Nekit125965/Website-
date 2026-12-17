@@ -1,0 +1,1 @@
+try{if(sessionStorage.getItem("sfAnnounceOff"))document.documentElement.classList.add("sf-ann-off")}catch(e){}

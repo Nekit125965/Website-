@@ -1,0 +1,54 @@
+
+document.addEventListener('click', function(e) {
+  var sw = document.getElementById('langSwitcher');
+  if (sw && !sw.contains(e.target)) sw.classList.remove('open');
+});
+function openSharpifyPopup() {
+  document.getElementById('sharpify-popup-overlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeSharpifyPopup() {
+  const overlay = document.getElementById('sharpify-popup-overlay');
+  overlay.classList.remove('active');
+  overlay.classList.add('closing');
+  setTimeout(function() {
+    overlay.classList.remove('closing');
+    document.body.style.overflow = '';
+  }, 220);
+}
+document.getElementById('sharpify-popup-close').addEventListener('click', closeSharpifyPopup);
+document.getElementById('sharpify-popup-overlay').addEventListener('click', function(e) {
+  if (e.target === this) closeSharpifyPopup();
+});
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeSharpifyPopup();
+});
+// Dial code picker for popup
+(function(){
+  var wrap = document.getElementById('ssf-dial-wrap-p');
+  var trigger = document.getElementById('ssf-dial-trigger-p');
+  var dropdown = document.getElementById('ssf-dial-dropdown-p');
+  var flagEl = document.getElementById('ssf-dial-flag-p');
+  var codeEl = document.getElementById('ssf-dial-code-p');
+  var valEl = document.getElementById('ssf-dial-value-p');
+  if (!trigger) return;
+  trigger.addEventListener('click', function(e) {
+    e.stopPropagation();
+    dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+  });
+  dropdown.querySelectorAll('.ssf-dial-option').forEach(function(opt) {
+    opt.addEventListener('click', function() {
+      var iso = this.dataset.iso, code = this.dataset.code;
+      flagEl.src = 'https://flagcdn.com/w20/' + iso + '.png';
+      flagEl.alt = iso.toUpperCase();
+      codeEl.textContent = code;
+      valEl.value = code;
+      dropdown.querySelectorAll('.ssf-dial-option').forEach(function(o){ o.classList.remove('selected'); });
+      this.classList.add('selected');
+      dropdown.style.display = 'none';
+    });
+  });
+  document.addEventListener('click', function(e) {
+    if (!wrap.contains(e.target)) dropdown.style.display = 'none';
+  });
+})();

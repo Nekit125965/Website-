@@ -1,0 +1,7 @@
+
+  SharpifyBooking.mount('#sharpify-booking', {
+    url: 'https://app.sharpify.io/b/sharpify/en',
+    theme: 'dark',
+    maxWidth: 1080,
+    onBooked: function (b) { if (window.fbq) fbq('track', 'Schedule', {}, { eventID: b.eventId }); },
+  });

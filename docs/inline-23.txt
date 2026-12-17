@@ -1,0 +1,6 @@
+
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-942301936');
+  gtag('config', 'G-DZWXGWX0MB');

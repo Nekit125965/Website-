@@ -1,0 +1,7 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  var skipLink = document.querySelector('.pojo-skip-link');
+  if (skipLink) {
+    skipLink.setAttribute('tabindex', '0');
+  }
+});

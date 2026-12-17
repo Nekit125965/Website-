@@ -1,0 +1,84 @@
+
+(function () {
+  /* Sections that reveal as one whole block */
+  var WHOLE = ['#our-services', '.elementor-element-6690e8f'];
+  /* Sections that reveal one row at a time (same animation, staggered per row) */
+  var ROWWISE = ['.elementor-element-cd8243d'];
+  var ROW_STAGGER = 260; /* ms between rows */
+
+  function observe(el, cb, opts) {
+    if (!('IntersectionObserver' in window)) { cb(); return; }
+    var io = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { obs.unobserve(en.target); cb(); }
+      });
+    }, opts || { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+    io.observe(el);
+  }
+
+  function init() {
+    /* --- whole-block sections --- */
+    WHOLE.forEach(function (sel) {
+      var sec = document.querySelector(sel);
+      if (!sec) return;
+      var inner = sec.querySelector(':scope > .e-con-inner') || sec;
+      inner.classList.add('premium-reveal');
+      observe(inner, function () { inner.classList.add('is-visible'); });
+      setTimeout(function () { inner.classList.add('is-visible'); }, 3000);
+    });
+
+    /* --- row-by-row sections --- */
+    function containerChildren(node) {
+      var out = [];
+      for (var i = 0; i < node.children.length; i++) {
+        if (node.children[i].classList.contains('e-con')) out.push(node.children[i]);
+      }
+      return out;
+    }
+    function isVisible(el) {
+      return el.offsetParent !== null && el.getClientRects().length > 0;
+    }
+
+    ROWWISE.forEach(function (sel) {
+      var sec = document.querySelector(sel);
+      if (!sec) return;
+      var inner = sec.querySelector(':scope > .e-con-inner') || sec;
+
+      /* descend through single-container wrappers until we reach the level
+         that holds the actual rows (2+ sibling containers) */
+      var node = inner;
+      while (true) {
+        var cons = containerChildren(node);
+        if (cons.length === 1) { node = cons[0]; continue; }
+        break;
+      }
+      var rows = containerChildren(node).filter(isVisible);
+      if (rows.length < 2) {
+        /* fallback: reveal the whole block as one unit */
+        var whole = rows.length === 1 ? rows[0] : inner;
+        whole.classList.add('premium-reveal');
+        observe(sec, function () { whole.classList.add('is-visible'); });
+        setTimeout(function () { whole.classList.add('is-visible'); }, 3500);
+        return;
+      }
+
+      rows.forEach(function (el) { el.classList.add('premium-reveal'); });
+
+      /* Reveal each row as IT enters the viewport, so the fade is always on-screen.
+         A small index-based delay keeps them sequential if both rows are visible at once. */
+      var rowOpts = { threshold: 0.12, rootMargin: '0px 0px -12% 0px' };
+      rows.forEach(function (row, idx) {
+        observe(row, function () {
+          setTimeout(function () { row.classList.add('is-visible'); }, idx * ROW_STAGGER);
+        }, rowOpts);
+      });
+      setTimeout(function () {
+        rows.forEach(function (el) { el.classList.add('is-visible'); });
+      }, 4000); /* safety net */
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();

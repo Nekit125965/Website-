@@ -1,0 +1,30 @@
+
+		(function(){
+		  var wrap=document.getElementById('ssf-dial-wrap');
+		  var trigger=document.getElementById('ssf-dial-trigger');
+		  var dropdown=document.getElementById('ssf-dial-dropdown');
+		  var flagImg=document.getElementById('ssf-dial-flag');
+		  var codeSpan=document.getElementById('ssf-dial-code');
+		  var hiddenInput=document.getElementById('ssf-dial-value');
+		  if(!wrap) return;
+		  trigger.addEventListener('click',function(e){
+		    e.stopPropagation();
+		    wrap.classList.toggle('open');
+		  });
+		  document.addEventListener('click',function(){
+		    wrap.classList.remove('open');
+		  });
+		  dropdown.querySelectorAll('.ssf-dial-option').forEach(function(opt){
+		    opt.addEventListener('click',function(e){
+		      e.stopPropagation();
+		      dropdown.querySelectorAll('.ssf-dial-option').forEach(function(o){o.classList.remove('selected');});
+		      opt.classList.add('selected');
+		      flagImg.src='https://flagcdn.com/w20/'+opt.dataset.iso+'.png';
+		      flagImg.alt=opt.dataset.iso.toUpperCase();
+		      codeSpan.textContent=opt.dataset.code;
+		      hiddenInput.value=opt.dataset.code;
+		      wrap.classList.remove('open');
+		    });
+		  });
+		})();
+		

@@ -1,0 +1,901 @@
+[
+  {
+    "route": "/",
+    "removed": [
+      {
+        "src": "sf-auto-lang",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "/* Auto language routing, homepage \"/\" only: a saved LV pick, or (no pick) a browser that lists Latv"
+      },
+      {
+        "src": "./ju_main_1.0.1.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./ju_api_1.0.1.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./analytics.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./banner.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./20683330.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./web-interactives-embed.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./collectedforms.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./pixels.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./ju_woocommerce_init.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./v96t7eqsat",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./js(1)",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./js(2)",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t\tvar _hsq = _hsq || [];\n\t\t\t\t_hsq.push([\"setContentType\", \"standard-page\"]);\n\t\t\t"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "window.ju4_auth=\"312f3f68be5a495fba9f4bed7ea8cbce\";window.ju4_num=\"312f3f68be5a495fba9f4bed7ea8cbce\""
+      },
+      {
+        "src": "./wp-emoji-release.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "https://app.sharpify.io/api/book/embed",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  SharpifyBooking.mount('#sharpify-booking', {\n    url: 'https://app.sharpify.io/b/sharpify/en',\n  "
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/w"
+      },
+      {
+        "src": "./20683330(1).js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./webpack.runtime.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend-modules.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./handler.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./handler(1).js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./utm-persist.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./loader.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./v2.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./main.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./webpack-pro.runtime.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.min(1).js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./elements-handlers.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/",
+    "removed": [
+      {
+        "src": "sf-auto-lang",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "/* Auto language routing, homepage \"/\" only: a saved LV pick, or (no pick) a browser that lists Latv"
+      },
+      {
+        "src": "./ju_main_1.0.1.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./ju_api_1.0.1.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./analytics.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./banner.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./20683330.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./web-interactives-embed.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./collectedforms.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./pixels.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./ju_woocommerce_init.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./v96t7eqsat",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./js(1)",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./js(2)",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t\tvar _hsq = _hsq || [];\n\t\t\t\t_hsq.push([\"setContentType\", \"standard-page\"]);\n\t\t\t"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "window.ju4_auth=\"312f3f68be5a495fba9f4bed7ea8cbce\";window.ju4_num=\"312f3f68be5a495fba9f4bed7ea8cbce\""
+      },
+      {
+        "src": "./wp-emoji-release.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "https://app.sharpify.io/api/book/embed",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  SharpifyBooking.mount('#sharpify-booking', {\n    url: 'https://app.sharpify.io/b/sharpify/lv',\n  "
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/w"
+      },
+      {
+        "src": "./20683330(1).js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./webpack.runtime.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend-modules.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./handler.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./handler(1).js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./utm-persist.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./loader.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./v2.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./main.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./webpack-pro.runtime.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.min(1).js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./elements-handlers.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/reviews/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/careers/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/builders/",
+    "removed": [
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "if(/\\.netlify\\.app$/i.test(location.hostname)){ location.replace(\"https://www.sharpify.io/builders/\""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n/* ── case-study slider, same behaviour as the main site's ── */\n(function(){\n  /* paths stay relat"
+      }
+    ]
+  },
+  {
+    "route": "/buvnieki/",
+    "removed": [
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n/* Served under sharpify.io/builders via proxy. All paths on this page are RELATIVE,\n   so the URL "
+      },
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=G-HMFV3X8V58",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.META_PIXEL_ID = '2694066174149810'; /* Media Pixel — English ad account */\n  (function(){\n"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t\tvar _hsq = _hsq || [];\n\t\t\t\t_hsq.push([\"setContentType\", \"standard-page\"]);\n\t\t\t"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "window.ju4_auth=\"312f3f68be5a495fba9f4bed7ea8cbce\";window.ju4_num=\"312f3f68be5a495fba9f4bed7ea8cbce\""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/w"
+      },
+      {
+        "src": "./webpack.runtime.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend-modules.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./handler.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./handler(1).js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./utm-persist.js.download",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./main.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./webpack-pro.runtime.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./frontend.min(1).js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "./elements-handlers.min.js.download",
+        "reason": "obsolete WordPress runtime (missing upstream dynamic chunks)",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n    // MOBILE NAV (guarded: this page uses the Elementor header, so these may be absent)\n    functi"
+      }
+    ]
+  },
+  {
+    "route": "/resources/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/logu-montaza/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/jumiki/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/terases/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/kanalizacija-septiki/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/saules-paneli/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/lv/dati/siltumsukni/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n\t\t\t(function(c, l, a, r, i, t, y) {\n\t\t\t\tc[a] = c[a] || function() {\n\t\t\t\t\t(c[a].q = c[a].q || []).pu"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/privacy/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/resursi/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/thankyou/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "https://app.sharpify.io/api/book/embed",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n    SharpifyBooking.mount('#sharpify-booking', {\n      url: 'https://app.sharpify.io/b/sharpify/en'"
+      }
+    ]
+  },
+  {
+    "route": "/paldies/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "https://app.sharpify.io/api/book/embed",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n    SharpifyBooking.mount('#sharpify-booking', {\n      url: 'https://app.sharpify.io/b/sharpify/lv'"
+      }
+    ]
+  },
+  {
+    "route": "/careers/thanks/",
+    "removed": [
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "location.replace('/careers/book/?from=apply');"
+      },
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n    "
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/resources/unlocked/",
+    "removed": [
+      {
+        "src": "https://www.googletagmanager.com/gtag/js?id=AW-942301936",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      },
+      {
+        "src": "inline",
+        "reason": "tracking, remote request, auto-route, or prefetch",
+        "preview": "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('"
+      },
+      {
+        "src": "/sf-src.js",
+        "reason": "tracking, external service, or unavailable",
+        "preview": ""
+      }
+    ]
+  },
+  {
+    "route": "/careers/book/",
+    "removed": []
+  }
+]

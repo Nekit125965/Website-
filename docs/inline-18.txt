@@ -1,0 +1,20 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  // Select all 'div.author > h6.title'
+  var titles = document.querySelectorAll('div.author > h6.title');
+
+  // Loop through all found h6 elements
+  titles.forEach(function(title) {
+    // Create a new span element
+    var span = document.createElement('span');
+
+    // Assign 'title' class to the span
+    span.className = title.className;
+
+    // Copy the contents from h6 to span
+    span.textContent = title.textContent.trim();
+
+    // Replace h6 with span in the DOM
+    title.parentNode.replaceChild(span, title);
+  });
+});

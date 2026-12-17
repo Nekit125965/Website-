@@ -1,0 +1,136 @@
+
+/* Type-to-find on the phone country selector (added 2026-08-25).
+   Matches country name, ISO code, dial code and common aliases, so "USA",
+   "UK", "UAE" or "+1" all land on the right country. */
+(function () {
+  var ALIAS = {
+    us:["usa","u.s.","u.s.a","america","american","united states of america","states"],
+    gb:["uk","u.k.","britain","great britain","england","scotland","wales","northern ireland","british"],
+    ae:["uae","u.a.e","emirates","dubai","abu dhabi"],
+    nl:["holland","dutch"],
+    de:["deutschland","german"],
+    es:["espana","espanya","spanish"],
+    lv:["latvija","latvian"],
+    lt:["lietuva"],
+    ee:["eesti"],
+    fi:["suomi"],
+    se:["sverige"],
+    no:["norge"],
+    dk:["danmark"],
+    pl:["polska"],
+    cz:["cesko","czechia","czech republic"],
+    ch:["schweiz","suisse","swiss"],
+    at:["osterreich","austrian"],
+    it:["italia","italian"],
+    fr:["french"],
+    br:["brasil"],
+    mx:["mexico"],
+    kr:["south korea","korea"],
+    jp:["nippon"],
+    cn:["prc","mainland china"],
+    in:["bharat"],
+    za:["rsa","south africa"],
+    ie:["eire","republic of ireland"],
+    gr:["hellas"],
+    tr:["turkiye"],
+    ua:["ukraina"],
+    sa:["ksa","saudi"],
+    nz:["aotearoa"]
+  };
+
+  function fold(s) {
+    s = String(s || "").toLowerCase();
+    try { s = s.normalize("NFD").replace(/[̀-ͯ]/g, ""); } catch (e) {}
+    return s.replace(/[.\-_]/g, "").trim();
+  }
+
+  var isLV = (document.documentElement.lang || "").toLowerCase().indexOf("lv") === 0
+             || location.pathname.indexOf("/lv/") === 0;
+  var PLACEHOLDER = isLV ? "Meklē valsti vai kodu" : "Search country or code";
+  var NOHIT = isLV ? "Nav rezultātu" : "No match";
+
+  document.querySelectorAll(".ssf-dial-wrap").forEach(function (wrap) {
+    var dd = wrap.querySelector(".ssf-dial-dropdown");
+    if (!dd || dd.querySelector(".ssf-dial-search")) return;
+
+    var opts = [].slice.call(dd.querySelectorAll(".ssf-dial-option"));
+    var groups = [].slice.call(dd.querySelectorAll(".ssf-dial-group"));
+
+    // Pre-compute a haystack per option: name + iso + dial + aliases.
+    opts.forEach(function (o) {
+      var iso = (o.dataset.iso || "").toLowerCase();
+      var name = o.querySelector(".ssf-dial-option-name");
+      var parts = [fold(name ? name.textContent : ""), iso, fold(o.dataset.code || ""),
+                   fold((o.dataset.code || "").replace("+", ""))];
+      (ALIAS[iso] || []).forEach(function (a) { parts.push(fold(a)); });
+      o._sf = parts.join(" ");
+    });
+
+    var bar = document.createElement("div");
+    bar.className = "ssf-dial-search";
+    var input = document.createElement("input");
+    input.type = "text";
+    input.placeholder = PLACEHOLDER;
+    input.setAttribute("autocomplete", "off");
+    input.setAttribute("aria-label", PLACEHOLDER);
+    bar.appendChild(input);
+    dd.insertBefore(bar, dd.firstChild);
+
+    var empty = document.createElement("div");
+    empty.className = "ssf-dial-empty";
+    empty.textContent = NOHIT;
+    empty.hidden = true;
+    dd.appendChild(empty);
+
+    // The page-level "click anywhere closes" handler would fire when someone
+    // clicks into the search box, so stop those events inside the bar.
+    ["click", "mousedown", "touchstart"].forEach(function (ev) {
+      bar.addEventListener(ev, function (e) { e.stopPropagation(); });
+    });
+
+    function apply() {
+      var q = fold(input.value);
+      var shown = 0;
+      opts.forEach(function (o) {
+        var hit = !q || o._sf.indexOf(q) !== -1;
+        o.style.display = hit ? "" : "none";
+        o.classList.remove("sf-hit");
+        if (hit) shown++;
+      });
+      // Group headers only make sense in the unfiltered list.
+      groups.forEach(function (g) { g.style.display = q ? "none" : ""; });
+      empty.hidden = shown > 0;
+      if (q && shown) {
+        var first = opts.filter(function (o) { return o.style.display !== "none"; })[0];
+        if (first) first.classList.add("sf-hit");
+      }
+    }
+
+    input.addEventListener("input", apply);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        var first = opts.filter(function (o) { return o.style.display !== "none"; })[0];
+        if (first) first.click();
+      } else if (e.key === "Escape") {
+        input.value = ""; apply();
+        wrap.classList.remove("open");
+      }
+    });
+
+    // Reset the filter each time the picker opens, and focus it on pointer
+    // devices only (autofocusing on a phone would shove the keyboard up).
+    var trigger = wrap.querySelector(".ssf-dial-trigger");
+    if (trigger) {
+      trigger.addEventListener("click", function () {
+        setTimeout(function () {
+          if (!wrap.classList.contains("open")) return;
+          input.value = ""; apply();
+          if (window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches) {
+            try { input.focus(); } catch (e) {}
+          }
+        }, 0);
+      });
+    }
+  });
+})();

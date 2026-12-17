@@ -1,0 +1,20 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  // Get all h6 elements with 'testimonial-headline' class
+  var headlines = document.querySelectorAll('h6.testimonial-headline');
+
+  // Loop through all found h6 elements
+  headlines.forEach(function(headline) {
+    // Create a new span element
+    var span = document.createElement('span');
+
+    // Copy classes from h6 to span
+    span.className = headline.className;
+
+    // Copy contents from h6 to span
+    span.innerHTML = headline.innerHTML;
+
+    // Replace h6 with span in the DOM
+    headline.parentNode.replaceChild(span, headline);
+  });
+});

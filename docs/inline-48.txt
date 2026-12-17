@@ -1,0 +1,5 @@
+
+document.addEventListener('click', function(e) {
+  var sm = document.getElementById('langSwitcherMob');
+  if (sm && !sm.contains(e.target)) sm.classList.remove('open');
+});

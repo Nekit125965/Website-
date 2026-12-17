@@ -1,0 +1,40 @@
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  // Initialize SplitType to split the text into words and characters
+  const split = new SplitType(".cool-split h2", {
+    types: "words, chars",
+  });
+
+  // Create a timeline for the scroll animation
+  const tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: ".about",
+      start: "top 80%",
+      end: "+=80%",
+      scrub: 0.5,
+      refreshPriority: -1, // Lower priority to prevent conflict with other animations
+    },
+  });
+
+  // Animate all characters, including the ones inside .sin-tekst, to white initially
+  tl.to(
+    split.chars,
+    {
+      duration: 0.3,
+      color: "white",
+      stagger: 0.1,
+    },
+    0
+  );
+
+  // Animate only the characters inside .sin-tekst to purple during the scroll
+  tl.to(
+    split.chars.filter(char => char.closest('.sin-tekst')),
+    {
+      duration: 0.3,
+      color: "#006633", // Change the color to purple
+      stagger: 0.1,
+    },
+    0 // Start at the same time as the other animation
+  );

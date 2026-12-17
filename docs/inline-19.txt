@@ -1,0 +1,23 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  // Select all '.card-details > .heading.title > h4.title' elements for specificity
+  var titles = document.querySelectorAll('.card-details .heading.title > h4.title');
+
+  // Loop through all found h4 elements
+  titles.forEach(function(title) {
+    // Create a new h2 element
+    var h2 = document.createElement('h2');
+
+    // Assign classes from h4 to h2
+    h2.className = title.className;
+
+    // Copy the contents from h4 to h2
+    while (title.firstChild) {
+      h2.appendChild(title.firstChild); // Move all children to the new h2 element
+    }
+
+    // Replace h4 with h2 in the DOM
+    title.parentNode.replaceChild(h2, title);
+  });
+});
+

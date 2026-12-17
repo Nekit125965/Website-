@@ -1,0 +1,1347 @@
+{
+  "styles": [
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@600;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap",
+    "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap",
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Nunito:wght@600;700&family=Instrument+Serif:ital@0;1&display=swap",
+    "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@400;500;600;700;800&display=swap",
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+  ],
+  "assets": [
+    {
+      "url": "https://www.sharpify.io/event2.jpg",
+      "path": "assets/www.sharpify.io/event2.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 167229
+    },
+    {
+      "url": "https://i.ytimg.com/vi/VGj7oXTJXwM/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/VGj7oXTJXwM/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 28818
+    },
+    {
+      "url": "https://i.ytimg.com/vi/KSz5aKazt7w/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/KSz5aKazt7w/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 10001
+    },
+    {
+      "url": "https://i.ytimg.com/vi/RnBW-sm9pGU/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/RnBW-sm9pGU/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 31436
+    },
+    {
+      "url": "https://i.ytimg.com/vi/SEfulKng6Qo/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/SEfulKng6Qo/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 12154
+    },
+    {
+      "url": "https://i.ytimg.com/vi/NiCOD1r0CA0/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/NiCOD1r0CA0/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 34422
+    },
+    {
+      "url": "https://i.ytimg.com/vi/dAJoXOx7vVQ/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/dAJoXOx7vVQ/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 38286
+    },
+    {
+      "url": "https://i.ytimg.com/vi/XSd2LY0p8Sw/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/XSd2LY0p8Sw/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 35159
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068069053-c763fd648f42654767d2225003890caa89b2a653a06ddc7fa1d69b02172af04d-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068069053-c763fd648f42654767d2225003890caa89b2a653a06ddc7fa1d69b02172af04d-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 25410
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2021422570-d889c365ae928f0ea68bdd3b1102f39c14ea417604cae867bf8ef15cb486fd4f-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2021422570-d889c365ae928f0ea68bdd3b1102f39c14ea417604cae867bf8ef15cb486fd4f-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 27127
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Clgn_1_QzVg/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/Clgn_1_QzVg/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 29736
+    },
+    {
+      "url": "https://i.ytimg.com/vi/IdJBy8qBByk/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/IdJBy8qBByk/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 35574
+    },
+    {
+      "url": "https://i.ytimg.com/vi/zjk2j5enak4/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/zjk2j5enak4/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 28684
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068129433-43730d071008942f7a5ad363c450d785d718a44e188cd4bd3c2ff3265ee45259-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068129433-43730d071008942f7a5ad363c450d785d718a44e188cd4bd3c2ff3265ee45259-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 20128
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068126026-ba5b3109184dd0274ccdca9ad9899ee25b328030b79f15ecac0c48650c5a70fc-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068126026-ba5b3109184dd0274ccdca9ad9899ee25b328030b79f15ecac0c48650c5a70fc-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 14005
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068107780-df6fe27b634904f38a1dbdabe17012d1396f232e8368fe79b6b5de62b5f91404-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068107780-df6fe27b634904f38a1dbdabe17012d1396f232e8368fe79b6b5de62b5f91404-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 10894
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068104936-609593ace428049328e1dd119ab5a8b349fb8072f2c2bd30ca466d877575a2a9-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068104936-609593ace428049328e1dd119ab5a8b349fb8072f2c2bd30ca466d877575a2a9-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 27356
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068100986-d30079dcdd5d8269fa971e912706671f5ca13b6c27a26d5bf1478f68c0ad7ca0-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068100986-d30079dcdd5d8269fa971e912706671f5ca13b6c27a26d5bf1478f68c0ad7ca0-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 21649
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2068079243-62239385945b403cd3eab7e01021197559e13fe1777faccb0231eb0d08f65b73-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2068079243-62239385945b403cd3eab7e01021197559e13fe1777faccb0231eb0d08f65b73-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 18442
+    },
+    {
+      "url": "https://i.vimeocdn.com/video/2021405722-2141c0d751852d4b63cd4e67b70f451e1ef568d926c14ad46973b58c0083013b-d_640x360?region=us",
+      "path": "assets/i.vimeocdn.com/video/2021405722-2141c0d751852d4b63cd4e67b70f451e1ef568d926c14ad46973b58c0083013b-d_640x360__381c93544b",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 18910
+    },
+    {
+      "url": "https://i.ytimg.com/vi/FbAW4X4BoOY/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/FbAW4X4BoOY/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 14472
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h9OywhBKfTQ/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/h9OywhBKfTQ/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 8456
+    },
+    {
+      "url": "https://i.ytimg.com/vi/VWts1G1LR5U/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/VWts1G1LR5U/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 13707
+    },
+    {
+      "url": "https://i.ytimg.com/vi/XGnG3pI6DiA/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/XGnG3pI6DiA/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 9488
+    },
+    {
+      "url": "https://i.ytimg.com/vi/296pwQp3EZ4/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/296pwQp3EZ4/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 13816
+    },
+    {
+      "url": "https://i.ytimg.com/vi/9ydJLBxXpvA/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/9ydJLBxXpvA/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 30278
+    },
+    {
+      "url": "https://i.ytimg.com/vi/DlDFNogZ85Y/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/DlDFNogZ85Y/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 34552
+    },
+    {
+      "url": "https://i.ytimg.com/vi/TuZWF2P6MSw/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/TuZWF2P6MSw/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 30801
+    },
+    {
+      "url": "https://i.ytimg.com/vi/YQh-gu0Hwjg/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/YQh-gu0Hwjg/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 33536
+    },
+    {
+      "url": "https://i.ytimg.com/vi/NpgJ-YRdTMY/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/NpgJ-YRdTMY/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 26641
+    },
+    {
+      "url": "https://i.ytimg.com/vi/SdRdOFpaU_8/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/SdRdOFpaU_8/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 30396
+    },
+    {
+      "url": "https://i.ytimg.com/vi/Jk3T8Zq2McA/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/Jk3T8Zq2McA/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 29495
+    },
+    {
+      "url": "https://i.ytimg.com/vi/2WnhZdQJPdY/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/2WnhZdQJPdY/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 36403
+    },
+    {
+      "url": "https://i.ytimg.com/vi/qRfUER02lI8/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/qRfUER02lI8/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 14839
+    },
+    {
+      "url": "https://i.ytimg.com/vi/605v7ZbPY50/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/605v7ZbPY50/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 10267
+    },
+    {
+      "url": "https://i.ytimg.com/vi/G6FBpadNCfM/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/G6FBpadNCfM/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 7684
+    },
+    {
+      "url": "https://i.ytimg.com/vi/-VNZEDSUDAU/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/-VNZEDSUDAU/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 33865
+    },
+    {
+      "url": "https://i.ytimg.com/vi/SPU6OLuC0zU/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/SPU6OLuC0zU/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 13976
+    },
+    {
+      "url": "https://i.ytimg.com/vi/dE2NXLWWfNQ/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/dE2NXLWWfNQ/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 12017
+    },
+    {
+      "url": "https://i.ytimg.com/vi/lHZvFG4Lu4k/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/lHZvFG4Lu4k/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 6143
+    },
+    {
+      "url": "https://i.ytimg.com/vi/0xLKIEzQeEY/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/0xLKIEzQeEY/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 8883
+    },
+    {
+      "url": "https://i.ytimg.com/vi/KMnorle7roM/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/KMnorle7roM/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 7313
+    },
+    {
+      "url": "https://i.ytimg.com/vi/aE_kk_rwojA/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/aE_kk_rwojA/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 10553
+    },
+    {
+      "url": "https://i.ytimg.com/vi/nKcN7SqYXmI/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/nKcN7SqYXmI/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 10143
+    },
+    {
+      "url": "https://i.ytimg.com/vi/ero82XqekLA/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/ero82XqekLA/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 10146
+    },
+    {
+      "url": "https://i.ytimg.com/vi/dAPPPaP2F0U/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/dAPPPaP2F0U/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 9290
+    },
+    {
+      "url": "https://i.ytimg.com/vi/egCBsuNVe4Y/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/egCBsuNVe4Y/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 7517
+    },
+    {
+      "url": "https://i.ytimg.com/vi/l2nRv36SAck/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/l2nRv36SAck/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 8889
+    },
+    {
+      "url": "https://i.ytimg.com/vi/-ZvQQfpJULQ/hqdefault.jpg",
+      "path": "assets/i.ytimg.com/vi/-ZvQQfpJULQ/hqdefault.jpg",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/jpeg",
+      "size": 9186
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/superior-remodelers.webp",
+      "path": "assets/www.sharpify.io/reviews/results/superior-remodelers.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 80756
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/mntehnika.webp",
+      "path": "assets/www.sharpify.io/reviews/results/mntehnika.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 49948
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/sco-trading.webp",
+      "path": "assets/www.sharpify.io/reviews/results/sco-trading.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 50884
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/peldbaseiniem.webp",
+      "path": "assets/www.sharpify.io/reviews/results/peldbaseiniem.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 72460
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/evodeck.webp",
+      "path": "assets/www.sharpify.io/reviews/results/evodeck.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 57304
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/arken4.webp",
+      "path": "assets/www.sharpify.io/reviews/results/arken4.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 83136
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/volko-engineering.webp",
+      "path": "assets/www.sharpify.io/reviews/results/volko-engineering.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 50094
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/msprojekti.webp",
+      "path": "assets/www.sharpify.io/reviews/results/msprojekti.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 35752
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/3d-ad.webp",
+      "path": "assets/www.sharpify.io/reviews/results/3d-ad.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 35518
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/tipiarq.webp",
+      "path": "assets/www.sharpify.io/reviews/results/tipiarq.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 56744
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/xtend-design.webp",
+      "path": "assets/www.sharpify.io/reviews/results/xtend-design.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 49062
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-0.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-0.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 71924
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-1.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-1.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 93184
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-2.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-2.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 65420
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-3.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-3.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 100300
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-4.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-4.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 82618
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-5.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-5.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 85928
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-6.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-6.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 100992
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-7.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-7.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 93930
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-8.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-8.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 73314
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-9.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-9.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 72836
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-10.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-10.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 69988
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-11.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-11.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 74732
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-12.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-12.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 74970
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-13.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-13.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 72536
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/en-slide-14.webp",
+      "path": "assets/www.sharpify.io/reviews/results/en-slide-14.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 52166
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/lv-slide-0.webp",
+      "path": "assets/www.sharpify.io/reviews/results/lv-slide-0.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 57188
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/lv-slide-1.webp",
+      "path": "assets/www.sharpify.io/reviews/results/lv-slide-1.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 51210
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/lv-slide-2.webp",
+      "path": "assets/www.sharpify.io/reviews/results/lv-slide-2.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 75524
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/lv-slide-3.webp",
+      "path": "assets/www.sharpify.io/reviews/results/lv-slide-3.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 84488
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/lv-slide-4.webp",
+      "path": "assets/www.sharpify.io/reviews/results/lv-slide-4.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 80048
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/results/lv-slide-5.webp",
+      "path": "assets/www.sharpify.io/reviews/results/lv-slide-5.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 75432
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/?lang=en",
+      "path": "assets/www.sharpify.io/reviews/__37b0951468",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-109.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-109.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 8978
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-005.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-005.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 51062
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-224.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-224.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 95440
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-111.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-111.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 26512
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-112.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-112.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 42916
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-009.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-009.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 34788
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-113.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-113.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 28110
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-225.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-225.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 55874
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-013.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-013.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 63542
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-128.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-128.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 17652
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-132.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-132.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 11130
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-016.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-016.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 27802
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-226.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-226.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 53706
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-137.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-137.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 18348
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-138.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-138.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 19982
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-017.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-017.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 26136
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-139.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-139.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 37504
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-227.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-227.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 57242
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-271.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-271.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 14748
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-350.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-350.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 26024
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-140.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-140.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 45708
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-369.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-369.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 32346
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-383.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-383.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 12766
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-021.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-021.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 37262
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-141.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-141.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 32454
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-026.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-026.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 47502
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-355.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-355.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 22146
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-228.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-228.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 79978
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-142.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-142.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 19576
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-143.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-143.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 43968
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-028.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-028.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 68412
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-144.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-144.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 23714
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-340.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-340.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 19992
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-229.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-229.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 12324
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-145.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-145.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 23376
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-029.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-029.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 24392
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-146.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-146.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 39420
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-147.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-147.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 37192
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-230.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-230.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 16092
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-031.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-031.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 46494
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-148.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-148.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 155400
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-037.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-037.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 48790
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-351.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-351.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 11524
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-285.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-285.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 15622
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-370.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-370.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 13868
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-384.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-384.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 11838
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-333.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-333.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 41924
+    },
+    {
+      "url": "https://www.sharpify.io/reviews/wins/win-149.webp",
+      "path": "assets/www.sharpify.io/reviews/wins/win-149.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 132430
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/evodeck_logo.png",
+      "path": "assets/www.sharpify.io/builders/assets/cases/evodeck_logo.png",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/png",
+      "size": 36680
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/peldbaseiniem_logo.png",
+      "path": "assets/www.sharpify.io/builders/assets/cases/peldbaseiniem_logo.png",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/png",
+      "size": 60399
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/scologo-w.png",
+      "path": "assets/www.sharpify.io/builders/assets/cases/scologo-w.png",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/png",
+      "size": 10275
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/remodelerslogo.png",
+      "path": "assets/www.sharpify.io/builders/assets/cases/remodelerslogo.png",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/png",
+      "size": 6480
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/mnlogo-w.png",
+      "path": "assets/www.sharpify.io/builders/assets/cases/mnlogo-w.png",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/png",
+      "size": 50825
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/arken4logo.png",
+      "path": "assets/www.sharpify.io/builders/assets/cases/arken4logo.png",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/png",
+      "size": 7732
+    },
+    {
+      "url": "https://www.sharpify.io/builders/assets/cases/xtendlogo.webp",
+      "path": "assets/www.sharpify.io/builders/assets/cases/xtendlogo.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 1410
+    },
+    {
+      "url": "https://www.sharpify.io/buvnieki/",
+      "path": "assets/www.sharpify.io/buvnieki/",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "text/html; charset=UTF-8"
+    },
+    {
+      "url": "https://www.sharpify.io/resources/img/v3/niks-cam.webp",
+      "path": "assets/www.sharpify.io/resources/img/v3/niks-cam.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 14024
+    },
+    {
+      "url": "https://www.sharpify.io/resources/img/v3/niks-face.webp",
+      "path": "assets/www.sharpify.io/resources/img/v3/niks-face.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 5496
+    },
+    {
+      "url": "https://www.sharpify.io/resources/img/v3/bb-main.webp",
+      "path": "assets/www.sharpify.io/resources/img/v3/bb-main.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 30276
+    },
+    {
+      "url": "https://www.sharpify.io/resources/img/v3/bb-logo.webp",
+      "path": "assets/www.sharpify.io/resources/img/v3/bb-logo.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 3076
+    },
+    {
+      "url": "https://www.sharpify.io/resources/img/v3/bb-2.webp",
+      "path": "assets/www.sharpify.io/resources/img/v3/bb-2.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 14436
+    },
+    {
+      "url": "https://www.sharpify.io/resources/img/v3/bb-3.webp",
+      "path": "assets/www.sharpify.io/resources/img/v3/bb-3.webp",
+      "kind": "runtime-image",
+      "status": 200,
+      "type": "image/webp",
+      "size": 19094
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIOOaBXso.woff2",
+      "path": "assets/fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIOOaBXso.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 28928
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIMeaBXso.woff2",
+      "path": "assets/fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIMeaBXso.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 20776
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIOuaBXso.woff2",
+      "path": "assets/fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIOuaBXso.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 13096
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIO-aBXso.woff2",
+      "path": "assets/fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofIO-aBXso.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 35588
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExdy3sGt9zz86GPwyKK58VXh.woff2",
+      "path": "assets/fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExdy3sGt9zz86GPwyKK58VXh.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 15344
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExdy3sGt9zz86GPwyKy58Q.woff2",
+      "path": "assets/fonts.gstatic.com/s/dmsans/v17/rP2Wp2ywxg089UriCZaSExdy3sGt9zz86GPwyKy58Q.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 28464
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZ2IHSeH.woff2",
+      "path": "assets/fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZ2IHSeH.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 31292
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "path": "assets/fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 62724
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjgn7MsNo.woff2",
+      "path": "assets/fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjgn7MsNo.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 12384
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjjH7M.woff2",
+      "path": "assets/fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjjH7M.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 22128
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zsTjmbI.woff2",
+      "path": "assets/fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zsTjmbI.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 11604
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjg.woff2",
+      "path": "assets/fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjg.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 21032
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2",
+      "path": "assets/fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 6712
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2",
+      "path": "assets/fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 18940
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+      "path": "assets/fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 22288
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DbZs.woff2",
+      "path": "assets/fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DbZs.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 10280
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+      "path": "assets/fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 20156
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+      "path": "assets/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 1640
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+      "path": "assets/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 8872
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+      "path": "assets/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 6836
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+      "path": "assets/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 5888
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+      "path": "assets/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 11624
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+      "path": "assets/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+      "kind": "browser-font",
+      "status": 200,
+      "type": "font/woff2",
+      "size": 31432
+    }
+  ]
+}

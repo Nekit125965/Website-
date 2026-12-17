@@ -1,0 +1,5 @@
+
+/* <![CDATA[ */
+var ohioVariables = {"url":"#","view_cart":"View Cart","add_to_cart_message":"has been added to the cart","subscribe_popup_enable":"","notification_enable":""};
+//# sourceURL=ohio-main-js-extra
+/* ]]> */

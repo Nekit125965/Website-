@@ -1,0 +1,7 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  var hamburgerButton = document.querySelector('.icon-button.hamburger');
+  if (hamburgerButton) {
+    hamburgerButton.setAttribute('aria-label', 'Menu');
+  }
+});

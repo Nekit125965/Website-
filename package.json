@@ -1,0 +1,9 @@
+{
+  "name": "sharpify-local-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Sharpify snapshot and enhanced local experience",
+  "engines": { "node": ">=22.12" },
+  "scripts": { "start": "node server.cjs", "capture": "node scripts/capture.cjs", "build": "node scripts/build.cjs", "test": "node scripts/test.cjs", "compare": "node scripts/compare.cjs", "showcase": "node scripts/showcase.cjs" },
+  "devDependencies": { "playwright": "^1.58.0", "pngjs": "^7.0.0", "pixelmatch": "^7.1.0" }
+}

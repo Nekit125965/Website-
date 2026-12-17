@@ -1,0 +1,22 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  var links = document.querySelectorAll('a'); // Select all 'a' elements
+  links.forEach(function (link) {
+    // Check if the link has text content
+    var linkText = link.innerText.trim();
+    if (!linkText) {
+      // If not, use the URL, stripping out the protocol and non-alphanumeric chars
+      var urlText = link.href.replace(/^https?:\/\/(www\.)?/i, '') // Remove protocol and www
+                             .replace(/\/$/, '') // Remove trailing slash
+                             .replace(/[^a-zA-Z0-9\-\/]/g, ' ') // Replace non-alphanumeric chars with space
+                             .replace(/\//g, ' > ') // Optional: replace remaining slashes with ' > ' for readability
+                             .trim();
+      // Set the cleaned URL text as the aria-label
+      link.setAttribute('aria-label', urlText);
+    } else if (!link.getAttribute('aria-label')) {
+      // If the link has text, but no aria-label, set the text as the aria-label
+      link.setAttribute('aria-label', linkText);
+    }
+  });
+});
+

@@ -1,0 +1,31 @@
+
+(function () {
+  /* Trigger all items in a row left-to-right when the row enters the viewport */
+  function setupRow(parentId, staggerMs) {
+    var parent = document.querySelector('[data-id="' + parentId + '"]');
+    if (!parent) return;
+
+    /* direct children that carry the animation */
+    var inner = parent.querySelector('.e-con-inner') || parent;
+    var items = Array.from(inner.children).filter(function (el) {
+      return el.classList.contains('animated') && el.classList.contains('fadeInUp');
+    });
+    if (!items.length) return;
+
+    var fired = false;
+    var obs = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting || fired) return;
+      fired = true;
+      obs.disconnect();
+      items.forEach(function (el, i) {
+        setTimeout(function () { el.classList.add('doe-visible'); }, i * staggerMs);
+      });
+    }, { threshold: 0.12 });
+
+    obs.observe(parent);
+  }
+
+  setupRow('7351a34', 130);  /* logo row 1 – 6 items, 130 ms apart */
+  setupRow('a1dd341', 130);  /* logo row 2 – 6 items, 130 ms apart */
+  setupRow('ace71f8', 100);  /* stat cards  – 5 items, 100 ms apart */
+})();

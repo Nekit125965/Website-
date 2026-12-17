@@ -1,0 +1,15 @@
+/* Auto language routing, homepage "/" only: a saved LV pick, or (no pick) a browser that lists Latvian, goes to /lv/. A /lv/ URL is never sent to English. Only a real EN/LV click saves sf_lang; the browser-language guess is not saved (saving it used to bounce English-browser visitors off /lv/ on their 2nd visit). Preserves ?query + #hash. */
+(function(){try{
+var onLV=/^\/lv(\/|$)/.test(location.pathname);
+if(!onLV){var s=null;try{s=localStorage.getItem("sf_lang");}catch(e){}
+var lv=s==="lv";
+if(!s){var ls=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||""];
+lv=ls.some(function(l){return /^lv/i.test(l);});}
+if(lv){location.replace("/lv/"+location.search+location.hash);return;}}
+}catch(e){}
+document.addEventListener("click",function(e){
+var a=e.target.closest&&e.target.closest(".lang-dropdown a");if(!a)return;
+var h=a.getAttribute("href")||"",t=(a.textContent||"").trim().toUpperCase();
+if(/\/lv\/?$/.test(h)||t==="LV"){try{localStorage.setItem("sf_lang","lv");}catch(e){}}
+else if(h==="/"||t==="EN"){try{localStorage.setItem("sf_lang","en");}catch(e){}}
+});})();

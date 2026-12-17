@@ -1,0 +1,385 @@
+{
+  "media": {
+    "accountId": 1407567,
+    "accountHashedId": "qihze0ipg9",
+    "accountKey": "wistia-production_1407567",
+    "analyticsHost": "https://distillery.wistia.net",
+    "formsHost": "https://app.wistia.com",
+    "formEventsApi": "/form-stream/1.0.0",
+    "aspectRatio": 1.7777777777777777,
+    "assets": [
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "original",
+        "slug": "original",
+        "display_name": "Original File",
+        "details": {},
+        "width": 1920,
+        "height": 1080,
+        "size": 949023314,
+        "bitrate": 14169,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "av_stream_metadata": "{\"FastStart\":true,\"Audio\":{\"bitRate\":317373,\"channels\":2,\"channelLayout\":\"stereo\",\"Codec ID\":\"mp4a-40-2\",\"codec\":\"aac\",\"codecType\":\"audio\",\"duration\":523.24,\"sampleFormat\":\"fltp\",\"sampleRate\":48000},\"Video\":{\"bitRate\":14185233,\"Codec ID\":\"avc1\",\"codec\":\"h264\",\"colorPrimaries\":\"bt709\",\"colorSpace\":\"bt709\",\"colorTransfer\":\"bt709\",\"duration\":523.24,\"height\":1080,\"pixelFormat\":\"yuv420p\",\"rFrameRate\":\"25/1\",\"width\":1920}}"
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/7634e8146bd50ec9128424d023634e91.bin",
+        "created_at": 1771615239
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "iphone_video",
+        "slug": "mp4_h264_424k",
+        "display_name": "360p",
+        "details": {},
+        "container": "mp4",
+        "codec": "h264",
+        "width": 640,
+        "height": 360,
+        "ext": "mp4",
+        "size": 28442933,
+        "bitrate": 424,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "max_bitrate": 1256016,
+          "average_bitrate": 434873,
+          "early_max_bitrate": 725112,
+          "av_stream_metadata": "{\"FastStart\":true,\"Audio\":{\"channels\":2,\"channelLayout\":\"stereo\",\"Codec ID\":\"mp4a-40-2\",\"codec\":\"aac\",\"codecType\":\"audio\",\"duration\":523.239388,\"sampleFormat\":\"fltp\",\"sampleRate\":44100},\"Video\":{\"avgFrameRate\":\"25/1\",\"bitRate\":\"302309\",\"Codec ID\":\"avc1\",\"codec\":\"h264\",\"colorPrimaries\":\"bt709\",\"colorSpace\":\"bt709\",\"colorTransfer\":\"bt709\",\"duration\":523.24,\"height\":360,\"pixelFormat\":\"yuv420p\",\"rFrameRate\":\"25/1\",\"width\":640}}",
+          "built_by": "render-pipeline",
+          "time_to_ready": 18.371905658
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/ab8ce66a687982d7d67eba9ab4ecb16a1c219391.bin",
+        "created_at": 1771615239,
+        "segment_duration": 3,
+        "opt_vbitrate": 1200
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "mp4_video",
+        "slug": "mp4_h264_271k",
+        "display_name": "224p",
+        "details": {},
+        "container": "mp4",
+        "codec": "h264",
+        "width": 400,
+        "height": 224,
+        "ext": "mp4",
+        "size": 18210585,
+        "bitrate": 271,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "max_bitrate": 457344,
+          "average_bitrate": 278428,
+          "early_max_bitrate": 417648,
+          "av_stream_metadata": "{\"Audio\":{\"channels\":2,\"channelLayout\":\"stereo\",\"Codec ID\":\"mp4a-40-2\",\"codec\":\"aac\",\"codecType\":\"audio\",\"duration\":523.239388,\"sampleFormat\":\"fltp\",\"sampleRate\":44100},\"Video\":{\"avgFrameRate\":\"25/1\",\"bitRate\":\"145956\",\"Codec ID\":\"avc1\",\"codec\":\"h264\",\"colorPrimaries\":\"bt709\",\"colorSpace\":\"bt709\",\"colorTransfer\":\"bt709\",\"duration\":523.24,\"height\":224,\"pixelFormat\":\"yuv420p\",\"rFrameRate\":\"25/1\",\"width\":400}}",
+          "built_by": "gen3-split-n-stitch",
+          "time_to_ready": 36.294361199
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/3df7216b2f75f102b6d5ab78e3ff0788127ef28c.bin",
+        "created_at": 1771615239,
+        "segment_duration": 3,
+        "opt_vbitrate": 300
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "md_mp4_video",
+        "slug": "mp4_h264_670k",
+        "display_name": "540p",
+        "details": {},
+        "container": "mp4",
+        "codec": "h264",
+        "width": 960,
+        "height": 540,
+        "ext": "mp4",
+        "size": 44896141,
+        "bitrate": 670,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "max_bitrate": 1663280,
+          "average_bitrate": 686432,
+          "early_max_bitrate": 1187936,
+          "av_stream_metadata": "{\"Audio\":{\"channels\":2,\"channelLayout\":\"stereo\",\"Codec ID\":\"mp4a-40-2\",\"codec\":\"aac\",\"codecType\":\"audio\",\"duration\":523.239388,\"sampleFormat\":\"fltp\",\"sampleRate\":44100},\"Video\":{\"avgFrameRate\":\"25/1\",\"bitRate\":\"553849\",\"Codec ID\":\"avc1\",\"codec\":\"h264\",\"colorPrimaries\":\"bt709\",\"colorSpace\":\"bt709\",\"colorTransfer\":\"bt709\",\"duration\":523.24,\"height\":540,\"pixelFormat\":\"yuv420p\",\"rFrameRate\":\"25/1\",\"width\":960}}",
+          "built_by": "gen3-split-n-stitch",
+          "time_to_ready": 42.403427206
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/eacd7e9a563b84b5c76a189c103d5d5968692bb1.bin",
+        "created_at": 1771615239,
+        "segment_duration": 3,
+        "opt_vbitrate": 1800
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "hd_mp4_video",
+        "slug": "mp4_h264_991k",
+        "display_name": "720p",
+        "details": {},
+        "container": "mp4",
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "ext": "mp4",
+        "size": 66416937,
+        "bitrate": 991,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "max_bitrate": 2687456,
+          "average_bitrate": 1015471,
+          "early_max_bitrate": 1714784,
+          "av_stream_metadata": "{\"Audio\":{\"channels\":2,\"channelLayout\":\"stereo\",\"Codec ID\":\"mp4a-40-2\",\"codec\":\"aac\",\"codecType\":\"audio\",\"duration\":523.239388,\"sampleFormat\":\"fltp\",\"sampleRate\":44100},\"Video\":{\"avgFrameRate\":\"25/1\",\"bitRate\":\"882875\",\"Codec ID\":\"avc1\",\"codec\":\"h264\",\"colorPrimaries\":\"bt709\",\"colorSpace\":\"bt709\",\"colorTransfer\":\"bt709\",\"duration\":523.24,\"height\":720,\"pixelFormat\":\"yuv420p\",\"rFrameRate\":\"25/1\",\"width\":1280}}",
+          "built_by": "gen3-split-n-stitch",
+          "time_to_ready": 51.720554428
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/9e9a7f8a834ca191aa78f9bc6a1363a4f9d4b4f6.bin",
+        "created_at": 1771615239,
+        "segment_duration": 3,
+        "opt_vbitrate": 3750
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "hd_mp4_video",
+        "slug": "mp4_h264_1868k",
+        "display_name": "1080p",
+        "details": {},
+        "container": "mp4",
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "ext": "mp4",
+        "size": 125135772,
+        "bitrate": 1868,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "max_bitrate": 4180592,
+          "average_bitrate": 1913244,
+          "early_max_bitrate": 3281072,
+          "av_stream_metadata": "{\"FastStart\":true,\"Audio\":{\"channels\":2,\"channelLayout\":\"stereo\",\"Codec ID\":\"mp4a-40-2\",\"codec\":\"aac\",\"codecType\":\"audio\",\"duration\":523.239388,\"sampleFormat\":\"fltp\",\"sampleRate\":44100},\"Video\":{\"avgFrameRate\":\"25/1\",\"bitRate\":\"1780661\",\"Codec ID\":\"avc1\",\"codec\":\"h264\",\"colorPrimaries\":\"bt709\",\"colorSpace\":\"bt709\",\"colorTransfer\":\"bt709\",\"duration\":523.24,\"height\":1080,\"pixelFormat\":\"yuv420p\",\"rFrameRate\":\"25/1\",\"width\":1920}}",
+          "built_by": "render-pipeline",
+          "time_to_ready": 31.270751691
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/11f76d64637492db6802713d86cb9640e97cb228.bin",
+        "created_at": 1771615239,
+        "segment_duration": 3,
+        "opt_vbitrate": 5625
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "storyboard",
+        "slug": "storyboard_2000x2240",
+        "display_name": "Storyboard",
+        "details": {},
+        "width": 2000,
+        "height": 2240,
+        "ext": "jpg",
+        "size": 712408,
+        "bitrate": 0,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "frame_count": 200,
+          "aspect_ratio": 1.7777778,
+          "frame_height": 112,
+          "frame_width": 200,
+          "built_by": "render-pipeline",
+          "time_to_ready": 16.043175461
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/4a4828d929c43f4bcf19076745780418a3674033.bin",
+        "created_at": 1771615239
+      },
+      {
+        "is_enhanced": false,
+        "is_composite_layer": false,
+        "type": "still_image",
+        "slug": "still_image_1920x1080",
+        "display_name": "Thumbnail Image",
+        "details": {},
+        "width": 1920,
+        "height": 1080,
+        "size": 1153927,
+        "bitrate": 0,
+        "public": true,
+        "status": 2,
+        "progress": 1,
+        "metadata": {
+          "av_stream_metadata": "{\"FastStart\":false,\"Audio\":{},\"Video\":{\"codec\":\"png\",\"colorSpace\":\"gbr\",\"height\":1080,\"pixelFormat\":\"rgba\",\"rFrameRate\":\"25/1\",\"width\":1920}}"
+        },
+        "url": "https://embed-ssl.wistia.com/deliveries/d0d4cbf3aeb06a6783abdce1ae54fa92.bin",
+        "created_at": 1771617620
+      }
+    ],
+    "branding": true,
+    "createdAt": 1771615239,
+    "distilleryUrl": "https://distillery.wistia.com/x",
+    "duration": 523.24,
+    "enableCustomerLogo": false,
+    "firstEmbedForAccount": false,
+    "firstShareForAccount": false,
+    "availableTranscripts": [
+      {
+        "bcp47LanguageTag": "en",
+        "familyName": "English",
+        "familyNativeName": "English",
+        "hasCaptions": true,
+        "hasVideoStream": false,
+        "name": "English",
+        "nativeName": "English",
+        "wistiaLanguageCode": "eng",
+        "language": "eng",
+        "ietf_language_tag": "eng",
+        "alpha3_terminologic": "eng",
+        "alpha3_bibliographic": "eng",
+        "iso639_2_language_code": "en",
+        "english_name": "English",
+        "native_name": "English",
+        "right_to_left": false,
+        "alpha3Bibliographic": "eng",
+        "alpha3Terminologic": "eng",
+        "ietfLanguageTag": "eng",
+        "iso6392LanguageCode": "en",
+        "genericName": "English",
+        "genericNativeName": "English"
+      }
+    ],
+    "hashedId": "epk4bn8q5h",
+    "mediaId": 144557204,
+    "mediaKey": "wistia-production_144557204",
+    "mediaType": "Video",
+    "name": "MS Solution",
+    "preloadPreference": null,
+    "progress": 1,
+    "protected": false,
+    "projectId": 6279075,
+    "seoDescription": "a Sharpify's first project video",
+    "showAbout": true,
+    "status": 2,
+    "type": "Video",
+    "playableWithoutInstantHls": true,
+    "stats": {
+      "loadCount": 25872,
+      "playCount": 14784,
+      "uniqueLoadCount": 14476,
+      "uniquePlayCount": 8051,
+      "averageEngagement": 0.0624558
+    },
+    "trackingTransmitInterval": 20,
+    "liveStreamEventDetails": null,
+    "integrations": {},
+    "tagManager": true,
+    "captions": [
+      {
+        "language": "eng",
+        "text": "If you're looking to grow, we would love to provide a service and be your partners in your growth. And we provide an MS solution service, and I wanna briefly explain our experience and then exactly how we could help you to achieve more clients and grow your sales. So our experience, we have generated fifty million for our clients. We have two point three thousand clients.\n\nWe have one thousand plus reviews. We have clients around the whole world, more than twenty five countries. We have a team of fifteen experts, experts in paid media, sales funnels, copywriting, email marketing, organic traffic, etcetera. And we have a business podcast, what we do, which called black box, where we interview business owners from one million to three billion here in Auriga or sometimes virtually online.\n\nAnd we have also been featured on Forbes cover of Baltics. And here are some of the reviews and testimonials and video interviews we have with customers. And it's pretty cool. Like Aiden, who three x his business, or Peter who generate a hundred thousand in three months.\n\nAnd many examples where we're booking four hundred calls, five euro per lead, five hundred twenty five calls, and etcetera. Here are some data about our own company from Latvia. In our company in Latvia, we have generated approximately seven to eight hundred thousand euros in revenue. This is the Forbes cover, which I was telling you, and we have also the ClickFunnels awards.\n\nThis is a small image from the podcast, and here are some of the customers we are working with, which are also in Latvia banks, also from America, also in Europe, many, many big customers and also small customers. How we might help you? So we help you to build and develop a system to predictably acquire more clients, allowing you to focus on sales. So you get your target clients to raise their hand and come to you showing interest daily.\n\nAnd it will look something like this where every day you receive potential customers who are coming to you and wanting your services and interest in your services. So every day, for example, today it's eight forty four in the morning and I already have eight potential customers showed interest just today. And typically our clients are facing some of these problems and challenges. They lack a predictable client flow.\n\nThey're relying solely on referrals. Their offer doesn't stand out leading customers to choose their competition. They're stuck maybe at the same business level for years or for months. There may be posting content with zero results, and they have the inability to acquire larger customers, larger contracts.\n\nAnd the root cause is you don't have a marketing and sales system that is based on data. You're maybe doing something like that. So today, I will show you the system and how to solve all of these issues or some of them. Okay?\n\nSo first thing, we create a sexy offer for our customers using the Vilkem method with seven steroids. This will help you to be new, unique, and different in the marketplace, making sure you stand out from the competition. Here is the explanation of what Vilka means is the vehicle, incentive, length, kinda client, mission, or goal for the client. Making sure you are the newer BMW as you can see in the image.\n\nHere's an example. Grille three thousand nine hundred or grill made with Scandinavian principles comes with grill cleaning kit, also with accessories, also with grilling instructions, how to make the perfect steak, how to make vegetables. We will deliver it, install it, show you how it works. Also, you can do six payments of six hundred ninety seven or and additionally, you're getting one year guarantee.\n\nThe same product or service, but better offer, more value. The second thing we do is building the marketing system, the systemization as we call it. This will ensure you're getting one to ten qualified people showing interest every day that they're interested in your services. And you can turn this on and off depending on if you need customers right now, you need more customers right now, or what is the situation.\n\nHere, you can see how it will look, and our team will take care of the visuals, the videos, the text, the headlines, the targeting, the automation, the reporting, everything we need to ensure you're getting flow of customers. And here's a quick example where you can see people signing up today. One, two, three, four, five, six, seven, eight people showing interest, leaving their phone number, email. What is their business size?\n\nWhat are they interested about? And then booking calls, booking appointments, booking meetings to speak with our representatives to talk about how we can help them in their business journey. And we do this exactly for you so you get that result. And the third thing is we're installing our Shopify app, which will help you to sell more ten to twenty percent more sales because you'll have a unit unified database.\n\nYou'll have the system, the infrastructure to never miss a lead, to get instant lead alerts, to have proper follow-up. So you close more, you make more, and you get more customers for your business. And also our team will adjust it and set it up for you specifically. And here you can see an example.\n\nWell, so let's say last month, I wanna check out the pipeline as sales. So here, let's say I wanna check out last month. I can see last month, we generated thirty two customers, and we generated sixty eight thousand euros in revenue for our service business. And the system shows you how many customers you generated, how what's the lead flow, what's the sales flow, etcetera, and everything you need to sell more deals.\n\nAnd the fourth thing is we will build this system for you. You will have a private manager who's gonna do these things for you. They will report to you monthly. They will improve, adjust.\n\nAnd if something happens, they will also redo some things because life or business is not perfect. There will be some mountains to climb, and we will climb them together. We will also have a WhatsApp group for communication. If you don't have WhatsApp, we can use an email.\n\nAnd as a bonus, I personally will be every week available to maybe provide some more context to systems, to tools, to automations, to reporting, etcetera, so you have the maximum result. And we're also sharing all of our SOPs, all of our templates, all of our workflows, all of our funnels, and everything we do for you as a customer so you can also implement some of these things in your business additionally so you have more value with our collaboration. And the outcome of our collaboration, target clients come to you. You have confidence in where your next client is coming from.\n\nYou have a system that actually works. You have the freedom to focus on sales and business development, and you have a partner who understands marketing and provides stability. You might be asking, will this work for me? Marketing always works.\n\nIt's just depending on how efficient and how good it is, depending on how much money you're making from it. So in our experience, ninety nine point ninety nine percent chance that we're gonna generate potential customers coming to you. The question might be how many of them will be able to sell? We have some benchmarks in your regions so our sales representatives can share that information and tell you what could be expected and how many of those deals should you be able to close.\n\nAnd if you're not being able to close, we will provide assistance and help so you can do that. How much time and costs are involved? From you, in the first weeks, we will need at least one to two hours of your time to get all of the specifics we need in order to build a proper marketing system to generate interest and potential customers. After that, it is less time.\n\nYour time will be spent mostly on doing sales, selling, improving your business. And the costs, our services initially are starting from two thousand. Then once we have it set up, the monthly ongoing fees for longer partnership, they are much, much lower, and our team will explain specifics. Can it be paused?\n\nYes. You get big contracts. You don't have any more staff to handle them. It can be paused so you can rebuild your business, and then we can relaunch and do it again.\n\nWhat happens if there are no results? Typically, our team will rebuild the offer, try to different angle to make sure we're getting the marketing right so you can focus on sales. What if I already have a CRM? Great question.\n\nNo problems. Most likely, it is also able most likely, we will be able to integrate it so you will still receive them in your CRM. So you don't need to change your business, but we will just add on top of your business as a partner to provide stability and more client flow. Next steps, schedule a call below this video with our team so we can get started and help you with your business.\n\nOr second thing, if my colleague send you this video, please reply to him or her with stay sharp so they know you saw the video and they know you are an action taker. You are ready to make moves. So as you can see here, maybe on the side, there's it's saying stay sharp and make a move. And do that right now so that we know you saw this video."
+      }
+    ],
+    "hls_enabled": true,
+    "embed_options": {
+      "opaqueControls": "false",
+      "playerColor": "000000",
+      "playerColorGradient": {
+        "on": "false",
+        "colors": [
+          [
+            "#2949E5",
+            "0"
+          ],
+          [
+            "#8fafff",
+            "1"
+          ]
+        ]
+      },
+      "plugin": {
+        "videoThumbnail": {
+          "trimStart": "0",
+          "trimEnd": "30",
+          "hashedId": "epk4bn8q5h",
+          "on": "true",
+          "clickForSound": {
+            "on": "true",
+            "showText": "true"
+          }
+        },
+        "captions-v1": {
+          "on": "true"
+        }
+      },
+      "volumeControl": "true",
+      "fullscreenButton": "true",
+      "controlsVisibleOnLoad": "true",
+      "bpbTime": "false",
+      "vulcan": true,
+      "stillUrl": "https://embed-ssl.wistia.com/deliveries/d0d4cbf3aeb06a6783abdce1ae54fa92.png",
+      "unalteredStillImageAsset": {
+        "url": "https://embed-ssl.wistia.com/deliveries/8ee61e63aaafb19e2f583a942a2367dedd6ca1d1.jpg?image_resize=960",
+        "width": "960",
+        "height": "540"
+      },
+      "newRoundedIcons": true,
+      "shouldShowCaptionsSettings": true
+    },
+    "embedOptions": {
+      "opaqueControls": "false",
+      "playerColor": "000000",
+      "playerColorGradient": {
+        "on": "false",
+        "colors": [
+          [
+            "#2949E5",
+            "0"
+          ],
+          [
+            "#8fafff",
+            "1"
+          ]
+        ]
+      },
+      "plugin": {
+        "videoThumbnail": {
+          "trimStart": "0",
+          "trimEnd": "30",
+          "hashedId": "epk4bn8q5h",
+          "on": "true",
+          "clickForSound": {
+            "on": "true",
+            "showText": "true"
+          }
+        },
+        "captions-v1": {
+          "on": "true"
+        }
+      },
+      "volumeControl": "true",
+      "fullscreenButton": "true",
+      "controlsVisibleOnLoad": "true",
+      "bpbTime": "false",
+      "vulcan": true,
+      "stillUrl": "https://embed-ssl.wistia.com/deliveries/d0d4cbf3aeb06a6783abdce1ae54fa92.png",
+      "unalteredStillImageAsset": {
+        "url": "https://embed-ssl.wistia.com/deliveries/8ee61e63aaafb19e2f583a942a2367dedd6ca1d1.jpg?image_resize=960",
+        "width": "960",
+        "height": "540"
+      },
+      "newRoundedIcons": true,
+      "shouldShowCaptionsSettings": true
+    }
+  },
+  "options": {}
+}

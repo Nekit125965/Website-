@@ -1,0 +1,11 @@
+
+// document.addEventListener('DOMContentLoaded', (event) => {
+//   // Select all '.ohio-widget.dynamic-text > span.dynamic' elements
+//   var dynamicSpans = document.querySelectorAll('.ohio-widget.dynamic-text > span.dynamic');
+
+//   // Loop through all found span elements
+//   dynamicSpans.forEach(function(span) {
+//     // Add 'role' attribute to 'span'
+//     span.setAttribute('role', 'heading');
+//   });
+// });

@@ -1,0 +1,33 @@
+
+    document.addEventListener("DOMContentLoaded", () => {
+  // Select all the card elements
+  const cards = document.querySelectorAll(".card");
+
+  // Add mousemove event listener to the window
+  window.addEventListener("mousemove", (ev) => {
+    cards.forEach((card) => {
+      const blob = card.querySelector(".blob");
+      const fakeblob = card.querySelector(".fakeblob");
+
+      // Get the bounding rectangle of the fakeblob element
+      const rec = fakeblob.getBoundingClientRect();
+
+      // Animate the blob element to follow the cursor
+      blob.animate(
+        [
+          {
+            transform: `translate(${ev.clientX - rec.left - rec.width / 2}px, ${ev.clientY - rec.top - rec.height / 2}px)`,
+          },
+        ],
+        {
+          duration: 300,
+          fill: "forwards",
+        }
+      );
+
+      // Make the blob visible
+      blob.style.opacity = "1";
+    });
+  });
+});
+

@@ -1,0 +1,1 @@
+(function(){var h=document.getElementById('masthead');if(h&&h.classList.contains('sf-hdr')){var f=function(){h.classList.toggle('sf-scrolled',(window.scrollY||window.pageYOffset)>30);};f();window.addEventListener('scroll',f,{passive:true});}})();

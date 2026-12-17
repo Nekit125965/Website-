@@ -1,0 +1,115 @@
+
+/* Auto-select the phone country code from the visitor's location.
+   Added 2026-08-25 after a US lead submitted "+1 (229) 271-7703" while the
+   hidden dialCode was still on the Latvian default, so Slack received the
+   mangled "+371 +1 (229) 271-7703".
+
+   Detection order: IANA timezone (no network call, no IP lookup, works
+   offline and cannot be blocked) -> navigator.languages region -> keep +371.
+   Runs after the two dial IIFEs and only before the user touches the field,
+   so a manual choice always wins. */
+(function () {
+  var TZ = {
+    // North America
+    "America/New_York":"us","America/Detroit":"us","America/Chicago":"us","America/Denver":"us",
+    "America/Phoenix":"us","America/Los_Angeles":"us","America/Anchorage":"us","Pacific/Honolulu":"us",
+    "America/Boise":"us","America/Juneau":"us","America/Sitka":"us","America/Nome":"us",
+    "America/Indiana/Indianapolis":"us","America/Kentucky/Louisville":"us","America/Menominee":"us",
+    "America/North_Dakota/Center":"us","America/Adak":"us",
+    "America/Toronto":"ca","America/Montreal":"ca","America/Vancouver":"ca","America/Edmonton":"ca",
+    "America/Winnipeg":"ca","America/Halifax":"ca","America/St_Johns":"ca","America/Regina":"ca",
+    "America/Mexico_City":"mx","America/Monterrey":"mx","America/Tijuana":"mx","America/Cancun":"mx",
+    "America/Merida":"mx","America/Chihuahua":"mx",
+    // South America
+    "America/Sao_Paulo":"br","America/Bahia":"br","America/Fortaleza":"br","America/Recife":"br",
+    "America/Manaus":"br","America/Belem":"br","America/Argentina/Buenos_Aires":"ar",
+    "America/Buenos_Aires":"ar","America/Santiago":"cl","America/Bogota":"co",
+    // Europe
+    "Europe/Riga":"lv","Europe/Vilnius":"lt","Europe/Tallinn":"ee","Europe/London":"gb",
+    "Europe/Dublin":"ie","Europe/Berlin":"de","Europe/Busingen":"de","Europe/Paris":"fr",
+    "Europe/Madrid":"es","Atlantic/Canary":"es","Africa/Ceuta":"es","Europe/Rome":"it",
+    "Europe/Amsterdam":"nl","Europe/Brussels":"be","Europe/Vienna":"at","Europe/Zurich":"ch",
+    "Europe/Stockholm":"se","Europe/Oslo":"no","Europe/Copenhagen":"dk","Europe/Helsinki":"fi",
+    "Europe/Warsaw":"pl","Europe/Prague":"cz","Europe/Budapest":"hu","Europe/Bucharest":"ro",
+    "Europe/Athens":"gr","Europe/Lisbon":"pt","Atlantic/Azores":"pt","Atlantic/Madeira":"pt",
+    "Europe/Kyiv":"ua","Europe/Kiev":"ua","Europe/Uzhgorod":"ua","Europe/Zaporozhye":"ua",
+    "Europe/Istanbul":"tr","Asia/Istanbul":"tr",
+    // Middle East + Africa
+    "Asia/Jerusalem":"il","Asia/Tel_Aviv":"il","Asia/Dubai":"ae","Asia/Riyadh":"sa",
+    "Asia/Qatar":"qa","Asia/Kuwait":"kw","Asia/Bahrain":"bh","Africa/Cairo":"eg",
+    "Africa/Johannesburg":"za","Africa/Lagos":"ng","Africa/Nairobi":"ke",
+    // Asia Pacific
+    "Asia/Kolkata":"in","Asia/Calcutta":"in","Asia/Shanghai":"cn","Asia/Urumqi":"cn",
+    "Asia/Chongqing":"cn","Asia/Harbin":"cn","Asia/Tokyo":"jp","Asia/Seoul":"kr",
+    "Asia/Singapore":"sg","Asia/Kuala_Lumpur":"my","Asia/Kuching":"my","Asia/Bangkok":"th",
+    "Asia/Ho_Chi_Minh":"vn","Asia/Saigon":"vn","Asia/Jakarta":"id","Asia/Makassar":"id",
+    "Asia/Jayapura":"id","Asia/Pontianak":"id","Asia/Manila":"ph",
+    "Australia/Sydney":"au","Australia/Melbourne":"au","Australia/Brisbane":"au",
+    "Australia/Perth":"au","Australia/Adelaide":"au","Australia/Darwin":"au","Australia/Hobart":"au",
+    "Pacific/Auckland":"nz"
+  };
+
+  function detect() {
+    try {
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (tz && TZ[tz]) return TZ[tz];
+    } catch (e) {}
+    try {
+      var langs = navigator.languages && navigator.languages.length
+        ? navigator.languages : [navigator.language || ""];
+      for (var i = 0; i < langs.length; i++) {
+        var m = String(langs[i]).match(/[-_]([A-Za-z]{2})$/);
+        if (m) return m[1].toLowerCase();
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function apply(iso) {
+    document.querySelectorAll(".ssf-dial-wrap").forEach(function (wrap) {
+      var opt = wrap.querySelector('.ssf-dial-option[data-iso="' + iso + '"]');
+      if (!opt) return;
+      wrap.querySelectorAll(".ssf-dial-option").forEach(function (o) {
+        o.classList.remove("selected");
+      });
+      opt.classList.add("selected");
+      var flag = wrap.querySelector(".ssf-dial-flag");
+      var code = wrap.querySelector('[id^="ssf-dial-code"]');
+      var hidden = wrap.querySelector('input[name="dialCode"]');
+      if (flag) {
+        flag.src = "https://flagcdn.com/w20/" + iso + ".png";
+        flag.alt = iso.toUpperCase();
+      }
+      if (code) code.textContent = opt.dataset.code;
+      if (hidden) hidden.value = opt.dataset.code;
+    });
+  }
+
+  /* If someone types a full international number (+1..., 00...), the country
+     code is already in what they typed. Blank the hidden field so the server
+     cannot prefix a second one. Restore it when they clear the "+". */
+  function guardDoublePrefix() {
+    document.querySelectorAll('input[name="phone"]').forEach(function (input) {
+      var form = input.form || document;
+      var hidden = form.querySelector ? form.querySelector('input[name="dialCode"]') : null;
+      if (!hidden) return;
+      var original = hidden.value;
+      input.addEventListener("input", function () {
+        var v = input.value.replace(/[\s()\-]/g, "");
+        hidden.value = /^(\+|00)/.test(v) ? "" : original;
+      });
+    });
+  }
+
+  function init() {
+    var iso = detect();
+    if (iso && iso !== "lv") apply(iso);
+    guardDoublePrefix();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

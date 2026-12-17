@@ -1,0 +1,49 @@
+
+document.addEventListener("DOMContentLoaded", () => {
+  const cardData = [
+    {
+      id: "1095d74",
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>',
+      badge: "↑ growing every quarter",
+      context: "Tracked across all active client campaigns"
+    },
+    {
+      id: "0c796a6",
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+      badge: "↑ global experience",
+      context: "Countries we have battle-tested our strategies in"
+    },
+    {
+      id: "bbd67ee",
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+      badge: "↑ and growing",
+      context: "Serving clients all around the world"
+    }
+  ];
+
+  cardData.forEach(({ id, icon, badge, context }) => {
+    const inner = document.querySelector('[data-id="' + id + '"]');
+    if (!inner) return;
+
+    const iconEl = document.createElement("div");
+    iconEl.className = "sharp-card-icon";
+    iconEl.innerHTML = icon;
+    inner.insertBefore(iconEl, inner.firstChild);
+
+    const counter = inner.querySelector(".ohio-widget.counter");
+    if (!counter) return;
+
+    const badgeEl = document.createElement("div");
+    badgeEl.className = "sharp-card-badge";
+    badgeEl.textContent = badge;
+    counter.parentNode.insertBefore(badgeEl, counter);
+
+    const titleEl = counter.querySelector("h6.title");
+    if (titleEl) {
+      const ctxEl = document.createElement("p");
+      ctxEl.className = "sharp-card-context";
+      ctxEl.textContent = context;
+      titleEl.after(ctxEl);
+    }
+  });
+});

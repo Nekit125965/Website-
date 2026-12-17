@@ -1,0 +1,21 @@
+{
+  "info": {
+    "h1": "500 112px / 120.96px \"DM Sans\", sans-serif",
+    "rect": {
+      "x": 0,
+      "y": 218,
+      "width": 1440,
+      "height": 241.90625,
+      "top": 218,
+      "right": 1440,
+      "bottom": 459.90625,
+      "left": 0
+    },
+    "scroll": 1440,
+    "width": 1440,
+    "bg": "rgb(255, 255, 255)"
+  },
+  "errors": [],
+  "missing": [],
+  "outbound": []
+}

@@ -1,0 +1,9 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  // Select the element with ID 'get-free-audit' and the 'a' element inside it
+  var auditLink = document.querySelector('#get-free-audit a.ohio-widget.button');
+  if (auditLink) {
+    // Set the new aria-label
+    auditLink.setAttribute('aria-label', 'Get a Free Audit');
+  }
+});

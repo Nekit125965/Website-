@@ -1,0 +1,12 @@
+# https://www.sharpify.io/robots.txt
+User-agent: *
+Allow: /
+
+# Thank-you / confirmation pages carry a noindex meta tag instead of a
+# Disallow here. A Disallow would stop Google reading the noindex, which
+# keeps an already-indexed URL indexed forever.
+
+# AI search crawlers are deliberately allowed. AI answers are a real
+# discovery channel for us and we want to be quotable there.
+
+Sitemap: https://www.sharpify.io/sitemap.xml

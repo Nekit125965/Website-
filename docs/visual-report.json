@@ -1,0 +1,2022 @@
+{
+  "date": "2026-12-17T19:31:36.022Z",
+  "method": "Viewport pixel diff at threshold 0.15; CSS and slider transform frozen for repeatability. Homepage also compares the static hero above the animated card rail. Embedded third-party players and live booking intentionally disconnected locally.",
+  "comparisons": [
+    {
+      "route": "/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reference": "screenshots/reference-home-desktop.png",
+      "local": "screenshots/original-home-desktop.png",
+      "diff": "screenshots/diff-home-desktop.png",
+      "viewportMismatchPercent": 3.247,
+      "remoteH1": {
+        "text": "New projects and deals for your business",
+        "font": "500 112px / 120.96px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218,
+          "width": 1440,
+          "height": 241.90625,
+          "top": 218,
+          "right": 1440,
+          "bottom": 459.90625,
+          "left": 0
+        }
+      },
+      "localH1": {
+        "text": "New projects and deals for your business",
+        "font": "500 112px / 120.96px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218,
+          "width": 1440,
+          "height": 241.90625,
+          "top": 218,
+          "right": 1440,
+          "bottom": 459.90625,
+          "left": 0
+        }
+      },
+      "staticHeroHeight": 597,
+      "staticHeroMismatchPercent": 0
+    },
+    {
+      "route": "/reviews/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reference": "screenshots/reference-reviews-desktop.png",
+      "local": "screenshots/original-reviews-desktop.png",
+      "diff": "screenshots/diff-reviews-desktop.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Real results from real clients",
+        "font": "500 68px / 72.08px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 144,
+          "y": 150,
+          "width": 1152,
+          "height": 72.078125,
+          "top": 150,
+          "right": 1296,
+          "bottom": 222.078125,
+          "left": 144
+        }
+      },
+      "localH1": {
+        "text": "Real results from real clients",
+        "font": "500 68px / 72.08px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 144,
+          "y": 150,
+          "width": 1152,
+          "height": 72.078125,
+          "top": 150,
+          "right": 1296,
+          "bottom": 222.078125,
+          "left": 144
+        }
+      }
+    },
+    {
+      "route": "/resources/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reference": "screenshots/reference-resources-desktop.png",
+      "local": "screenshots/original-resources-desktop.png",
+      "diff": "screenshots/diff-resources-desktop.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Free tools to get more clients",
+        "font": "500 68px / 72.08px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 270,
+          "y": 160,
+          "width": 900,
+          "height": 72.078125,
+          "top": 160,
+          "right": 1170,
+          "bottom": 232.078125,
+          "left": 270
+        }
+      },
+      "localH1": {
+        "text": "Free tools to get more clients",
+        "font": "500 68px / 72.08px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 270,
+          "y": 160,
+          "width": 900,
+          "height": 72.078125,
+          "top": 160,
+          "right": 1170,
+          "bottom": 232.078125,
+          "left": 270
+        }
+      }
+    },
+    {
+      "route": "/builders/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reference": "screenshots/reference-builders-desktop.png",
+      "local": "screenshots/original-builders-desktop.png",
+      "diff": "screenshots/diff-builders-desktop.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Copy the New MS €50M home service business system\n        that creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+        "font": "700 32px / 48px \"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "rect": {
+          "x": 190,
+          "y": 126.3125,
+          "width": 1060,
+          "height": 199.734375,
+          "top": 126.3125,
+          "right": 1250,
+          "bottom": 326.046875,
+          "left": 190
+        }
+      },
+      "localH1": {
+        "text": "Copy the New MS €50M home service business system\n        that creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+        "font": "700 32px / 48px \"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "rect": {
+          "x": 190,
+          "y": 126.3125,
+          "width": 1060,
+          "height": 199.734375,
+          "top": 126.3125,
+          "right": 1250,
+          "bottom": 326.046875,
+          "left": 190
+        }
+      }
+    },
+    {
+      "route": "/lv/dati/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reference": "screenshots/reference-lv-dati-desktop.png",
+      "local": "screenshots/original-lv-dati-desktop.png",
+      "diff": "screenshots/diff-lv-dati-desktop.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Klientu piesaistes izmaksas pa nozarēm:atrodi savu nozari un izrēķini pats",
+        "font": "700 56px / 60.48px Figtree, system-ui, -apple-system, sans-serif",
+        "rect": {
+          "x": 144,
+          "y": 252.484375,
+          "width": 646.5,
+          "height": 241.875,
+          "top": 252.484375,
+          "right": 790.5,
+          "bottom": 494.359375,
+          "left": 144
+        }
+      },
+      "localH1": {
+        "text": "Klientu piesaistes izmaksas pa nozarēm:atrodi savu nozari un izrēķini pats",
+        "font": "700 56px / 60.48px Figtree, system-ui, -apple-system, sans-serif",
+        "rect": {
+          "x": 144,
+          "y": 252.484375,
+          "width": 646.5,
+          "height": 241.875,
+          "top": 252.484375,
+          "right": 790.5,
+          "bottom": 494.359375,
+          "left": 144
+        }
+      }
+    },
+    {
+      "route": "/lv/",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000
+      },
+      "reference": "screenshots/reference-lv-desktop.png",
+      "local": "screenshots/original-lv-desktop.png",
+      "diff": "screenshots/diff-lv-desktop.png",
+      "viewportMismatchPercent": 3.928,
+      "remoteH1": {
+        "text": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+        "font": "500 112px / 150.08px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218,
+          "width": 1440,
+          "height": 300.15625,
+          "top": 218,
+          "right": 1440,
+          "bottom": 518.15625,
+          "left": 0
+        }
+      },
+      "localH1": {
+        "text": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+        "font": "500 112px / 150.08px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218,
+          "width": 1440,
+          "height": 300.15625,
+          "top": 218,
+          "right": 1440,
+          "bottom": 518.15625,
+          "left": 0
+        }
+      }
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "reference": "screenshots/reference-home-tablet.png",
+      "local": "screenshots/original-home-tablet.png",
+      "diff": "screenshots/diff-home-tablet.png",
+      "viewportMismatchPercent": 3.358,
+      "remoteH1": {
+        "text": "New projects and deals for your business",
+        "font": "500 48px / 55.2px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218.0625,
+          "width": 768,
+          "height": 110.375,
+          "top": 218.0625,
+          "right": 768,
+          "bottom": 328.4375,
+          "left": 0
+        }
+      },
+      "localH1": {
+        "text": "New projects and deals for your business",
+        "font": "500 48px / 55.2px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218.0625,
+          "width": 768,
+          "height": 110.375,
+          "top": 218.0625,
+          "right": 768,
+          "bottom": 328.4375,
+          "left": 0
+        }
+      },
+      "staticHeroHeight": 466,
+      "staticHeroMismatchPercent": 0
+    },
+    {
+      "route": "/reviews/",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "reference": "screenshots/reference-reviews-tablet.png",
+      "local": "screenshots/original-reviews-tablet.png",
+      "diff": "screenshots/diff-reviews-tablet.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Real results from real clients",
+        "font": "500 46.08px / 48.8448px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 104,
+          "width": 720,
+          "height": 48.828125,
+          "top": 104,
+          "right": 744,
+          "bottom": 152.828125,
+          "left": 24
+        }
+      },
+      "localH1": {
+        "text": "Real results from real clients",
+        "font": "500 46.08px / 48.8448px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 104,
+          "width": 720,
+          "height": 48.828125,
+          "top": 104,
+          "right": 744,
+          "bottom": 152.828125,
+          "left": 24
+        }
+      }
+    },
+    {
+      "route": "/resources/",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "reference": "screenshots/reference-resources-tablet.png",
+      "local": "screenshots/original-resources-tablet.png",
+      "diff": "screenshots/diff-resources-tablet.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Free tools to get more clients",
+        "font": "500 46.08px / 48.8448px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 112,
+          "width": 720,
+          "height": 48.828125,
+          "top": 112,
+          "right": 744,
+          "bottom": 160.828125,
+          "left": 24
+        }
+      },
+      "localH1": {
+        "text": "Free tools to get more clients",
+        "font": "500 46.08px / 48.8448px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 112,
+          "width": 720,
+          "height": 48.828125,
+          "top": 112,
+          "right": 744,
+          "bottom": 160.828125,
+          "left": 24
+        }
+      }
+    },
+    {
+      "route": "/builders/",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "reference": "screenshots/reference-builders-tablet.png",
+      "local": "screenshots/original-builders-tablet.png",
+      "diff": "screenshots/diff-builders-tablet.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Copy the New MS €50M home service business system\n        that creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+        "font": "700 32px / 48px \"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "rect": {
+          "x": 23.046875,
+          "y": 126.3125,
+          "width": 721.90625,
+          "height": 134.796875,
+          "top": 126.3125,
+          "right": 744.953125,
+          "bottom": 261.109375,
+          "left": 23.046875
+        }
+      },
+      "localH1": {
+        "text": "Copy the New MS €50M home service business system\n        that creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+        "font": "700 32px / 48px \"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "rect": {
+          "x": 23.046875,
+          "y": 126.3125,
+          "width": 721.90625,
+          "height": 134.796875,
+          "top": 126.3125,
+          "right": 744.953125,
+          "bottom": 261.109375,
+          "left": 23.046875
+        }
+      }
+    },
+    {
+      "route": "/lv/dati/",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "reference": "screenshots/reference-lv-dati-tablet.png",
+      "local": "screenshots/original-lv-dati-tablet.png",
+      "diff": "screenshots/diff-lv-dati-tablet.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Klientu piesaistes izmaksas pa nozarēm:atrodi savu nozari un izrēķini pats",
+        "font": "700 36.864px / 39.8131px Figtree, system-ui, -apple-system, sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 232.484375,
+          "width": 720,
+          "height": 79.59375,
+          "top": 232.484375,
+          "right": 744,
+          "bottom": 312.078125,
+          "left": 24
+        }
+      },
+      "localH1": {
+        "text": "Klientu piesaistes izmaksas pa nozarēm:atrodi savu nozari un izrēķini pats",
+        "font": "700 36.864px / 39.8131px Figtree, system-ui, -apple-system, sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 232.484375,
+          "width": 720,
+          "height": 79.59375,
+          "top": 232.484375,
+          "right": 744,
+          "bottom": 312.078125,
+          "left": 24
+        }
+      }
+    },
+    {
+      "route": "/lv/",
+      "viewport": {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      "reference": "screenshots/reference-lv-tablet.png",
+      "local": "screenshots/original-lv-tablet.png",
+      "diff": "screenshots/diff-lv-tablet.png",
+      "viewportMismatchPercent": 3.698,
+      "remoteH1": {
+        "text": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+        "font": "500 48px / 64.32px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218.0625,
+          "width": 768,
+          "height": 128.625,
+          "top": 218.0625,
+          "right": 768,
+          "bottom": 346.6875,
+          "left": 0
+        }
+      },
+      "localH1": {
+        "text": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+        "font": "500 48px / 64.32px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 0,
+          "y": 218.0625,
+          "width": 768,
+          "height": 128.625,
+          "top": 218.0625,
+          "right": 768,
+          "bottom": 346.6875,
+          "left": 0
+        }
+      }
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reference": "screenshots/reference-home-mobile.png",
+      "local": "screenshots/original-home-mobile.png",
+      "diff": "screenshots/diff-home-mobile.png",
+      "viewportMismatchPercent": 3.511,
+      "remoteH1": {
+        "text": "New projects and deals for your business",
+        "font": "500 40.56px / 43.8048px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 10,
+          "y": 188,
+          "width": 370,
+          "height": 131.390625,
+          "top": 188,
+          "right": 380,
+          "bottom": 319.390625,
+          "left": 10
+        }
+      },
+      "localH1": {
+        "text": "New projects and deals for your business",
+        "font": "500 40.56px / 43.8048px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 10,
+          "y": 188,
+          "width": 370,
+          "height": 131.390625,
+          "top": 188,
+          "right": 380,
+          "bottom": 319.390625,
+          "left": 10
+        }
+      },
+      "staticHeroHeight": 489,
+      "staticHeroMismatchPercent": 0
+    },
+    {
+      "route": "/reviews/",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reference": "screenshots/reference-reviews-mobile.png",
+      "local": "screenshots/original-reviews-mobile.png",
+      "diff": "screenshots/diff-reviews-mobile.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Real results from real clients",
+        "font": "500 31px / 34.72px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 18,
+          "y": 94,
+          "width": 354,
+          "height": 34.71875,
+          "top": 94,
+          "right": 372,
+          "bottom": 128.71875,
+          "left": 18
+        }
+      },
+      "localH1": {
+        "text": "Real results from real clients",
+        "font": "500 31px / 34.72px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 18,
+          "y": 94,
+          "width": 354,
+          "height": 34.71875,
+          "top": 94,
+          "right": 372,
+          "bottom": 128.71875,
+          "left": 18
+        }
+      }
+    },
+    {
+      "route": "/resources/",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reference": "screenshots/reference-resources-mobile.png",
+      "local": "screenshots/original-resources-mobile.png",
+      "diff": "screenshots/diff-resources-mobile.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Free tools to get more clients",
+        "font": "500 38px / 40.28px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 18,
+          "y": 100,
+          "width": 354,
+          "height": 80.53125,
+          "top": 100,
+          "right": 372,
+          "bottom": 180.53125,
+          "left": 18
+        }
+      },
+      "localH1": {
+        "text": "Free tools to get more clients",
+        "font": "500 38px / 40.28px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 18,
+          "y": 100,
+          "width": 354,
+          "height": 80.53125,
+          "top": 100,
+          "right": 372,
+          "bottom": 180.53125,
+          "left": 18
+        }
+      }
+    },
+    {
+      "route": "/builders/",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reference": "screenshots/reference-builders-mobile.png",
+      "local": "screenshots/original-builders-mobile.png",
+      "diff": "screenshots/diff-builders-mobile.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Copy the New MS €50M home service business system\n        that creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+        "font": "700 32px / 48px \"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "rect": {
+          "x": 11.703125,
+          "y": 119.5625,
+          "width": 366.59375,
+          "height": 148.796875,
+          "top": 119.5625,
+          "right": 378.296875,
+          "bottom": 268.359375,
+          "left": 11.703125
+        }
+      },
+      "localH1": {
+        "text": "Copy the New MS €50M home service business system\n        that creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+        "font": "700 32px / 48px \"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "rect": {
+          "x": 11.703125,
+          "y": 119.5625,
+          "width": 366.59375,
+          "height": 148.796875,
+          "top": 119.5625,
+          "right": 378.296875,
+          "bottom": 268.359375,
+          "left": 11.703125
+        }
+      }
+    },
+    {
+      "route": "/lv/dati/",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reference": "screenshots/reference-lv-dati-mobile.png",
+      "local": "screenshots/original-lv-dati-mobile.png",
+      "diff": "screenshots/diff-lv-dati-mobile.png",
+      "viewportMismatchPercent": 0,
+      "remoteH1": {
+        "text": "Klientu piesaistes izmaksas pa nozarēm:atrodi savu nozari un izrēķini pats",
+        "font": "700 32px / 34.56px Figtree, system-ui, -apple-system, sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 232.484375,
+          "width": 342,
+          "height": 138.1875,
+          "top": 232.484375,
+          "right": 366,
+          "bottom": 370.671875,
+          "left": 24
+        }
+      },
+      "localH1": {
+        "text": "Klientu piesaistes izmaksas pa nozarēm:atrodi savu nozari un izrēķini pats",
+        "font": "700 32px / 34.56px Figtree, system-ui, -apple-system, sans-serif",
+        "rect": {
+          "x": 24,
+          "y": 232.484375,
+          "width": 342,
+          "height": 138.1875,
+          "top": 232.484375,
+          "right": 366,
+          "bottom": 370.671875,
+          "left": 24
+        }
+      }
+    },
+    {
+      "route": "/lv/",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "reference": "screenshots/reference-lv-mobile.png",
+      "local": "screenshots/original-lv-mobile.png",
+      "diff": "screenshots/diff-lv-mobile.png",
+      "viewportMismatchPercent": 2.589,
+      "remoteH1": {
+        "text": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+        "font": "500 40.56px / 54.3504px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 10,
+          "y": 188,
+          "width": 370,
+          "height": 217.375,
+          "top": 188,
+          "right": 380,
+          "bottom": 405.375,
+          "left": 10
+        }
+      },
+      "localH1": {
+        "text": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+        "font": "500 40.56px / 54.3504px \"DM Sans\", sans-serif",
+        "rect": {
+          "x": 10,
+          "y": 188,
+          "width": 370,
+          "height": 217.375,
+          "top": 188,
+          "right": 380,
+          "bottom": 405.375,
+          "left": 10
+        }
+      }
+    }
+  ],
+  "devtools": {
+    "protocol": "Chrome DevTools Protocol",
+    "elements": {
+      "nodeId": 1,
+      "backendNodeId": 2,
+      "nodeType": 9,
+      "nodeName": "#document",
+      "localName": "",
+      "nodeValue": "",
+      "childNodeCount": 2,
+      "children": [
+        {
+          "nodeId": 2,
+          "parentId": 1,
+          "backendNodeId": 198,
+          "nodeType": 10,
+          "nodeName": "html",
+          "localName": "",
+          "nodeValue": "",
+          "publicId": "",
+          "systemId": ""
+        },
+        {
+          "nodeId": 3,
+          "parentId": 1,
+          "backendNodeId": 199,
+          "nodeType": 1,
+          "nodeName": "HTML",
+          "localName": "html",
+          "nodeValue": "",
+          "childNodeCount": 2,
+          "attributes": [
+            "class",
+            "sf-ann-off",
+            "lang",
+            "en-US",
+            "style",
+            "scroll-behavior: smooth;",
+            "data-version",
+            "original"
+          ],
+          "frameId": "ED0706B9186A98A676CAC7C9C38E8638"
+        }
+      ],
+      "documentURL": "http://localhost:4173/original/",
+      "baseURL": "http://localhost:4173/original/",
+      "xmlVersion": "",
+      "compatibilityMode": "NoQuirksMode",
+      "isScrollable": true
+    },
+    "computedH1": [
+      {
+        "name": "color-scheme",
+        "value": "normal"
+      },
+      {
+        "name": "forced-color-adjust",
+        "value": "auto"
+      },
+      {
+        "name": "accent-color",
+        "value": "auto"
+      },
+      {
+        "name": "color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "font-family",
+        "value": "\"DM Sans\", sans-serif"
+      },
+      {
+        "name": "font-feature-settings",
+        "value": "normal"
+      },
+      {
+        "name": "font-kerning",
+        "value": "auto"
+      },
+      {
+        "name": "font-language-override",
+        "value": "normal"
+      },
+      {
+        "name": "font-optical-sizing",
+        "value": "auto"
+      },
+      {
+        "name": "font-palette",
+        "value": "normal"
+      },
+      {
+        "name": "font-size",
+        "value": "112px"
+      },
+      {
+        "name": "font-size-adjust",
+        "value": "none"
+      },
+      {
+        "name": "font-stretch",
+        "value": "100%"
+      },
+      {
+        "name": "font-style",
+        "value": "normal"
+      },
+      {
+        "name": "font-synthesis-small-caps",
+        "value": "auto"
+      },
+      {
+        "name": "font-synthesis-style",
+        "value": "auto"
+      },
+      {
+        "name": "font-synthesis-weight",
+        "value": "auto"
+      },
+      {
+        "name": "font-variant-alternates",
+        "value": "normal"
+      },
+      {
+        "name": "font-variant-caps",
+        "value": "normal"
+      },
+      {
+        "name": "font-variant-east-asian",
+        "value": "normal"
+      },
+      {
+        "name": "font-variant-emoji",
+        "value": "normal"
+      },
+      {
+        "name": "font-variant-ligatures",
+        "value": "normal"
+      },
+      {
+        "name": "font-variant-numeric",
+        "value": "normal"
+      },
+      {
+        "name": "font-variant-position",
+        "value": "normal"
+      },
+      {
+        "name": "font-variation-settings",
+        "value": "normal"
+      },
+      {
+        "name": "font-weight",
+        "value": "500"
+      },
+      {
+        "name": "-webkit-font-smoothing",
+        "value": "antialiased"
+      },
+      {
+        "name": "background-color",
+        "value": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "name": "border-block-end-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-block-end-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-block-start-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-block-start-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-bottom-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-bottom-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-image-width",
+        "value": "1"
+      },
+      {
+        "name": "border-inline-end-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-inline-end-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-inline-start-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-inline-start-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-left-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-left-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-right-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-right-width",
+        "value": "0px"
+      },
+      {
+        "name": "border-top-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "border-top-width",
+        "value": "0px"
+      },
+      {
+        "name": "caret-color",
+        "value": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "name": "color-interpolation",
+        "value": "srgb"
+      },
+      {
+        "name": "color-interpolation-filters",
+        "value": "linearrgb"
+      },
+      {
+        "name": "color-rendering",
+        "value": "auto"
+      },
+      {
+        "name": "column-height",
+        "value": "auto"
+      },
+      {
+        "name": "column-rule-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "column-rule-width",
+        "value": "3px"
+      },
+      {
+        "name": "column-width",
+        "value": "auto"
+      },
+      {
+        "name": "contain-intrinsic-height",
+        "value": "none"
+      },
+      {
+        "name": "contain-intrinsic-width",
+        "value": "none"
+      },
+      {
+        "name": "flood-color",
+        "value": "rgb(0, 0, 0)"
+      },
+      {
+        "name": "height",
+        "value": "241.906px"
+      },
+      {
+        "name": "letter-spacing",
+        "value": "-4px"
+      },
+      {
+        "name": "lighting-color",
+        "value": "rgb(255, 255, 255)"
+      },
+      {
+        "name": "line-height",
+        "value": "120.96px"
+      },
+      {
+        "name": "margin-block-end",
+        "value": "12px"
+      },
+      {
+        "name": "margin-block-start",
+        "value": "0px"
+      },
+      {
+        "name": "margin-bottom",
+        "value": "12px"
+      },
+      {
+        "name": "margin-inline-end",
+        "value": "0px"
+      },
+      {
+        "name": "margin-inline-start",
+        "value": "0px"
+      },
+      {
+        "name": "margin-left",
+        "value": "0px"
+      },
+      {
+        "name": "margin-right",
+        "value": "0px"
+      },
+      {
+        "name": "margin-top",
+        "value": "0px"
+      },
+      {
+        "name": "margin-trim",
+        "value": "none"
+      },
+      {
+        "name": "max-height",
+        "value": "none"
+      },
+      {
+        "name": "max-width",
+        "value": "none"
+      },
+      {
+        "name": "min-height",
+        "value": "0px"
+      },
+      {
+        "name": "min-width",
+        "value": "0px"
+      },
+      {
+        "name": "outline-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "outline-width",
+        "value": "3px"
+      },
+      {
+        "name": "overflow-clip-margin",
+        "value": "0px"
+      },
+      {
+        "name": "padding-block-end",
+        "value": "0px"
+      },
+      {
+        "name": "padding-block-start",
+        "value": "0px"
+      },
+      {
+        "name": "padding-bottom",
+        "value": "0px"
+      },
+      {
+        "name": "padding-inline-end",
+        "value": "0px"
+      },
+      {
+        "name": "padding-inline-start",
+        "value": "0px"
+      },
+      {
+        "name": "padding-left",
+        "value": "0px"
+      },
+      {
+        "name": "padding-right",
+        "value": "0px"
+      },
+      {
+        "name": "padding-top",
+        "value": "0px"
+      },
+      {
+        "name": "page-margin-safety",
+        "value": ""
+      },
+      {
+        "name": "print-color-adjust",
+        "value": "economy"
+      },
+      {
+        "name": "row-rule-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "row-rule-width",
+        "value": "3px"
+      },
+      {
+        "name": "scroll-margin-block-end",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-block-start",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-bottom",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-inline-end",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-inline-start",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-left",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-right",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-margin-top",
+        "value": "0px"
+      },
+      {
+        "name": "scroll-padding-block-end",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-block-start",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-bottom",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-inline-end",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-inline-start",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-left",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-right",
+        "value": "auto"
+      },
+      {
+        "name": "scroll-padding-top",
+        "value": "auto"
+      },
+      {
+        "name": "scrollbar-color",
+        "value": "auto"
+      },
+      {
+        "name": "scrollbar-width",
+        "value": "auto"
+      },
+      {
+        "name": "shape-margin",
+        "value": "0px"
+      },
+      {
+        "name": "stop-color",
+        "value": "rgb(0, 0, 0)"
+      },
+      {
+        "name": "stroke-width",
+        "value": "1px"
+      },
+      {
+        "name": "text-decoration-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "text-emphasis-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "-webkit-mask-box-image-width",
+        "value": "auto"
+      },
+      {
+        "name": "-webkit-tap-highlight-color",
+        "value": "rgba(0, 0, 0, 0.18)"
+      },
+      {
+        "name": "-webkit-text-fill-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "-webkit-text-stroke-color",
+        "value": "rgb(248, 248, 248)"
+      },
+      {
+        "name": "-webkit-text-stroke-width",
+        "value": "0px"
+      },
+      {
+        "name": "width",
+        "value": "1440px"
+      },
+      {
+        "name": "--wp--preset--font-size--large",
+        "value": "17px"
+      },
+      {
+        "name": "--wp--preset--color--dark-light",
+        "value": "#32353C"
+      },
+      {
+        "name": "--wp--preset--color--dark-strong",
+        "value": "#24262B"
+      },
+      {
+        "name": "--wp--preset--color--vivid-purple",
+        "value": "#006633"
+      },
+      {
+        "name": "--wp--preset--color--pale-pink",
+        "value": "#f78da7"
+      },
+      {
+        "name": "--glow-color-strong",
+        "value": "rgba(0, 153, 76, 0.55)"
+      },
+      {
+        "name": "--fa-font-regular",
+        "value": "normal 400 1em/1 \"Font Awesome 6 Free\""
+      },
+      {
+        "name": "--wp--preset--color--cyan-bluish-gray",
+        "value": "#abb8c3"
+      },
+      {
+        "name": "--e-global-color-primary",
+        "value": "#6EC1E4"
+      },
+      {
+        "name": "--e-global-typography-secondary-font-weight",
+        "value": "400"
+      },
+      {
+        "name": "--wp--preset--color--vivid-green-cyan",
+        "value": "#00d084"
+      },
+      {
+        "name": "--fa-font-brands",
+        "value": "normal 400 1em/1 \"Font Awesome 6 Brands\""
+      },
+      {
+        "name": "--e-column-margin-right",
+        "value": "0em"
+      },
+      {
+        "name": "--wp--preset--color--beige-dark",
+        "value": "#A1824F"
+      },
+      {
+        "name": "--wp--preset--color--luminous-vivid-orange",
+        "value": "#ff6900"
+      },
+      {
+        "name": "--e-global-typography-primary-font-family",
+        "value": "\"Roboto\""
+      },
+      {
+        "name": "--wp--preset--font-size--x-large",
+        "value": "42px"
+      },
+      {
+        "name": "--e-global-typography-accent-font-weight",
+        "value": "500"
+      },
+      {
+        "name": "--wp--preset--font-size--normal",
+        "value": "15px"
+      },
+      {
+        "name": "--e-global-typography-primary-font-weight",
+        "value": "600"
+      },
+      {
+        "name": "--wp--preset--color--vivid-cyan-blue",
+        "value": "#0693e3"
+      },
+      {
+        "name": "--wp--preset--color--pale-cyan-blue",
+        "value": "#8ed1fc"
+      },
+      {
+        "name": "--wp--preset--font-size--small",
+        "value": "14px"
+      },
+      {
+        "name": "--wp--preset--font-size--larger",
+        "value": "20px"
+      },
+      {
+        "name": "--e-global-typography-secondary-font-family",
+        "value": "\"Roboto Slab\""
+      },
+      {
+        "name": "--e-global-typography-text-font-weight",
+        "value": "400"
+      },
+      {
+        "name": "--wp--preset--font-size--extra-small",
+        "value": "13px"
+      },
+      {
+        "name": "--wp--preset--color--brand-color",
+        "value": "#006633"
+      },
+      {
+        "name": "--e-global-color-text",
+        "value": "#7A7A7A"
+      },
+      {
+        "name": "--wp--preset--color--luminous-vivid-amber",
+        "value": "#fcb900"
+      },
+      {
+        "name": "--wp--preset--color--grey-strong",
+        "value": "#838998"
+      },
+      {
+        "name": "--wp--preset--color--vivid-red",
+        "value": "#cf2e2e"
+      },
+      {
+        "name": "--e-global-color-accent",
+        "value": "#61CE70"
+      },
+      {
+        "name": "--wp--preset--color--light-green-cyan",
+        "value": "#7bdcb5"
+      },
+      {
+        "name": "--e-column-margin-left",
+        "value": "0em"
+      },
+      {
+        "name": "--wp--preset--color--white",
+        "value": "#ffffff"
+      },
+      {
+        "name": "--e-global-typography-text-font-family",
+        "value": "\"Roboto\""
+      },
+      {
+        "name": "--wp--preset--font-size--medium",
+        "value": "20px"
+      },
+      {
+        "name": "--wp--preset--color--black",
+        "value": "#000000"
+      },
+      {
+        "name": "--e-global-color-secondary",
+        "value": "#54595F"
+      },
+      {
+        "name": "--glow-color",
+        "value": "rgba(0, 153, 76, 0.25)"
+      },
+      {
+        "name": "--fa-font-solid",
+        "value": "normal 900 1em/1 \"Font Awesome 6 Free\""
+      },
+      {
+        "name": "--e-global-typography-accent-font-family",
+        "value": "\"Roboto\""
+      }
+    ],
+    "sources": [
+      "http://localhost:4173/assets/local-runtime.js",
+      "http://localhost:4173/assets/www.sharpify.io/banner.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery-migrate.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/gsap.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/ScrollTrigger.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/index.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery-3.6.0.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/aos.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.event.move.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.compare.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/imagesloaded.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/masonry.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/isotope.pkgd.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/typed.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/core.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/lottie.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.masonry.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.clb-slider.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.mega-menu.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/jquery.tilt.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/hooks.min.js.download",
+      "http://localhost:4173/assets/www.sharpify.io/i18n.min.js.download"
+    ],
+    "network": [
+      {
+        "name": "http://localhost:4173/assets/local-runtime.js",
+        "bytes": 7229,
+        "duration": 3.700000286102295,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/header-footer-elementor.css",
+        "bytes": 1076,
+        "duration": 4.799999713897705,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/frontend.css",
+        "bytes": 83315,
+        "duration": 5.099999904632568,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/elementor-icons.min.css",
+        "bytes": 21903,
+        "duration": 5.299999713897705,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/banner.js.download",
+        "bytes": 69378,
+        "duration": 6.099999904632568,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/post-6.css",
+        "bytes": 1520,
+        "duration": 5.5,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/custom-frontend.min.css",
+        "bytes": 55147,
+        "duration": 5.599999904632568,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/fadeInUp.min.css",
+        "bytes": 430,
+        "duration": 6,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/fadeIn.min.css",
+        "bytes": 377,
+        "duration": 6.699999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-image.min.css",
+        "bytes": 514,
+        "duration": 6.800000190734863,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-heading.min.css",
+        "bytes": 860,
+        "duration": 6.800000190734863,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/motion-fx.min.css",
+        "bytes": 1078,
+        "duration": 7,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-video.min.css",
+        "bytes": 1543,
+        "duration": 7.199999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-divider.min.css",
+        "bytes": 4558,
+        "duration": 7.199999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-spacer.min.css",
+        "bytes": 2093,
+        "duration": 7.5,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/post-237929.css",
+        "bytes": 247993,
+        "duration": 8.700000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-lottie.min.css",
+        "bytes": 846,
+        "duration": 8.200000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/base-desktop.css",
+        "bytes": 3411,
+        "duration": 8.200000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/post-232793.css",
+        "bytes": 24882,
+        "duration": 8.700000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/style.css",
+        "bytes": 545448,
+        "duration": 9.5,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/fontawesome.min.css",
+        "bytes": 58285,
+        "duration": 9.700000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css",
+        "bytes": 103956,
+        "duration": 10.200000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-social-icons.min.css",
+        "bytes": 5410,
+        "duration": 11.099999904632568,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/brands.css",
+        "bytes": 853,
+        "duration": 11.199999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/fontawesome.css",
+        "bytes": 72484,
+        "duration": 11.399999618530273,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/solid.css",
+        "bytes": 853,
+        "duration": 11.5,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-blockquote.min.css",
+        "bytes": 5537,
+        "duration": 11.699999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-mega-menu.min.css",
+        "bytes": 20087,
+        "duration": 13,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/elementor-icons(1).min.css",
+        "bytes": 21903,
+        "duration": 10.799999713897705,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-icon-list.min.css",
+        "bytes": 10555,
+        "duration": 11,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-nav-menu.min.css",
+        "bytes": 27663,
+        "duration": 13,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/css",
+        "bytes": 104547,
+        "duration": 13.299999713897705,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/css(1)",
+        "bytes": 23862,
+        "duration": 13.400000095367432,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/css(2)",
+        "bytes": 16716,
+        "duration": 13.699999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/css(3)",
+        "bytes": 8392,
+        "duration": 13.699999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/fontawesome(1).min.css",
+        "bytes": 58371,
+        "duration": 13.900000095367432,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/solid.min.css",
+        "bytes": 808,
+        "duration": 14.199999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/bootstrap.min.css",
+        "bytes": 83729,
+        "duration": 15,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/brands.min.css",
+        "bytes": 809,
+        "duration": 15.199999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/local-base.css",
+        "bytes": 2132,
+        "duration": 15.199999809265137,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery-migrate.min.js.download",
+        "bytes": 13877,
+        "duration": 15.800000190734863,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.min.js.download",
+        "bytes": 87853,
+        "duration": 15.900000095367432,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/sharplogo.png",
+        "bytes": 15487,
+        "duration": 17.09999990463257,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.googleapis.com/css2__b66bbf6668",
+        "bytes": 8337,
+        "duration": 15.200000286102295,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/top.webp",
+        "bytes": 2670,
+        "duration": 16.800000190734863,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/evodeck_logo.png",
+        "bytes": 36980,
+        "duration": 17,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/peldbaseiniem_logo.png",
+        "bytes": 60699,
+        "duration": 17.100000381469727,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/scologo-w.png",
+        "bytes": 10575,
+        "duration": 25.90000009536743,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/remodelerslogo.png",
+        "bytes": 6780,
+        "duration": 51.700000286102295,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/arken4logo.png",
+        "bytes": 8032,
+        "duration": 51.700000286102295,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/mnlogo.jpg",
+        "bytes": 52010,
+        "duration": 51.90000009536743,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/gsap.min.js.download",
+        "bytes": 72514,
+        "duration": 25.899999618530273,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/xtendlogo.webp",
+        "bytes": 1710,
+        "duration": 53.19999980926514,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/video/sharpify-intro-poster.jpg",
+        "bytes": 1154227,
+        "duration": 55.09999990463257,
+        "type": "video"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/index.min.js.download",
+        "bytes": 12104,
+        "duration": 44.69999980926514,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/ScrollTrigger.min.js.download",
+        "bytes": 44875,
+        "duration": 44.799999713897705,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/widget-social-icons(1).min.css",
+        "bytes": 5410,
+        "duration": 44.69999980926514,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/custom-apple-webkit.min.css",
+        "bytes": 7013,
+        "duration": 44.69999980926514,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/flagcdn.com/w20/lv.png",
+        "bytes": 392,
+        "duration": 53.19999980926514,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/Met-Business-Partners-1-2.png",
+        "bytes": 10426,
+        "duration": 53.5,
+        "type": "img"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery-3.6.0.min.js.download",
+        "bytes": 89801,
+        "duration": 45,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/css(4)",
+        "bytes": 6373,
+        "duration": 44.69999980926514,
+        "type": "link"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/aos.min.js.download",
+        "bytes": 12837,
+        "duration": 46.90000009536743,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.event.move.min.js.download",
+        "bytes": 5837,
+        "duration": 47.09999990463257,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.compare.min.js.download",
+        "bytes": 2776,
+        "duration": 46.700000286102295,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/imagesloaded.min.js.download",
+        "bytes": 5820,
+        "duration": 46.90000009536743,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/masonry.min.js.download",
+        "bytes": 24438,
+        "duration": 47,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/isotope.pkgd.min.js.download",
+        "bytes": 35745,
+        "duration": 47,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/typed.min.js.download",
+        "bytes": 11653,
+        "duration": 48.80000019073486,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.masonry.min.js.download",
+        "bytes": 2119,
+        "duration": 48.60000038146973,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.mega-menu.min.js.download",
+        "bytes": 15962,
+        "duration": 48.90000009536743,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/core.min.js.download",
+        "bytes": 21764,
+        "duration": 48.80000019073486,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.clb-slider.min.js.download",
+        "bytes": 14313,
+        "duration": 48.80000019073486,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/lottie.min.js.download",
+        "bytes": 252888,
+        "duration": 49.30000019073486,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/jquery.tilt.min.js.download",
+        "bytes": 5630,
+        "duration": 50.89999961853027,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/hooks.min.js.download",
+        "bytes": 5961,
+        "duration": 51.09999990463257,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/i18n.min.js.download",
+        "bytes": 5614,
+        "duration": 51,
+        "type": "script"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+        "bytes": 37232,
+        "duration": 9.799999713897705,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/evodeck1.jpg",
+        "bytes": 343220,
+        "duration": 4.5,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/peldbaseiniem1.jpg",
+        "bytes": 135071,
+        "duration": 3.299999713897705,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/sco1.avif",
+        "bytes": 21062,
+        "duration": 2.5999999046325684,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/remodelers1.jpg",
+        "bytes": 225668,
+        "duration": 3.5999999046325684,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/mn1.jpg",
+        "bytes": 469527,
+        "duration": 4.599999904632568,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/arken4.jpg",
+        "bytes": 92742,
+        "duration": 3,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/www.sharpify.io/xtend.webp",
+        "bytes": 407420,
+        "duration": 5,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaB.woff2",
+        "bytes": 39428,
+        "duration": 15.900000095367432,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/instrumentsans/v4/pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr-yp2JGEJOH9npST3-Tfykyw.woff2",
+        "bytes": 17532,
+        "duration": 13.399999618530273,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAIpxRSW32.woff2",
+        "bytes": 14776,
+        "duration": 16,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiAo.woff2",
+        "bytes": 22184,
+        "duration": 15.199999809265137,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/vendor/fa-brands-400.woff2",
+        "bytes": 77036,
+        "duration": 17.90000009536743,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZtRSW32.woff2",
+        "bytes": 14648,
+        "duration": 18.40000009536743,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxRSW32.woff2",
+        "bytes": 14500,
+        "duration": 18.800000190734863,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAkJxRSW32.woff2",
+        "bytes": 14604,
+        "duration": 18.90000009536743,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxRR232VGM.woff2",
+        "bytes": 7664,
+        "duration": 8.700000286102295,
+        "type": "css"
+      },
+      {
+        "name": "http://localhost:4173/assets/cdn.prod.website-files.com/661d221b232559540c1a82d9/668bb75abc9310204c3f620b_favicon-32x32.png",
+        "bytes": 1762,
+        "duration": 1.6999998092651367,
+        "type": "other"
+      }
+    ]
+  }
+}

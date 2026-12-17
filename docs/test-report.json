@@ -1,0 +1,1579 @@
+{
+  "date": "2026-12-17T19:40:55.637Z",
+  "checks": [
+    {
+      "name": "Every captured page loads in both versions, desktop, tablet and mobile",
+      "passed": true
+    },
+    {
+      "name": "ROI default arithmetic: 60 leads, 12 clients, €30K revenue, €15K profit, 500%",
+      "passed": true
+    },
+    {
+      "name": "ROI input synchronization, negative scenarios and invalid values",
+      "passed": true
+    },
+    {
+      "name": "Tabs support arrow keys and accessible selection",
+      "passed": true
+    },
+    {
+      "name": "Case filters, dialog, Escape and focus restoration",
+      "passed": true
+    },
+    {
+      "name": "Service matching answers produce relevant plan and a local download",
+      "passed": true
+    },
+    {
+      "name": "Theme persists across reload and is keyboard accessible",
+      "passed": true
+    },
+    {
+      "name": "Original plan modal validates, submits only locally and restores focus",
+      "passed": true
+    },
+    {
+      "name": "EN/LV routes and localized Growth Lab work offline",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu and calculator fit a 390px viewport",
+      "passed": true
+    },
+    {
+      "name": "Main video loads from local storage with native controls",
+      "passed": true
+    },
+    {
+      "name": "Careers demo calendar offers sample slots and never books remotely",
+      "passed": true
+    },
+    {
+      "name": "POST requests are rejected and raw source is not publicly served",
+      "passed": true
+    },
+    {
+      "name": "No runtime JS errors, missing resources or outbound traffic",
+      "passed": true
+    }
+  ],
+  "pages": [
+    {
+      "url": "/original/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Sharpify | Get More Clients On Autopilot",
+      "h1": "New projects and deals\nfor your business",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Sharpify · Niks Jansons | Iegūsti klientus autopilotā",
+      "h1": "100 kvalificēti pieteikumi,\nvai strādājam bez maksas",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/reviews/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Client Results & Reviews | Sharpify",
+      "h1": "Real results from real clients",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/careers/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Careers at Sharpify | Marketing & Sales Jobs in Rīga",
+      "h1": "Join a high-performance team",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/builders/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify",
+      "h1": "COPY THE NEW MS €50M\nHOME SERVICE BUSINESS SYSTEM\nthat creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/buvnieki/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klienti būvniecības un remontdarbu uzņēmumiem | Sharpify",
+      "h1": "Pilns grafiks\nun lielāki darbi\nkatru nedēļu.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/resources/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaistes izmaksas pa nozarēm | Sharpify",
+      "h1": "Klientu piesaistes izmaksas pa nozarēm:\natrodi savu nozari un izrēķini pats",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/logu-montaza/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste logu uzņēmumiem | Sharpify",
+      "h1": "Klientu piesaiste logu uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/jumiki/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste jumiķiem | Sharpify",
+      "h1": "Klientu piesaiste jumiķiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/terases/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste terašu būvniekiem | Sharpify",
+      "h1": "Klientu piesaiste terašu būvniekiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/kanalizacija-septiki/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Kanalizācijas izbūve: klientu piesaistes izmaksas | Sharpify",
+      "h1": "Klientu piesaiste kanalizācijas izbūves uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/saules-paneli/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste saules paneļu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste saules paneļu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/siltumsukni/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste siltumsūkņu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste siltumsūkņu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/privacy/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Privacy Policy & Terms | Sharpify",
+      "h1": "Privacy Policy & Terms",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/resursi/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/thankyou/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Thank You — Sharpify",
+      "h1": "Thanks. Now pick a time.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/paldies/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Paldies — Sharpify",
+      "h1": "Paldies. Tagad izvēlies laiku.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/careers/thanks/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Application received — Sharpify",
+      "h1": "Application received",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/resources/unlocked/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Your resource is ready | Sharpify",
+      "h1": "You're in",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/careers/book/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Meet the Sharpify team | Careers",
+      "h1": "Meet us in person",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Sharpify | Get More Clients On Autopilot",
+      "h1": "New projects and deals\nfor your business",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Sharpify · Niks Jansons | Iegūsti klientus autopilotā",
+      "h1": "100 kvalificēti pieteikumi,\nvai strādājam bez maksas",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/reviews/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Client Results & Reviews | Sharpify",
+      "h1": "Real results from real clients",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Careers at Sharpify | Marketing & Sales Jobs in Rīga",
+      "h1": "Join a high-performance team",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/builders/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify",
+      "h1": "COPY THE NEW MS €50M\nHOME SERVICE BUSINESS SYSTEM\nthat creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/buvnieki/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klienti būvniecības un remontdarbu uzņēmumiem | Sharpify",
+      "h1": "Pilns grafiks\nun lielāki darbi\nkatru nedēļu.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/resources/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaistes izmaksas pa nozarēm | Sharpify",
+      "h1": "Klientu piesaistes izmaksas pa nozarēm:\natrodi savu nozari un izrēķini pats",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/logu-montaza/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste logu uzņēmumiem | Sharpify",
+      "h1": "Klientu piesaiste logu uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/jumiki/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste jumiķiem | Sharpify",
+      "h1": "Klientu piesaiste jumiķiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/terases/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste terašu būvniekiem | Sharpify",
+      "h1": "Klientu piesaiste terašu būvniekiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/kanalizacija-septiki/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Kanalizācijas izbūve: klientu piesaistes izmaksas | Sharpify",
+      "h1": "Klientu piesaiste kanalizācijas izbūves uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/saules-paneli/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste saules paneļu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste saules paneļu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/siltumsukni/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Klientu piesaiste siltumsūkņu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste siltumsūkņu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/privacy/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Privacy Policy & Terms | Sharpify",
+      "h1": "Privacy Policy & Terms",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/resursi/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/thankyou/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Thank You — Sharpify",
+      "h1": "Thanks. Now pick a time.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/paldies/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Paldies — Sharpify",
+      "h1": "Paldies. Tagad izvēlies laiku.",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/thanks/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Application received — Sharpify",
+      "h1": "Application received",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/resources/unlocked/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Your resource is ready | Sharpify",
+      "h1": "You're in",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/book/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "title": "Meet the Sharpify team | Careers",
+      "h1": "Meet us in person",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": []
+    },
+    {
+      "url": "/original/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Sharpify | Get More Clients On Autopilot",
+      "h1": "New projects and deals\nfor your business",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Sharpify · Niks Jansons | Iegūsti klientus autopilotā",
+      "h1": "100 kvalificēti pieteikumi,\nvai strādājam bez maksas",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/reviews/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Client Results & Reviews | Sharpify",
+      "h1": "Real results from real clients",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/careers/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Careers at Sharpify | Marketing & Sales Jobs in Rīga",
+      "h1": "Join a high-performance team",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/builders/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify",
+      "h1": "COPY THE NEW MS €50M\nHOME SERVICE BUSINESS SYSTEM\nthat creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/buvnieki/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klienti būvniecības un remontdarbu uzņēmumiem | Sharpify",
+      "h1": "Pilns grafiks\nun lielāki darbi\nkatru nedēļu.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/resources/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaistes izmaksas pa nozarēm | Sharpify",
+      "h1": "Klientu piesaistes izmaksas pa nozarēm:\natrodi savu nozari un izrēķini pats",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/logu-montaza/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste logu uzņēmumiem | Sharpify",
+      "h1": "Klientu piesaiste logu uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/jumiki/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste jumiķiem | Sharpify",
+      "h1": "Klientu piesaiste jumiķiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/terases/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste terašu būvniekiem | Sharpify",
+      "h1": "Klientu piesaiste terašu būvniekiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/kanalizacija-septiki/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Kanalizācijas izbūve: klientu piesaistes izmaksas | Sharpify",
+      "h1": "Klientu piesaiste kanalizācijas izbūves uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/saules-paneli/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste saules paneļu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste saules paneļu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/siltumsukni/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste siltumsūkņu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste siltumsūkņu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/privacy/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Privacy Policy & Terms | Sharpify",
+      "h1": "Privacy Policy & Terms",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/resursi/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/thankyou/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Thank You — Sharpify",
+      "h1": "Thanks. Now pick a time.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/paldies/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Paldies — Sharpify",
+      "h1": "Paldies. Tagad izvēlies laiku.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/careers/thanks/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Application received — Sharpify",
+      "h1": "Application received",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/resources/unlocked/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Your resource is ready | Sharpify",
+      "h1": "You're in",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/careers/book/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Meet the Sharpify team | Careers",
+      "h1": "Meet us in person",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Sharpify | Get More Clients On Autopilot",
+      "h1": "New projects and deals\nfor your business",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Sharpify · Niks Jansons | Iegūsti klientus autopilotā",
+      "h1": "100 kvalificēti pieteikumi,\nvai strādājam bez maksas",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/reviews/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Client Results & Reviews | Sharpify",
+      "h1": "Real results from real clients",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Careers at Sharpify | Marketing & Sales Jobs in Rīga",
+      "h1": "Join a high-performance team",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/builders/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify",
+      "h1": "COPY THE NEW MS €50M\nHOME SERVICE BUSINESS SYSTEM\nthat creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/buvnieki/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klienti būvniecības un remontdarbu uzņēmumiem | Sharpify",
+      "h1": "Pilns grafiks\nun lielāki darbi\nkatru nedēļu.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/resources/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaistes izmaksas pa nozarēm | Sharpify",
+      "h1": "Klientu piesaistes izmaksas pa nozarēm:\natrodi savu nozari un izrēķini pats",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/logu-montaza/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste logu uzņēmumiem | Sharpify",
+      "h1": "Klientu piesaiste logu uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/jumiki/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste jumiķiem | Sharpify",
+      "h1": "Klientu piesaiste jumiķiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/terases/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste terašu būvniekiem | Sharpify",
+      "h1": "Klientu piesaiste terašu būvniekiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/kanalizacija-septiki/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Kanalizācijas izbūve: klientu piesaistes izmaksas | Sharpify",
+      "h1": "Klientu piesaiste kanalizācijas izbūves uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/saules-paneli/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste saules paneļu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste saules paneļu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/siltumsukni/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Klientu piesaiste siltumsūkņu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste siltumsūkņu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/privacy/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Privacy Policy & Terms | Sharpify",
+      "h1": "Privacy Policy & Terms",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/resursi/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/thankyou/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Thank You — Sharpify",
+      "h1": "Thanks. Now pick a time.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/paldies/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Paldies — Sharpify",
+      "h1": "Paldies. Tagad izvēlies laiku.",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/thanks/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Application received — Sharpify",
+      "h1": "Application received",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/resources/unlocked/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Your resource is ready | Sharpify",
+      "h1": "You're in",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/book/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "title": "Meet the Sharpify team | Careers",
+      "h1": "Meet us in person",
+      "width": 768,
+      "scrollWidth": 768,
+      "images": []
+    },
+    {
+      "url": "/original/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Sharpify | Get More Clients On Autopilot",
+      "h1": "New projects and deals for your business",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Sharpify · Niks Jansons | Iegūsti klientus autopilotā",
+      "h1": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/reviews/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Client Results & Reviews | Sharpify",
+      "h1": "Real results from real clients",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/careers/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Careers at Sharpify | Marketing & Sales Jobs in Rīga",
+      "h1": "Join a high-performance team",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/builders/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify",
+      "h1": "COPY THE NEW MS €50M\nHOME SERVICE BUSINESS SYSTEM\nthat creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/buvnieki/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klienti būvniecības un remontdarbu uzņēmumiem | Sharpify",
+      "h1": "Pilns grafiks\nun lielāki darbi\nkatru nedēļu.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/resources/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaistes izmaksas pa nozarēm | Sharpify",
+      "h1": "Klientu piesaistes izmaksas pa nozarēm:\natrodi savu nozari un izrēķini pats",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/logu-montaza/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste logu uzņēmumiem | Sharpify",
+      "h1": "Klientu piesaiste logu uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/jumiki/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste jumiķiem | Sharpify",
+      "h1": "Klientu piesaiste jumiķiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/terases/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste terašu būvniekiem | Sharpify",
+      "h1": "Klientu piesaiste terašu būvniekiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/kanalizacija-septiki/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Kanalizācijas izbūve: klientu piesaistes izmaksas | Sharpify",
+      "h1": "Klientu piesaiste kanalizācijas izbūves uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/saules-paneli/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste saules paneļu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste saules paneļu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/lv/dati/siltumsukni/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste siltumsūkņu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste siltumsūkņu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/privacy/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Privacy Policy & Terms | Sharpify",
+      "h1": "Privacy Policy & Terms",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/resursi/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/thankyou/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Thank You — Sharpify",
+      "h1": "Thanks. Now pick a time.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/paldies/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Paldies — Sharpify",
+      "h1": "Paldies. Tagad izvēlies laiku.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/careers/thanks/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Application received — Sharpify",
+      "h1": "Application received",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/resources/unlocked/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Your resource is ready | Sharpify",
+      "h1": "You're in",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/original/careers/book/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Meet the Sharpify team | Careers",
+      "h1": "Meet us in person",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Sharpify | Get More Clients On Autopilot",
+      "h1": "New projects and deals for your business",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Sharpify · Niks Jansons | Iegūsti klientus autopilotā",
+      "h1": "100 kvalificēti pieteikumi, vai strādājam bez maksas",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/reviews/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Client Results & Reviews | Sharpify",
+      "h1": "Real results from real clients",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Careers at Sharpify | Marketing & Sales Jobs in Rīga",
+      "h1": "Join a high-performance team",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/builders/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify",
+      "h1": "COPY THE NEW MS €50M\nHOME SERVICE BUSINESS SYSTEM\nthat creates 10–90 high-quality job opportunities per month and quotes them automatically.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/buvnieki/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klienti būvniecības un remontdarbu uzņēmumiem | Sharpify",
+      "h1": "Pilns grafiks\nun lielāki darbi\nkatru nedēļu.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/resources/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaistes izmaksas pa nozarēm | Sharpify",
+      "h1": "Klientu piesaistes izmaksas pa nozarēm:\natrodi savu nozari un izrēķini pats",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/logu-montaza/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste logu uzņēmumiem | Sharpify",
+      "h1": "Klientu piesaiste logu uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/jumiki/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste jumiķiem | Sharpify",
+      "h1": "Klientu piesaiste jumiķiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/terases/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste terašu būvniekiem | Sharpify",
+      "h1": "Klientu piesaiste terašu būvniekiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/kanalizacija-septiki/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Kanalizācijas izbūve: klientu piesaistes izmaksas | Sharpify",
+      "h1": "Klientu piesaiste kanalizācijas izbūves uzņēmumiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/saules-paneli/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste saules paneļu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste saules paneļu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/lv/dati/siltumsukni/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Klientu piesaiste siltumsūkņu uzstādītājiem | Sharpify",
+      "h1": "Klientu piesaiste siltumsūkņu uzstādītājiem:\ncik Tev izmaksā viens klients?",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/privacy/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Privacy Policy & Terms | Sharpify",
+      "h1": "Privacy Policy & Terms",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/resursi/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Free Resources | Tools, Templates & Training | Sharpify",
+      "h1": "Free tools to get more clients",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/thankyou/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Thank You — Sharpify",
+      "h1": "Thanks. Now pick a time.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/paldies/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Paldies — Sharpify",
+      "h1": "Paldies. Tagad izvēlies laiku.",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/thanks/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Application received — Sharpify",
+      "h1": "Application received",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/resources/unlocked/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Your resource is ready | Sharpify",
+      "h1": "You're in",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    },
+    {
+      "url": "/improved/careers/book/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Meet the Sharpify team | Careers",
+      "h1": "Meet us in person",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": []
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "outbound": [],
+  "passed": true
+}

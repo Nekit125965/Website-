@@ -1,0 +1,24 @@
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Check if the URL contains '/job/'
+    if (window.location.pathname.includes('/job/')) {
+        // Select the .holder element that is a child of .page-headline
+        const pageHeadlineHolder = document.querySelector('.page-headline .holder');
+        const animatedHolder = document.querySelector('.page-headline .animated-holder');
+        
+        // Apply background color and text color to .holder
+        if (pageHeadlineHolder) {
+            pageHeadlineHolder.style.backgroundColor = '#006633';  // Set background color to #006633
+            const h1InsideHolder = pageHeadlineHolder.querySelector('h1');
+            if (h1InsideHolder) {
+                h1InsideHolder.style.color = '#ffffff';  // Change text color of <h1> to white
+            }
+        }
+
+        // Vertically center the content of .animated-holder
+        if (animatedHolder) {
+            animatedHolder.style.display = 'flex';  // Ensure it uses flexbox
+            animatedHolder.style.alignItems = 'center';  // Center content vertically
+        }
+    }
+});

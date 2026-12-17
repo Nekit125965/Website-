@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.sharpify.io/#website","url":"https://www.sharpify.io/","name":"Sharpify","inLanguage":"en","publisher":{"@id":"https://www.sharpify.io/#organization"}}

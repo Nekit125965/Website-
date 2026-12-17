@@ -1,0 +1,49 @@
+
+jQuery(function($){
+
+  const hero = $('#heroto');
+  const hideSection = document.querySelector('#form');   // section where CTA must stay hidden
+  const cta = $('.sticky-cta');
+
+  if(!hero.length || !hideSection || !cta.length) return;
+
+  let hideLock = false; // when true, CTA stays hidden no matter what
+
+  function heroGate(){
+    if(hideLock){
+      cta.stop(true,true).hide();
+      return;
+    }
+
+    const scrollTop = $(window).scrollTop();
+    const heroBottom = hero.offset().top + hero.outerHeight();
+
+    if(scrollTop > heroBottom){
+      cta.stop(true,true).fadeIn(200);
+    } else {
+      cta.stop(true,true).fadeOut(200);
+    }
+  }
+
+  // Lock/unlock based on whether the section is visible in the viewport.
+  // rootMargin makes it trigger slightly BEFORE the section enters, so it won't flicker.
+  const observer = new IntersectionObserver((entries)=>{
+    const entry = entries[0];
+    hideLock = entry.isIntersecting;
+
+    if(hideLock){
+      cta.stop(true,true).hide();
+    } else {
+      heroGate();
+    }
+  },{
+    threshold: 0,
+    rootMargin: "0px 0px -1px 0px"
+  });
+
+  observer.observe(hideSection);
+
+  heroGate();
+  $(window).on('scroll resize', heroGate);
+
+});

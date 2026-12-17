@@ -1,0 +1,7 @@
+
+document.addEventListener('DOMContentLoaded', (event) => {
+  var submenuIcons = document.querySelectorAll('.has-submenu-icon');
+  submenuIcons.forEach(function (icon) {
+    icon.setAttribute('aria-haspopup', 'true');
+  });
+});

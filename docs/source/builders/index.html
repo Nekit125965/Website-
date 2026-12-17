@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- /builders and /builders/thank-you are BOTH served 200 with no redirect, so a
+     relative ./asset from the no-slash URL resolves against the MAIN site and 404s.
+     This pins resolution either way. It must stay the first thing in <head>. -->
+<base href="/builders/">
+<script>if(/\.netlify\.app$/i.test(location.hostname)){ location.replace("https://www.sharpify.io/builders/"+location.search); }</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More Jobs, Automatic Quotes, a Tailored CRM | MS System™ | Sharpify</title>
+<meta name="description" content="The MS System™ for home service businesses: new daily job opportunities, automatic quoting, a fresh website and a tailored CRM. Watch the short demo.">
+<link rel="canonical" href="https://www.sharpify.io/builders/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+<!-- Social preview. This page had none at all, so every share rendered as a bare link.
+     🛑 Absolute www URLs, NOT the ./ that <base> would resolve: og tags are read by
+     scrapers that ignore <base>, and bare sharpify.io 301s to www, which some scrapers
+     will not follow on og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sharpify">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://www.sharpify.io/builders/">
+<meta property="og:title" content="More Jobs, Automatic Quotes, a Tailored CRM | MS System™">
+<meta property="og:description" content="The system that brings home service businesses 10 to 90 high-quality job opportunities a month and quotes them automatically. Watch the short demo.">
+<meta property="og:image" content="https://www.sharpify.io/builders/assets/brand/og-image.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sharpify">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="More Jobs, Automatic Quotes, a Tailored CRM | MS System™">
+<meta name="twitter:description" content="The system that brings home service businesses 10 to 90 high-quality job opportunities a month and quotes them automatically. Watch the short demo.">
+<meta name="twitter:image" content="https://www.sharpify.io/builders/assets/brand/og-image.webp">
+
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css">
+<style>
+:root{
+  --bg:#0A100E; --bg2:#0E1512;
+  --ink:#F2F4F0; --ink2:rgba(242,244,240,.62); --ink3:rgba(242,244,240,.40);
+  --hair:rgba(242,244,240,.13);
+  --lime:#CEDC00; --lime-deep:#9BAA00;
+  --sg:'Space Grotesk',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;
+  --wrap:1000px; --pad:clamp(18px,4vw,44px);
+}
+*{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--sg); font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; }
+
+/* ── shell ── */
+.wrap{ width:100%; max-width:var(--wrap); margin:0 auto; padding-inline:var(--pad); }
+.site{ padding-top:clamp(18px,3vh,30px); }
+.brandbar{ display:flex; justify-content:center; }
+.brandbar img{ height:26px; width:auto; }
+
+/* ── hero ── */
+.hero{ text-align:center; padding:clamp(16px,2.6vh,24px) 0 clamp(30px,5vh,48px); }
+.eyebrow{ display:inline-flex; align-items:center; gap:8px; margin:0 auto clamp(12px,2vh,16px);
+  padding:6px 13px; border-radius:999px; border:1px solid rgba(206,220,0,.32); background:rgba(206,220,0,.09);
+  font-size:.68rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--lime); }
+.eyebrow i{ width:6px; height:6px; border-radius:50%; background:var(--lime); font-style:normal;
+  animation:dotpulse 1.5s ease-in-out infinite; }
+@keyframes dotpulse{ 0%,100%{ opacity:1; box-shadow:0 0 0 0 rgba(206,220,0,.55); }
+  50%{ opacity:.55; box-shadow:0 0 0 6px rgba(206,220,0,0); } }
+.eyebrow{ animation:ebglow 2.6s ease-in-out infinite; }
+@keyframes ebglow{ 0%,100%{ border-color:rgba(206,220,0,.32); box-shadow:0 0 0 0 rgba(206,220,0,0); }
+  50%{ border-color:rgba(206,220,0,.85); box-shadow:0 0 18px -2px rgba(206,220,0,.35); } }
+@media (prefers-reduced-motion:reduce){
+  .eyebrow, .eyebrow i{ animation:none; } }
+/* Sentence case, big. What read as messy was the colour noise: four scattered lime
+   chunks over a muted grey base. Now it is one calm white block with a single accent,
+   and the two tiers separate the claim from the three mechanisms so it is not a run-on.
+   Breaks out of the 1000px .wrap so it lands in fewer, fuller lines. */
+h1{ position:relative; left:50%; transform:translateX(-50%);
+  width:94vw; max-width:1060px; margin:0 auto;
+  font-family:var(--sg); font-weight:700; color:var(--ink);
+  letter-spacing:-.028em; text-wrap:balance; text-shadow:0 4px 26px rgba(0,0,0,.55); }
+.h1-a{ display:block; font-size:clamp(1.95rem,4.9vw,3.5rem); line-height:1.04; }
+.h1-b{ display:block; margin-top:.22em; max-width:37ch; margin-inline:auto;
+  font-size:clamp(1.28rem,2.9vw,2.05rem); line-height:1.16; letter-spacing:-.021em;
+  color:var(--ink); font-weight:600; }
+h1 b{ color:inherit; font-weight:600; }
+h1 em{ font-family:var(--serif); font-style:italic; font-weight:400; color:var(--lime); }
+/* Tier 1 is set in caps (tier 2 stays sentence case for readability). Two accents, two
+   DIFFERENT treatments so they never blur into one lime mess: the EUR 50M proof is lime
+   text, the audience call-out is dark text on a lime marker. Brand teal is only 2.69:1 on
+   this background, so lime is the only on-brand colour that can carry an accent here. */
+.h1-a{ text-transform:uppercase; letter-spacing:-.012em; }
+h1 .h1-a em{ font-family:var(--sg); font-style:normal; font-weight:700; color:var(--lime); }
+h1 mark.hl{ background:var(--lime); color:#0A100E; padding:0 .16em; border-radius:.14em;
+  -webkit-box-decoration-break:clone; box-decoration-break:clone; white-space:nowrap; }
+/* Measured at 23 widths from 320 to 2560px: left to wrap freely, the marker ALWAYS split,
+   stranding "HOME" at the end of line one on desktop and "BUSINESS" on phones. So the break
+   is placed by hand after EUR 50M and the marker may not split. That leaves two layouts only:
+     540px+   COPY THE NEW MS EUR50M / [HOME SERVICE BUSINESS] SYSTEM
+     phones   COPY THE NEW MS EUR50M / [HOME SERVICE BUSINESS] / SYSTEM
+   On a phone the marker is wider than the screen at 31px, so the caps line scales with the
+   viewport (6.9vw) and the line under it drops too, or it reads as big as the headline. */
+@media (max-width:479px){
+  .h1-a{ font-size:min(6.9vw,1.95rem); }
+  .h1-b{ font-size:min(4.5vw,1.28rem); }
+}
+.nb{ white-space:nowrap; }   /* never split the 10-90 range across lines */
+.sub{ margin:clamp(11px,1.8vh,15px) auto 0; max-width:52ch;
+  font-size:clamp(.95rem,1.5vw,1.04rem); line-height:1.55; color:var(--ink2); text-wrap:pretty; }
+.sub b{ color:var(--lime); font-weight:700; }
+
+/* ── gated video preview: a poster, never playable here ── */
+/* the loop plays behind; the whole tile is a click target that opens the opt-in */
+.vsl{ position:relative; display:block; width:100%; max-width:660px; cursor:pointer;
+  margin:clamp(16px,2.8vh,24px) auto 0; padding:0; border:0;
+  border-radius:14px; overflow:hidden; background:#000; aspect-ratio:16/9;
+  box-shadow:0 26px 60px -26px rgba(0,0,0,.9), 0 0 0 1px var(--hair); }
+.vsl-vid{ display:block; width:100%; height:100%; object-fit:cover; pointer-events:none; }
+.vsl-play{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  width:clamp(56px,8vw,72px); aspect-ratio:1; border:0; border-radius:50%; padding:0;
+  display:grid; place-items:center; cursor:pointer;
+  background:var(--lime); color:#0A100E; box-shadow:0 14px 40px -8px rgba(0,0,0,.75);
+  transition:transform .18s ease, filter .18s ease; }
+.vsl-play svg{ width:42%; height:42%; margin-left:7%; }
+.vsl:hover .vsl-play{ transform:translate(-50%,-50%) scale(1.07); filter:brightness(1.06); }
+.vsl-play:focus-visible{ outline:3px solid var(--ink); outline-offset:4px; }
+.vsl-shade{ position:absolute; inset:0; background:linear-gradient(180deg,rgba(10,16,14,.10) 0%,rgba(10,16,14,.04) 55%,rgba(10,16,14,.58) 100%); }
+.vsl-len{ position:absolute; right:10px; top:10px; padding:5px 10px; border-radius:7px;
+  background:rgba(10,16,14,.74); backdrop-filter:blur(3px);
+  color:var(--ink); font-weight:600; font-size:.72rem; letter-spacing:.02em; }
+/* a still frame is better than a frozen black box when motion is unwelcome */
+@media (prefers-reduced-motion:reduce){ .vsl-vid{ display:none; }
+  .vsl{ background:#000 center/cover no-repeat url("./vsl-poster.webp"); } }
+
+/* ── form ── */
+.optin{ margin:clamp(16px,2.8vh,24px) auto 0; max-width:440px; text-align:left; }
+.prog{ position:relative; height:20px; border-radius:999px; background:#232821; overflow:hidden;
+  margin:0 0 15px; border:1px solid rgba(242,244,240,.10); padding:3px;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.45); }
+/* barber-pole fill: the stripes keep moving even when the width is not, so the
+   modal always looks like it is working on something */
+.prog i{ display:block; height:100%; width:58%; border-radius:999px; background-color:var(--lime);
+  background-image:linear-gradient(45deg,
+    rgba(255,255,255,.30) 25%, transparent 25%, transparent 50%,
+    rgba(255,255,255,.30) 50%, rgba(255,255,255,.30) 75%, transparent 75%, transparent);
+  background-size:22px 22px; animation:barber .62s linear infinite;
+  box-shadow:0 0 14px -2px rgba(206,220,0,.55);
+  transition:width .55s cubic-bezier(.22,.9,.26,1); }
+@keyframes barber{ from{ background-position:0 0; } to{ background-position:22px 0; } }
+/* a light sweep runs across the bar every time it advances, so the jump reads as
+   loading rather than as a silent redraw */
+.prog.load::after{ content:''; position:absolute; inset:0; border-radius:99px; pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);
+  animation:sweep .8s ease-in-out; }
+@keyframes sweep{ from{ transform:translateX(-100%); } to{ transform:translateX(100%); } }
+@keyframes spin{ to{ transform:rotate(360deg); } }
+.spin{ width:26px; height:26px; margin:16px auto 4px; border-radius:50%;
+  border:2.5px solid rgba(242,244,240,.16); border-top-color:var(--lime); animation:spin .7s linear infinite; }
+.dots i{ font-style:normal; opacity:.25; animation:dot 1.1s infinite; }
+.dots i:nth-child(2){ animation-delay:.18s; }
+.dots i:nth-child(3){ animation-delay:.36s; }
+@keyframes dot{ 0%,60%,100%{ opacity:.25; } 30%{ opacity:1; } }
+@media (prefers-reduced-motion:reduce){
+  .prog i{ transition:none; animation:none; } .prog.load::after{ animation:none; }
+  .spin{ animation-duration:2s; } .dots i{ animation:none; opacity:.7; }
+}
+.step{ display:none; }
+.step.on{ display:block; animation:fade .28s ease both; }
+@keyframes fade{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+.q{ margin:0 0 12px; text-align:center; font-size:1.02rem; font-weight:700; line-height:1.35; color:var(--ink); text-wrap:balance; }
+.f-row{ margin:0 0 9px; }
+.f-in{ width:100%; padding:14px 16px; border-radius:11px; border:1px solid var(--hair);
+  background:var(--bg2); color:var(--ink); font-family:var(--sg); font-size:1rem; line-height:1.3;
+  transition:border-color .15s ease, background .15s ease; }
+.f-in::placeholder{ color:var(--ink3); }
+.f-in:focus{ outline:none; border-color:var(--lime); background:#131b18; }
+.f-err{ margin:6px 2px 0; font-size:.83rem; color:#ff8c7a; }
+.btn{ display:block; width:100%; margin-top:5px; padding:16px 20px; border:0; border-radius:11px;
+  background:var(--lime); color:#0A100E; cursor:pointer;
+  font-family:var(--sg); font-weight:700; font-size:1rem; letter-spacing:-.01em;
+  transition:transform .14s ease, filter .14s ease; }
+.btn:hover{ transform:translateY(-1px); filter:brightness(1.05); }
+.btn[disabled]{ opacity:.6; cursor:default; transform:none; }
+/* the button swaps its label for a spinner while the lead is being saved */
+.btn.busy{ color:transparent; opacity:1; pointer-events:none; position:relative; }
+.btn.busy::after{ content:''; position:absolute; top:50%; left:50%; width:19px; height:19px;
+  margin:-9.5px 0 0 -9.5px; border-radius:50%; border:2.5px solid rgba(10,16,14,.25);
+  border-top-color:#0A100E; animation:spin .65s linear infinite; }
+.opt.picked{ border-color:var(--lime); background:#131b18; }
+.opt.picked s{ border-color:var(--lime); background:var(--lime); }
+.opt{ display:flex; align-items:center; gap:11px; width:100%; margin:0 0 8px; padding:14px 16px;
+  border-radius:11px; border:1px solid var(--hair); background:var(--bg2); color:var(--ink);
+  font-family:var(--sg); font-size:.97rem; font-weight:600; text-align:left; cursor:pointer;
+  transition:border-color .14s ease, background .14s ease, transform .14s ease; }
+.opt:hover{ border-color:rgba(206,220,0,.55); background:#131b18; transform:translateY(-1px); }
+.opt s{ flex:0 0 auto; width:16px; height:16px; border-radius:50%; border:2px solid var(--ink3); text-decoration:none; }
+.opt:hover s{ border-color:var(--lime); }
+.note{ margin:11px 0 0; text-align:center; font-size:.82rem; line-height:1.5; color:var(--ink3); }
+.note a{ color:var(--ink2); }
+
+/* ── hero CTA ── */
+.cta-big{ display:block; width:100%; max-width:440px; margin:clamp(16px,2.8vh,24px) auto 0;
+  padding:18px 24px; border:0; border-radius:12px; background:var(--lime); color:#0A100E; cursor:pointer;
+  font-family:var(--sg); font-weight:700; font-size:clamp(1rem,1.9vw,1.12rem); letter-spacing:-.01em;
+  box-shadow:0 16px 40px -14px rgba(206,220,0,.5);
+  transition:transform .14s ease, filter .14s ease; }
+.cta-big:hover{ transform:translateY(-2px); filter:brightness(1.05); }
+.cta-note{ margin:9px 0 0; text-align:center; font-size:.82rem; color:var(--ink3); }
+/* Short desktop screens (a 1080p monitor minus browser chrome is ~950px tall): the two-line
+   headline pushed the CTA 5px under the fold. Tighten the gaps rather than shrink the
+   headline, and only here, so tall screens and phones keep their spacing. */
+@media (min-width:769px) and (max-height:1000px){
+  .vsl{ margin-top:14px; }
+  .cta-big{ margin-top:16px; }
+}
+
+/* four pillars, kept visual: a generated icon over a short label, under Niks's lead-in line */
+.pillars-lead{ margin:clamp(16px,2.6vh,24px) auto 0; max-width:660px;
+  font-size:clamp(1rem,1.7vw,1.14rem); font-weight:600; line-height:1.35; letter-spacing:-.01em;
+  color:var(--lime); text-wrap:balance; }
+.pillars{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; list-style:none;
+  margin:10px auto 0; padding:0; max-width:660px; }
+.pillars li{ display:flex; flex-direction:column; align-items:center; gap:6px;
+  padding:11px 8px 12px; border-radius:13px; border:1px solid var(--hair); background:var(--bg2); }
+.pillars img{ height:clamp(60px,7.6vw,76px); width:auto; aspect-ratio:1; object-fit:contain; }
+.pillars b{ font-size:.73rem; font-weight:700; line-height:1.3; text-align:center; text-wrap:balance;
+  letter-spacing:.02em; color:var(--ink); }
+/* Phones: four stacked cards would cost ~140px of fold, four tiny ones crush the labels.
+   A 2x2 grid of icon-left chips keeps roughly the old 3-card height. */
+@media (max-width:640px){
+  .pillars{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; max-width:440px; }
+  .pillars li{ flex-direction:row; justify-content:flex-start; gap:7px; padding:6px 9px 6px 5px; }
+  .pillars img{ height:44px; flex:0 0 auto; }
+  .pillars b{ font-size:.7rem; letter-spacing:0; text-align:left; }
+}
+/* Short desktop screens again. This has to sit AFTER the pillar rules: in the block above
+   it lost to them on source order, so the fold tightening never applied to the pillars. */
+@media (min-width:769px) and (max-height:1000px){
+  .pillars-lead{ margin-top:12px; }
+  .pillars{ margin-top:8px; }
+  .pillars li{ padding:9px 8px 10px; gap:5px; }
+  .pillars img{ height:54px; }
+}
+
+/* ── modal ── */
+.mod{ position:fixed; inset:0; z-index:200; display:none; align-items:center; justify-content:center;
+  padding:18px; background:rgba(6,10,9,.82); backdrop-filter:blur(5px); }
+.mod.show{ display:flex; }
+.mod-box{ position:relative; width:100%; max-width:432px; max-height:92vh; overflow-y:auto;
+  padding:clamp(22px,4vw,30px); border-radius:16px; background:var(--bg2);
+  border:1px solid var(--hair); box-shadow:0 40px 90px -30px rgba(0,0,0,.95);
+  animation:pop .22s ease both; }
+@keyframes pop{ from{ opacity:0; transform:translateY(14px) scale(.98); } to{ opacity:1; transform:none; } }
+.mod-x{ position:absolute; right:12px; top:12px; width:32px; height:32px; border:0; border-radius:50%;
+  background:rgba(242,244,240,.08); color:var(--ink2); font-size:19px; line-height:1; cursor:pointer; }
+.mod-x:hover{ background:rgba(242,244,240,.16); color:var(--ink); }
+
+/* intl-tel-input on a dark field */
+.iti{ width:100%; }
+.iti__country-list{ background:#161f1c; color:var(--ink); border:1px solid var(--hair); }
+.iti__country.iti__highlight{ background:rgba(206,220,0,.16); }
+.iti__dial-code{ color:var(--ink3); }
+.iti--separate-dial-code .iti__selected-flag{ background:rgba(242,244,240,.06); border-radius:11px 0 0 11px; }
+.iti--separate-dial-code .iti__selected-dial-code{ color:var(--ink); font-family:var(--sg); }
+
+/* ── rating ── */
+.rating{ display:inline-flex; align-items:center; gap:9px; margin:clamp(14px,2.4vh,22px) auto 0;
+  padding:8px 14px; border-radius:999px; border:1px solid var(--hair); background:var(--bg2);
+  font-size:.79rem; color:var(--ink2); }
+.rating .stars{ color:var(--lime); letter-spacing:2px; font-size:.86rem; }
+.rating b{ color:var(--ink); font-weight:700; }
+
+/* ── logos ── */
+/* full-bleed: the slider needs the whole viewport, so this sits outside .wrap */
+.plog{ padding:clamp(26px,4.4vh,44px) 0 clamp(10px,2vh,18px); border-top:1px solid var(--hair);
+  overflow:hidden; }
+.plog-kick{ margin:0 0 clamp(14px,2.2vh,20px); text-align:center;
+  font-size:.68rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--ink3); }
+/* ── case-study slider, ported from the main site ──
+   The main site fits five cards across at fixed pixel sizes, which reads tiny at 100% zoom.
+   Here cards are sized off the viewport (fewer, bigger), and everything INSIDE a card is sized
+   in container units (cqw = 1% of the card's width), so the logo, numbers and labels grow with
+   the card. cqw on .cs itself would resolve against the page, so its own padding stays in %. */
+.cases-vp{ overflow:hidden; cursor:grab; user-select:none; -webkit-user-select:none; touch-action:pan-y; }
+.cases-track{ display:flex; gap:18px; padding:40px 0; will-change:transform; transform:translate3d(0,0,0); }
+.cs{ flex:0 0 auto; position:relative; overflow:hidden; border-radius:20px; aspect-ratio:3/4;
+  width:clamp(300px, calc(12.3vw + 224px), 520px); container-type:inline-size;
+  background-size:cover; background-position:center; display:flex; flex-direction:column;
+  justify-content:center; padding-top:8%; will-change:transform;
+  -webkit-mask-image:-webkit-radial-gradient(white,black); }
+/* one smooth curve instead of breakpoints, so a card never SHRINKS as the screen widens:
+   ~350px at 1024, ~400px at 1440, ~460px at 1920, capped at 520px */
+.cs-ov{ position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.38) 40%,rgba(0,0,0,.60) 75%,rgba(0,0,0,.72) 100%); }
+.cs-in{ position:relative; z-index:1; padding:0 2.2cqw 3cqw; display:flex; flex-direction:column;
+  align-items:center; gap:4.4cqw; }
+.cs-logo{ height:10cqw; width:auto; max-width:80%; display:block; filter:invert(1); mix-blend-mode:screen; }
+.cs-stats{ display:flex; flex-direction:column; gap:3.2cqw; width:100%; }
+.cs-box{ display:flex; align-items:center; gap:3.2cqw; width:calc(100% - 5cqw); margin:0 2.5cqw;
+  padding:3cqw 3.6cqw; border-radius:2.6cqw; background:rgba(0,0,0,.25);
+  backdrop-filter:blur(2px); -webkit-backdrop-filter:blur(2px); border:1px solid rgba(255,255,255,.70); }
+.cs-val{ font-family:var(--sg); font-size:max(10cqw,1.2rem); font-weight:500; color:#fff; line-height:1;
+  white-space:nowrap; flex-shrink:0; }
+.cs-lbl{ font-size:max(3.4cqw,.6rem); font-weight:600; color:#fff; line-height:1.25; text-transform:uppercase; }
+@media (max-width:768px){
+  .cases-track{ gap:12px; padding:26px 0; }
+  .cs{ width:clamp(210px, 58vw, 360px); aspect-ratio:4/5; border-radius:16px; }
+}
+
+/* ── footer ── */
+footer{ padding:clamp(24px,3.6vh,38px) 0 clamp(30px,4.6vh,48px); border-top:1px solid var(--hair); text-align:center; }
+.f-links{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:5px 11px; margin-bottom:11px; }
+.f-links a{ font-weight:700; font-size:.92rem; color:var(--lime); text-decoration:none; }
+.f-links a:hover{ text-decoration:underline; }
+.f-links i{ font-style:normal; color:var(--ink3); }
+.legal{ margin:0 auto; max-width:76ch; font-size:.78rem; line-height:1.55; color:var(--ink3); }
+.legal + .legal{ margin-top:7px; }
+.sr{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
+</style>
+</head>
+<body>
+
+<div class="site">
+  <div class="wrap">
+    <div class="brandbar"><img src="./sharplogo.png" alt="Sharpify" width="104" height="26"></div>
+
+    <section class="hero">
+      <span class="eyebrow"><i></i>For home service business owners</span>
+      <!-- Niks's own line. Set in two tiers so 25 words still read on a 375px phone. -->
+      <h1>
+        <span class="h1-a">Copy the New MS <em>&euro;50M</em><br class="brk"> <mark class="hl">home service business</mark> system</span>
+        <span class="h1-b">that creates <b><span class="nb">10&ndash;90</span> high-quality job opportunities per month</b> and <b>quotes them automatically</b>.</span>
+      </h1>
+
+      <!-- Niks's line and his four pillars, in his order (2026-10-09). Crew is out. -->
+      <p class="pillars-lead">We build a custom sales funnel that wins higher-paying jobs</p>
+      <ul class="pillars">
+        <li><img src="./assets/pillars/leads.png" alt="" width="400" height="400" loading="eager" decoding="async"><b>New daily opportunities</b></li>
+        <li><img src="./assets/pillars/quoting.png" alt="" width="400" height="400" loading="eager" decoding="async"><b>Automatic quoting</b></li>
+        <li><img src="./assets/pillars/website.png" alt="" width="400" height="400" loading="eager" decoding="async"><b>A fresh, professional website</b></li>
+        <li><img src="./assets/pillars/crm.png" alt="" width="400" height="400" loading="eager" decoding="async"><b>A tailored CRM</b></li>
+      </ul>
+
+      <!-- The loop always plays, muted. The play button does NOT play anything: it opens
+           the opt-in, and the real demo with sound lives on page 2. -->
+      <div class="vsl" id="vslGate">
+        <video class="vsl-vid" id="vslVid" src="./vsl-loop.mp4" poster="./vsl-poster.webp"
+               autoplay muted loop playsinline preload="auto" disablepictureinpicture
+               width="960" height="540" aria-hidden="true"></video>
+        <span class="vsl-shade" aria-hidden="true"></span>
+        <button class="vsl-play" id="vslPlay" type="button" aria-label="Watch a short demo">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <span class="vsl-len" aria-hidden="true">8:43 demo</span>
+      </div>
+
+      <button class="cta-big" id="openModal" type="button">Watch a short demo</button>
+      <p class="cta-note">Unlock in 10 seconds &middot; Starts right away &middot; It&rsquo;s free</p>
+
+      <span class="rating"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>4.5/5</b> &middot; 2,300+ businesses served across 26 countries</span>
+    </section>
+  </div>
+
+  <div class="mod" id="mod" role="dialog" aria-modal="true" aria-label="Get the demo">
+    <div class="mod-box">
+      <button class="mod-x" id="modX" type="button" aria-label="Close">&times;</button>
+      <div class="optin">
+        <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+
+        <!-- STEP 1 — contact. Saved the moment this is submitted, so a drop-off at the
+             qualification steps still leaves a real, contactable lead. -->
+        <form class='step on' id='step1' method='POST' name='builders-optin' novalidate>
+          <input type="hidden" name="form-name" value="builders-optin">
+          <p class="sr"><label>Leave this empty: <input name="bot-field"></label></p>
+          <input type="hidden" name="page_url"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium">
+          <input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content">
+          <input type="hidden" name="fbclid"><input type="hidden" name="gclid"><input type="hidden" name="referrer">
+          <input type="hidden" name="urgency" id="hUrgency"><input type="hidden" name="revenue" id="hRevenue"><input type="hidden" name="turnover" id="hTurnover">
+          <input type="hidden" name="qualified" id="hQualified">
+
+          <p class="q">Enter your details and watch the demo</p>
+          <div class="f-row"><input class="f-in" id="fName" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+          <div class="f-row"><input class="f-in" id="fEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" required></div>
+          <div class="f-row"><input class="f-in" id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone number" required></div>
+          <div class="f-err" id="fErr" role="alert" aria-live="polite"></div>
+          <button class="btn" id="fBtn" type="submit">Watch the demo</button>
+        </form>
+
+        <!-- STEP 2 — intent -->
+        <div class="step" id="step2">
+          <p class="q">How soon do you want to start getting more clients?</p>
+          <button class="opt" type="button" data-q="urgency" data-v="Right away"><s></s>Right away, I needed this yesterday</button>
+          <button class="opt" type="button" data-q="urgency" data-v="Within 30 days"><s></s>Within the next 30 days</button>
+          <button class="opt" type="button" data-q="urgency" data-v="1-3 months"><s></s>In one to three months</button>
+          <button class="opt" type="button" data-q="urgency" data-v="Just looking"><s></s>Just looking for now</button>
+        </div>
+
+        <!-- STEP 3 — fit. "Just getting started" is the one answer that means no business yet. -->
+        <div class="step" id="step3">
+          <p class="q">What is your company turning over a year?</p>
+          <button class="opt" type="button" data-q="revenue" data-v="Just getting started"><s></s>Just getting started</button>
+          <button class="opt" type="button" data-q="revenue" data-v="Under $250K"><s></s>Under $250,000</button>
+          <button class="opt" type="button" data-q="revenue" data-v="$250K-$1M"><s></s>$250,000 &ndash; $1M</button>
+          <button class="opt" type="button" data-q="revenue" data-v="$1M-$5M"><s></s>$1M &ndash; $5M</button>
+          <button class="opt" type="button" data-q="revenue" data-v="$5M+"><s></s>$5M and above</button>
+        </div>
+
+        <p class="note">By submitting, you agree that Sharpify may contact you by phone (including AI calls), email, SMS and WhatsApp. You can opt out at any time. <a href="https://www.sharpify.io/privacy/#communications" target="_blank" rel="noopener">Privacy Policy &amp; Terms</a>. Your data is processed by SIA Sharpify Services, reg. no. 42103096107.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case studies. Ported from the main site's slider: auto-scrolls, loops for ever,
+       drag to move, centre card scales up. Full-bleed on purpose. -->
+  <section class="plog">
+    <p class="plog-kick">Real home service clients</p>
+    <div class="cases" id="cases" aria-label="Client results">
+      <div class="cases-vp">
+        <div class="cases-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-links">
+        <a href="https://www.sharpify.io/privacy/" target="_blank" rel="noopener">Privacy policy</a><i>|</i><a href="https://www.sharpify.io/privacy/#terms" target="_blank" rel="noopener">Terms</a><i>|</i><a href="mailto:info@sharpify.io">Contact</a>
+      </div>
+      <p class="legal">By submitting the form you agree to the privacy policy and terms.</p>
+      <p class="legal">Client results and testimonials are real, but they are not typical. Every business gets a different result.</p>
+    </div>
+  </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js" defer></script>
+<script>
+/* ── case-study slider, same behaviour as the main site's ── */
+(function(){
+  /* paths stay relative: this page is proxied under /builders/, so an absolute
+     /assets/ would resolve against the MAIN site instead */
+  var C=[
+    ['evodeck1.jpg','evodeck_logo.png','Evodeck','',                       [['25K&euro;','deal value'],['9','closed deals in 2 weeks']]],
+    ['peldbaseiniem1.jpg','peldbaseiniem_logo.png','Peldbaseiniem.lv',
+      'filter:invert(1) hue-rotate(180deg) brightness(1.8) saturate(1.5);mix-blend-mode:screen;',
+                                                                           [['34K&euro;','deal value'],['3','deals in one month']]],
+    /* mnlogo.jpg and scologo.png ship with NO alpha (one white bg, one dark), so the
+       slider's invert(1) rendered them as solid boxes. Both were rebuilt as white
+       silhouettes with a real alpha channel, so they need no filter at all. */
+    ['sco1.avif','scologo-w.png','SCO Trading','filter:none;height:12.5cqw;',
+                                                                           [['3x','revenue in 3 months'],['50K','a month'],['10x','total growth']]],
+    ['remodelers1.jpg','remodelerslogo.png','Superior Remodelers','',      [['$100K','deal value'],['3mo','to result']]],
+    ['mn1.jpg','mnlogo-w.png','MN Tehnika','filter:none;',                 [['46','closed deals'],['138K&euro;','deal value']]],
+    ['arken4.jpg','arken4logo.png','AR-KEN4','',                           [['250%','revenue growth'],['88','new clients']]],
+    /* xtendlogo is ALREADY white with real alpha, so the slider's invert(1) turned it
+       black and hid it against the bright sky. Keep it white, add a shadow to carry it. */
+    ['xtend.webp','xtendlogo.webp','XTEND Design',
+     'filter:drop-shadow(0 2px 10px rgba(0,0,0,.95));mix-blend-mode:normal;height:9.4cqw;',
+                                                                           [['10','new clients'],['76','potential clients']]]
+  ];
+  var track=document.querySelector('.cases-track'),
+      vp=document.querySelector('.cases-vp'),
+      root=document.getElementById('cases');
+  if(!track||!vp||!root) return;
+
+  track.innerHTML=C.map(function(c){
+    return '<div class="cs" style="background-image:url(\'./assets/cases/'+c[0]+'\')" role="img" aria-label="'+c[2]+' case study">'
+      + '<div class="cs-ov"></div><div class="cs-in">'
+      /* an empty logo slot means the client's mark is unusable on this photo, so skip it
+         rather than emitting a src that 404s */
+      + (c[1] ? '<img class="cs-logo" src="./assets/cases/'+c[1]+'" alt="'+c[2]+'" loading="lazy" decoding="async"'
+                + (c[3] ? ' style="'+c[3]+'"' : '') + '>'
+              : '')
+      + '<div class="cs-stats">' + c[4].map(function(s){
+          return '<div class="cs-box"><span class="cs-val">'+s[0]+'</span><span class="cs-lbl">'+s[1]+'</span></div>';
+        }).join('') + '</div></div></div>';
+  }).join('');
+
+  root.addEventListener('dragstart', function(e){ e.preventDefault(); });
+
+  /* duplicate once so the loop never shows a gap */
+  Array.prototype.slice.call(track.children).forEach(function(n){ track.appendChild(n.cloneNode(true)); });
+
+  var pos=0, speed=.5, paused=false;
+  var pointerId=null, pressed=false, dragging=false, startX=0, startY=0, startPos=0;
+  var suppressUntil=0, DRAG_PX=18;
+  var reduce=false;
+  try{ reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+
+  function half(){ return track.scrollWidth/2; }
+  function wrap(){ var h=half(); if(h<=0) return;
+    while(pos<=-h) pos+=h; while(pos>0) pos-=h; }
+  function render(){
+    track.style.transform='translate3d('+pos+'px,0,0)';
+    var w=vp.offsetWidth, cx=w/2;
+    Array.prototype.slice.call(track.children).forEach(function(card){
+      var c=card.offsetLeft+card.offsetWidth/2+pos;
+      var t=Math.max(0, 1-Math.abs(c-cx)/(w*.45));
+      var s=(w<=768 ? (1.03-.10*t) : (1.06-.22*t)).toFixed(3);
+      card.style.transform='scale('+s+') translateZ(0)';
+      card.style.zIndex = t>.65 ? '2' : '1';
+    });
+  }
+  function tick(){ if(!paused && !pressed && !reduce){ pos-=speed; wrap(); render(); }
+    requestAnimationFrame(tick); }
+  requestAnimationFrame(function(){ wrap(); render(); tick(); });
+
+  vp.addEventListener('mouseenter', function(){ paused=true; });
+  vp.addEventListener('mouseleave', function(){ paused=false; });
+  vp.addEventListener('click', function(e){
+    if(Date.now()<suppressUntil){ e.preventDefault(); e.stopPropagation();
+      if(e.stopImmediatePropagation) e.stopImmediatePropagation(); }
+  }, true);
+  vp.addEventListener('pointerdown', function(e){
+    if(e.pointerType==='mouse' && e.button!==0) return;
+    pressed=true; dragging=false; pointerId=e.pointerId;
+    startX=e.clientX; startY=e.clientY; startPos=pos;
+    paused=true; vp.style.cursor='grabbing';
+    try{ vp.setPointerCapture(pointerId); }catch(err){}
+  });
+  vp.addEventListener('pointermove', function(e){
+    if(!pressed || e.pointerId!==pointerId) return;
+    var dx=e.clientX-startX, dy=e.clientY-startY;
+    if(!dragging){
+      if(Math.abs(dx)<DRAG_PX) return;
+      if(Math.abs(dx)<Math.abs(dy)) return;   /* let the page scroll vertically */
+      dragging=true; vp.style.touchAction='none';
+    }
+    pos=startPos+dx; wrap(); render(); e.preventDefault();
+  }, { passive:false });
+  function end(e){
+    if(!pressed || e.pointerId!==pointerId) return;
+    pressed=false; vp.style.cursor='grab'; vp.style.touchAction='pan-y'; paused=false;
+    if(dragging) suppressUntil=Date.now()+320;
+    dragging=false; pointerId=null;
+    try{ vp.releasePointerCapture(e.pointerId); }catch(err){}
+  }
+  vp.addEventListener('pointerup', end);
+  vp.addEventListener('pointercancel', end);
+  var rt; window.addEventListener('resize', function(){
+    clearTimeout(rt); rt=setTimeout(function(){ wrap(); render(); }, 80);
+  });
+})();
+
+/* ── Meta pixel ── */
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2694066174149810');
+fbq('track','PageView');
+
+/* Functions live on THIS Netlify site, which is proxied under /builders/ on the main
+   domain. A root-absolute "/.netlify/..." would hit the MAIN site's functions instead
+   (verified: it answers, from the wrong site). A bare relative path breaks one level
+   deeper, in /builders/thank-you/. So derive the funnel root from the URL and use that.
+   The NAMES are builders-* on purpose: a name the main site also has (capi, capture-lead)
+   is answered by the MAIN site for real browsers, even under /builders/ (2026-10-15). */
+var FN=(function(){
+  /* match /builders and /builders/... alike, so a missing trailing slash cannot send
+     these calls to the MAIN site's functions */
+  var p=location.pathname;
+  return (p === '/builders' || p.indexOf('/builders/') === 0 ? '/builders' : '') + '/.netlify/functions/';
+})();
+
+/* ── attribution: first touch wins, but an empty one must not block a later ad click ── */
+var SF_ATTR=(function(){
+  var KEY='sf_attr', stored=null;
+  try{ stored=JSON.parse(sessionStorage.getItem(KEY)||'null'); }catch(e){}
+  if(stored && typeof stored==='object' && (stored.source||stored.fbclid||stored.gclid)) return stored;
+  var q; try{ q=new URLSearchParams(location.search); }catch(e){ q={get:function(){return '';}}; }
+  var a={ source:q.get('utm_source')||'', medium:q.get('utm_medium')||'', campaign:q.get('utm_campaign')||'',
+          term:q.get('utm_term')||'', content:q.get('utm_content')||'', fbclid:q.get('fbclid')||'', gclid:q.get('gclid')||'',
+          pageUrl:(location.href||'').slice(0,400), referrer:(document.referrer||'').slice(0,300), ts:Date.now() };
+  try{ sessionStorage.setItem(KEY, JSON.stringify(a)); }catch(e){}
+  return a;
+})();
+
+(function(){
+  var f=document.getElementById('step1'); if(!f) return;
+  var map={ page_url:location.href, utm_source:SF_ATTR.source, utm_medium:SF_ATTR.medium, utm_campaign:SF_ATTR.campaign,
+            utm_term:SF_ATTR.term, utm_content:SF_ATTR.content, fbclid:SF_ATTR.fbclid, gclid:SF_ATTR.gclid, referrer:SF_ATTR.referrer };
+  Object.keys(map).forEach(function(k){ var el=f.querySelector('[name="'+k+'"]'); if(el) el.value=map[k]||''; });
+})();
+
+function _uuid(){ try{ if(window.crypto && crypto.randomUUID) return crypto.randomUUID(); }catch(e){} return 'op-'+Date.now()+'-'+Math.round(Math.random()*1e9); }
+function _cookie(n){ var m=document.cookie.match(new RegExp('(?:^|; )'+n.replace(/[.$?*|{}()[\]\\/+^]/g,'\\$&')+'=([^;]*)')); return m?decodeURIComponent(m[1]):''; }
+
+(function(){
+  var LEAD={ name:'', email:'', phone:'', urgency:'', revenue:'', eid:'' };
+  var step1=document.getElementById('step1'), bar=document.getElementById('progBar');
+  var btn=document.getElementById('fBtn'), err=document.getElementById('fErr');
+  var busy=false;
+
+  /* Endowed progress: the bar opens well past zero and lands near the end quickly,
+     so steps 2 and 3 feel like the last stretch instead of the start of a form. */
+  var PROG=[58,84,96];
+
+  function setProg(pct){
+    if(!bar) return;
+    bar.style.width=pct+'%';
+    var wrap=bar.parentNode;
+    if(wrap){ wrap.classList.remove('load'); void wrap.offsetWidth; wrap.classList.add('load'); }
+  }
+
+  function show(n){
+    ['step1','step2','step3'].forEach(function(id,i){
+      document.getElementById(id).classList.toggle('on', i===n-1);
+    });
+    setProg(PROG[n-1]);
+  }
+
+  /* The redirect is 700ms out because the beacon needs that time. Fill the bar and
+     show a spinner so the wait reads as loading instead of a dead tap. */
+  function finishing(){
+    setProg(100);
+    var s3=document.getElementById('step3');
+    if(s3) s3.innerHTML='<p class="q">Loading your demo<span class="dots"><i>.</i><i>.</i><i>.</i></span></p><div class="spin"></div>';
+  }
+
+  /* ── modal ── */
+  var mod=document.getElementById('mod');
+  var iti=null;
+  function openMod(src){
+    mod.classList.add('show'); document.body.style.overflow='hidden';
+    setTimeout(function(){ try{ document.getElementById('fName').focus({preventScroll:true}); }catch(e){} },120);
+    try{ fbq('trackCustom','BuildersVideoIntent',{ content_category:src||'cta' }); }catch(e){}
+    initPhone();
+  }
+  function closeMod(){ mod.classList.remove('show'); document.body.style.overflow=''; }
+  document.getElementById('openModal').addEventListener('click', function(){ openMod('cta'); });
+  document.getElementById('modX').addEventListener('click', closeMod);
+  mod.addEventListener('click', function(e){ if(e.target===mod) closeMod(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && mod.classList.contains('show')) closeMod(); });
+
+  /* the loop keeps playing; tapping the tile or the play button opens the opt-in,
+     it never plays the demo inline */
+  var gate=document.getElementById('vslGate');
+  if(gate) gate.addEventListener('click', function(){ openMod('video'); });
+
+  /* ── phone: country prefix + real validation ── */
+  function initPhone(){
+    if(iti || typeof window.intlTelInput!=='function') return;
+    var input=document.getElementById('fPhone');
+    iti=window.intlTelInput(input,{
+      /* open on the visitor's own country, resolved from their IP by our own Netlify
+         function. geoIpLookup MUST always call back, including on failure, or the
+         field is left with no country at all. */
+      initialCountry:'auto',
+      geoIpLookup:function(success){
+        var done=false;
+        var finish=function(c){ if(done) return; done=true; success(c||'us'); };
+        /* never let a slow lookup hold the field hostage */
+        setTimeout(function(){ finish('us'); }, 1800);
+        try{
+          fetch(FN+'builders-geo', { cache:'no-store' })
+            .then(function(r){ return r.json(); })
+            .then(function(d){ finish(d && d.country); })
+            .catch(function(){ finish('us'); });
+        }catch(e){ finish('us'); }
+      },
+      separateDialCode:true,
+      preferredCountries:['us','ca','gb','ie','au','nz'],
+      dropdownContainer:document.body,
+      utilsScript:'https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/utils.js'
+    });
+  }
+
+  /* Layer 1 — fakes that sail past a length check: one repeated digit, a straight run up
+     or down, or a short block repeated (121212). Run on the national digits only, so a
+     legitimate dial code is never the reason a number is rejected.
+     Tested against 11111111, 22222222, 12345678, 123456789, 121212, 000000, 1234. */
+  function looksFake(digits){
+    if(!digits) return true;
+    if(digits.length<6) return true;
+    if(/^(\d)\1+$/.test(digits)) return true;
+    var up='01234567890123456789', dn='98765432109876543210';
+    if(up.indexOf(digits)>=0 || dn.indexOf(digits)>=0) return true;
+    for(var L=1;L<=4;L++){
+      if(digits.length%L===0 && digits.length/L>=2){
+        var unit=digits.slice(0,L), all=true;
+        for(var i=0;i<digits.length;i+=L){ if(digits.slice(i,i+L)!==unit){ all=false; break; } }
+        if(all) return true;
+      }
+    }
+    return false;
+  }
+
+  function phoneProblem(){
+    var raw=(document.getElementById('fPhone').value||'').trim();
+    var digits=raw.replace(/[^0-9]/g,'');
+    if(!digits) return 'Please enter your phone number.';
+    if(looksFake(digits)) return 'That number does not look real. Please enter your own number.';
+    /* Layer 2 — libphonenumber, so a wrong-length number is caught for the chosen country.
+       utils.js may still be loading, hence the guard. */
+    /* isValidNumber() returns NULL until utils.js has loaded, and null is falsy, so
+       running this check early would reject every genuine number on a cold first visit.
+       Only trust it once intlTelInputUtils actually exists. */
+    if(window.intlTelInputUtils && iti && typeof iti.isValidNumber==='function'){
+      try{ if(iti.isValidNumber()===false) return 'That number does not look right. Check the country and the digits.'; }catch(e){}
+    } else if(digits.length<7){
+      return 'Please enter your full phone number.';
+    }
+    return '';
+  }
+
+  /* QA traffic never reaches Meta: it would train the ad set on our own tests. Same rule
+     as the central CRM sync (sharpify.io/.lv, example.*, names starting ZZ/TEST/PARBAUDE). */
+  function isInternal(){
+    return /@sharpify\.(io|lv)$|@example\./i.test(LEAD.email||'') || /^(zz|test|parbaude)\b/i.test(LEAD.name||'');
+  }
+  /* The pixel writes _fbc only once fbevents.js has run. If it is blocked, or the visitor
+     submits first, build it from the click id ourselves: fb.1.<first-seen ms>.<fbclid> */
+  function fbcValue(){
+    var c=_cookie('_fbc'); if(c) return c;
+    return SF_ATTR.fbclid ? ('fb.1.'+(SF_ATTR.ts||Date.now())+'.'+SF_ATTR.fbclid) : '';
+  }
+  function capi(evName, id){
+    try{
+      fetch(FN+'builders-capi', { method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
+        body: JSON.stringify({ event_name:evName, event_id:id, event_source_url:location.href,
+          fbp:_cookie('_fbp'), fbc:fbcValue(), email:LEAD.email, phone:LEAD.phone, name:LEAD.name }) }).catch(function(){});
+    }catch(e){}
+  }
+
+  function send(formSource, brief, pixelEvent, stdEvent){
+    /* One id shared by the browser pixel and the server event, so Meta de-duplicates them.
+       pixelEvent null = reach Slack only (the unqualified finish, which already fired at
+       step 1). The standard event gets its OWN id: sharing one would make Meta dedup the
+       custom and the standard event against each other. */
+    var eid=_uuid(), sid=stdEvent ? _uuid() : '';
+    var toMeta=!isInternal();
+    if(pixelEvent && toMeta){
+      try{ fbq('trackCustom', pixelEvent, { content_name:'Builders VSL' }, { eventID:eid }); }catch(e){}
+      capi(pixelEvent, eid);
+    }
+    /* Meta's delivery optimisation is trained on STANDARD events, so a lead also fires Lead. */
+    if(stdEvent && toMeta){
+      try{ fbq('track', stdEvent, { content_name:'Builders VSL' }, { eventID:sid }); }catch(e){}
+      capi(stdEvent, sid);
+    }
+    try{
+      fetch(FN+'builders-lead', { method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
+        body: JSON.stringify({ name:LEAD.name, email:LEAD.email, phone:LEAD.phone,
+          formSource:formSource, pageUrl:location.href, brief:brief,
+          utm:{ source:SF_ATTR.source, medium:SF_ATTR.medium, campaign:SF_ATTR.campaign, term:SF_ATTR.term, content:SF_ATTR.content },
+          fbclid:SF_ATTR.fbclid, gclid:SF_ATTR.gclid, referrer:SF_ATTR.referrer }) }).catch(function(){});
+    }catch(e){}
+    return { eid:eid, sid:sid };
+  }
+
+  function postNetlify(){
+    /* Netlify Forms, a second independent record. The static form is intercepted, so post
+       it the way Netlify's AJAX pattern expects: urlencoded, with form-name, to this page.
+       Relative on purpose so the proxy routes it to THIS site, which owns the form. */
+    try{
+      document.getElementById('hUrgency').value=LEAD.urgency||'';
+      document.getElementById('hRevenue').value=LEAD.revenue||'';
+      document.getElementById('hQualified').value=LEAD.revenue ? (/^just getting started/i.test(LEAD.revenue)?'no':'yes') : '';
+      document.getElementById('hTurnover').value=LEAD.revenue||'';
+      var nf=new URLSearchParams();
+      new FormData(step1).forEach(function(v,k){ nf.set(k,v); });
+      nf.set('form-name','builders-optin');
+      /* FormData carries what the user typed; Netlify should hold the same normalised
+         international number that Slack and Meta get, not '(617) 555-1212'. */
+      if(LEAD.phone) nf.set('phone', LEAD.phone);
+      var body=nf.toString();
+      /* The qualification post is immediately followed by a redirect. keepalive alone has
+         proved unreliable there, so use sendBeacon when it is available: it is built to
+         survive navigation. fetch stays as the fallback. */
+      var sent=false;
+      try{
+        if(navigator.sendBeacon){
+          sent=navigator.sendBeacon(location.pathname, new Blob([body], {type:'application/x-www-form-urlencoded'}));
+        }
+      }catch(e){}
+      if(!sent){
+        fetch(location.pathname, { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, keepalive:true, body:body }).catch(function(){});
+      }
+    }catch(e){}
+  }
+
+  step1.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    if(busy) return;
+    err.textContent='';
+    /* Honeypot. A DOM-filling bot fills the hidden bot-field. Send nothing anywhere, but
+       still move on so the bot gets no signal. Without this, broad and Audience Network
+       placements can train the ad set on bot Leads the CRM never sees. */
+    var hp=step1.querySelector('[name="bot-field"]');
+    if(hp && hp.value){ LEAD.bot=true; show(2); return; }
+    var name=(document.getElementById('fName').value||'').trim();
+    var email=(document.getElementById('fEmail').value||'').trim();
+    var phone=(document.getElementById('fPhone').value||'').trim();
+    if(!name){ err.textContent='Please enter your name.'; return; }
+    if(email.indexOf('@')<1 || email.indexOf('.')<0){ err.textContent='Please enter a real email address.'; return; }
+    var pErr=phoneProblem();
+    if(pErr){ err.textContent=pErr; try{ document.getElementById('fPhone').focus(); }catch(e){} return; }
+    /* store the full international form, not whatever they happened to type */
+    if(iti && typeof iti.getNumber==='function'){ try{ phone=iti.getNumber()||phone; }catch(e){} }
+    /* getNumber() returns '' until utils.js has loaded. Never store or hash a number with no
+       country code: the ph match key would fail and sales would get '(617) 555-1212'. */
+    if(phone && phone.charAt(0)!=='+' && iti && typeof iti.getSelectedCountryData==='function'){
+      try{
+        var cd=iti.getSelectedCountryData(), dg=phone.replace(/\D/g,'').replace(/^0+/,'');
+        if(cd && cd.dialCode==='1' && dg.length===11 && dg.charAt(0)==='1') dg=dg.slice(1);
+        if(cd && cd.dialCode && dg) phone='+'+cd.dialCode+dg;
+      }catch(e){}
+    }
+
+    busy=true; btn.disabled=true; btn.classList.add('busy');
+    LEAD.name=name; LEAD.email=email; LEAD.phone=phone;
+
+    /* Same person, same session (a reload, a restored tab, Back from the thank-you page):
+       step 1 was already captured in Slack, Netlify and Meta. Firing again would count one
+       person as two Leads, so carry the first capture forward instead. */
+    var prev={}; try{ prev=JSON.parse(sessionStorage.getItem('sf_optin')||'{}')||{}; }catch(e){}
+    var repeat = !!prev.ids && String(prev.email||'').toLowerCase()===email.toLowerCase();
+    if(repeat){
+      LEAD.ids=prev.ids; LEAD.qualSent=!!prev.qualSent;
+    } else {
+      /* capture NOW, before qualification, so a drop-off still leaves a usable contact */
+      LEAD.ids=send('Builders VSL opt-in', { Step:'Contact saved' }, 'BuildersOptIn', 'Lead');
+      postNetlify();
+    }
+    try{ sessionStorage.setItem('sf_optin', JSON.stringify(LEAD)); }catch(e){}
+
+    /* hold for a beat so the spinner and the bar's jump are actually seen */
+    setTimeout(function(){
+      busy=false; btn.disabled=false; btn.classList.remove('busy');
+      show(2);
+    }, 460);
+  });
+
+  /* Load the phone library as soon as the page settles instead of on modal open, so utils.js
+     is ready before a fast autofill-and-submit. initPhone() is idempotent. */
+  window.addEventListener('load', function(){ try{ initPhone(); }catch(e){} });
+  /* Back from the thank-you page can restore this page from bfcache mid-spinner, with no way
+     forward. Reload it fresh; the repeat-opt-in guard stops that counting as a new Lead. */
+  window.addEventListener('pageshow', function(e){ if(e.persisted) location.reload(); });
+
+  var optLocked=false;
+  document.querySelectorAll('.opt').forEach(function(b){
+    b.addEventListener('click', function(){
+      /* a double tap on the final option fired the whole conversion twice */
+      if(optLocked) return;
+      var q=b.getAttribute('data-q'), v=b.getAttribute('data-v');
+      if(q==='revenue'){ optLocked=true; }
+      LEAD[q]=v;
+      b.classList.add('picked');
+      try{ sessionStorage.setItem('sf_optin', JSON.stringify(LEAD)); }catch(e){}
+      /* a short beat so the tick and the bar's jump register before the step swaps */
+      if(q==='urgency'){ setTimeout(function(){ show(3); }, 260); return; }
+
+      /* revenue answered: this is the full picture, so send it and move on */
+      var qualified=!/^just getting started/i.test(v);
+      /* a bot sends nothing, and a repeat opt-in that already sent its answers this session
+         does not send them twice (that would be a second BuildersQualified and Slack post) */
+      if(!LEAD.bot && !LEAD.qualSent){
+        send('Builders VSL · qualification', {
+          Qualified: qualified ? 'YES' : 'NO · no business yet',
+          Urgency: LEAD.urgency || '', Revenue: v
+        }, qualified ? 'BuildersQualified' : null);
+        postNetlify();
+        LEAD.qualSent=true;
+        try{ sessionStorage.setItem('sf_optin', JSON.stringify(LEAD)); }catch(e){}
+      }
+      finishing();
+      setTimeout(function(){ location.href='thank-you/?src=optin&q='+(qualified?1:0); }, 700);
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
