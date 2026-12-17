@@ -1,5 +1,7 @@
 # Sharpify Project — локальная копия и улучшенная версия
 
+[![Sharpify tests](https://github.com/Nekit125965/Website-/actions/workflows/tests.yml/badge.svg)](https://github.com/Nekit125965/Website-/actions/workflows/tests.yml)
+
 Готовый локальный проект на основе публичного сайта [sharpify.io](https://www.sharpify.io/), сохранённого 17 декабря 2026 года. Сайт запускается локально; развёртывание на публичном хостинге не выполнялось.
 
 ## Запуск
@@ -46,6 +48,16 @@ Sharpify-Project/
 ```
 
 ## Проверки и разработка
+
+GitHub Actions автоматически выполняет синтаксические проверки и весь набор Playwright-тестов при push в `main` и pull request в `main`. Его можно запустить вручную через **Actions → Sharpify tests → Run workflow**. Результат загружается в artifact `sharpify-test-results`. Публикация через GitHub Pages не настроена: workflow запускает только тесты.
+
+Для запуска того же процесса локально без отдельного терминала сервера:
+
+```powershell
+node scripts/ci.cjs
+```
+
+Этот процесс поднимает временный сервер на порту 4183 и завершает его после проверки. Зависимости зафиксированы в `pnpm-lock.yaml`; для воспроизводимой установки используется `pnpm install --frozen-lockfile` (pnpm 11.25.0).
 
 Для запуска самого сайта зависимости не нужны. Для повторного запуска проверок нужны Chrome, Playwright, pngjs и pixelmatch. В текущем окружении они уже доступны; `scripts/deps.cjs` использует их автоматически. На другом компьютере:
 
