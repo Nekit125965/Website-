@@ -5,6 +5,6 @@
   "description": "Offline Sharpify snapshot and enhanced local experience",
   "engines": { "node": ">=22.12" },
   "packageManager": "pnpm@11.25.0",
-  "scripts": { "start": "node server.cjs", "capture": "node scripts/capture.cjs", "build": "node scripts/build.cjs", "test": "node scripts/test.cjs", "test:ci": "node scripts/ci.cjs", "compare": "node scripts/compare.cjs", "showcase": "node scripts/showcase.cjs" },
+  "scripts": { "start": "node server.cjs", "capture": "node scripts/capture.cjs", "build": "node scripts/build.cjs", "build:pages": "node scripts/pages.cjs", "test": "node scripts/test.cjs", "test:ci": "node scripts/ci.cjs", "test:pages": "node scripts/test-pages.cjs", "compare": "node scripts/compare.cjs", "showcase": "node scripts/showcase.cjs" },
   "devDependencies": { "playwright": "^1.58.0", "pngjs": "^7.0.0", "pixelmatch": "^7.1.0" }
 }

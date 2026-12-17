@@ -1,12 +1,14 @@
 /* Shared offline interaction adapter. No external API or analytics. */
 (() => {
  'use strict';
- const version=location.pathname.startsWith('/original/')?'original':'improved';
- const base='/'+version;
+ const mount=(window.SHARPIFY_BASE_PATH||'').replace(/\/$/,'');
+ const version=location.pathname.slice(mount.length).startsWith('/original/')?'original':'improved';
+ const base=mount+'/'+version;
+ const assetRoot=mount+'/assets';
  // In-memory read adapter for the public careers calendar. No actual booking API.
  window.localDemoFetch=async url=>({ok:true,status:200,json:async()=>{if(String(url).endsWith('/sessions'))return [1,2,3].map((n)=>{const date=new Date();date.setDate(date.getDate()+n);return {id:'demo-'+n,roles:['sales','cs','assistant','social','ai','other'],ymd:date.toISOString().slice(0,10),hm:n===2?'15:00':'14:00',min:30,left:4}});return {ok:false,demo:true}}});
  const isLV=()=>/^lv/.test(document.documentElement.lang)||new URLSearchParams(location.search).get('lang')==='lv';
- const localize=(url)=>{try{const u=new URL(url,location.href);if(/^(www\.)?sharpify\.io$/.test(u.hostname))return base+u.pathname+u.search+u.hash;if(u.origin===location.origin&&!/^\/(original|improved|assets)\//.test(u.pathname))return base+u.pathname+u.search+u.hash;return url}catch{return url}};
+ const localize=(url)=>{try{const u=new URL(url,location.href);if(/^(www\.)?sharpify\.io$/.test(u.hostname))return base+u.pathname+u.search+u.hash;if(u.origin===location.origin){const route=mount&&u.pathname.startsWith(mount+'/')?u.pathname.slice(mount.length):u.pathname;return (/^\/(original|improved|assets)\//.test(route)?mount:base)+route+u.search+u.hash}return url}catch{return url}};
  // Capture all native submissions before original listeners. No contact data persisted.
  document.addEventListener('submit',event=>{
   if(event.target.closest('#growth-lab'))return;
@@ -19,9 +21,9 @@
  },true);
  document.addEventListener('click',event=>{
   const a=event.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');
-  if(h&&h.startsWith('/')&&!h.startsWith('//')&&!/^\/(original|improved|assets)\//.test(h))a.href=base+h;
+  if(h&&h.startsWith('/')&&!h.startsWith('//'))a.href=localize(h);
  },true);
- window.localAsset=(url)=>{const u=new URL(url,location.href);return '/assets/'+u.hostname+u.pathname};
+ window.localAsset=(url)=>{const u=new URL(url,location.href);return assetRoot+'/'+u.hostname+u.pathname};
  const ready=()=>{
   document.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');if(h&&!h.startsWith('#'))a.setAttribute('href',localize(h))});
   document.querySelectorAll('form').forEach(f=>{f.action='#';f.method='get';f.querySelectorAll('input:not([type="hidden"]),select,textarea').forEach((el,i)=>{if(!el.getAttribute('aria-label')&&!el.labels?.length)el.setAttribute('aria-label',el.placeholder||el.name||'Field '+(i+1))})});
@@ -30,7 +32,7 @@
   // Recover saved Elementor stretched widths for every responsive viewport.
   function stretch(){document.querySelectorAll('.elementor-section-stretched').forEach(el=>{el.style.width='100%';el.style.left='0px'})}stretch();window.addEventListener('resize',stretch,{passive:true});
   // Public testimonial previews stay local; hosted players are not embedded.
-  if(typeof window.openVid==='function')window.openVid=(platform,id)=>{const frame=document.getElementById('lbFrame');if(!frame)return;const preview=platform==='yt'?'/assets/i.ytimg.com/vi/'+encodeURIComponent(id)+'/hqdefault.jpg':'/assets/unavailable.svg';frame.innerHTML='<div class="local-testimonial"><img src="'+preview+'" alt="'+(isLV()?'Klienta atsauksmes priekšskatījums':'Client testimonial preview')+'"><p>'+(isLV()?'Lokāls priekšskatījums. Ārējais video atskaņotājs ir atvienots.':'Local preview. The external video player is disconnected.')+'</p></div>';document.getElementById('lightbox')?.classList.add('open')};
+  if(typeof window.openVid==='function')window.openVid=(platform,id)=>{const frame=document.getElementById('lbFrame');if(!frame)return;const preview=platform==='yt'?assetRoot+'/i.ytimg.com/vi/'+encodeURIComponent(id)+'/hqdefault.jpg':assetRoot+'/unavailable.svg';frame.innerHTML='<div class="local-testimonial"><img src="'+preview+'" alt="'+(isLV()?'Klienta atsauksmes priekšskatījums':'Client testimonial preview')+'"><p>'+(isLV()?'Lokāls priekšskatījums. Ārējais video atskaņotājs ir atvienots.':'Local preview. The external video player is disconnected.')+'</p></div>';document.getElementById('lightbox')?.classList.add('open')};
   // Offline booking: same CTA path, local demo form.
   document.querySelectorAll('#sharpify-booking,[data-booking-embed]').forEach(el=>{el.innerHTML='<div class="local-booking"><span>SHARPIFY · DEMO</span><h3>'+(isLV()?'Tavs nākamais izaugsmes solis':'Your next step to growth')+'</h3><p>'+(isLV()?'Izvēlies piemērotāko risinājumu. Nekādi dati netiek nosūtīti.':'Build your plan. This local demo never sends your details.')+'</p><button type="button" class="local-plan">'+(isLV()?'Saņemt plānu':'Get the plan')+' ↗</button></div>'});
   document.querySelectorAll('.local-plan').forEach(b=>b.onclick=()=>{if(window.openSharpifyPopup)window.openSharpifyPopup();else if(window.openReviewsPopup)window.openReviewsPopup();else document.querySelector('form')?.scrollIntoView({behavior:'smooth'})});

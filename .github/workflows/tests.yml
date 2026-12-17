@@ -1,4 +1,4 @@
-name: Sharpify tests
+name: Sharpify tests and Pages
 
 on:
   push:
@@ -43,6 +43,20 @@ jobs:
       - name: Run syntax checks and browser tests
         run: pnpm run test:ci
 
+      - name: Build static GitHub Pages site
+        run: pnpm run build:pages
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
+
+      - name: Test static Pages export
+        run: pnpm run test:pages
+
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: _site
+
       - name: Upload test results
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5
@@ -51,5 +65,25 @@ jobs:
           path: |
             docs/test-report.json
             docs/demo-growth-plan.txt
+            test-results/pages-local-report.json
+            test-results/pages-local-desktop.png
           if-no-files-found: warn
           retention-days: 14
+
+  deploy-pages:
+    name: Publish improved site to GitHub Pages
+    needs: browser-tests
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy tested Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
